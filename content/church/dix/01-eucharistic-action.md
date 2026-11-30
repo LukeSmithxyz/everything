@@ -142,9 +142,9 @@ variety of meanings they already find within the single rite of the broken
 Bread and the blessed Cup. It is the solemn proclamation of the Lord's
 death;1 but it is also the familiar intercourse of Jesus abiding in the soul, as
 a friend who enters in and sups with a friend.2 It fulfils ill the past, as the
-'true'3 and the 'secret'4 manna, the meaning of all sacrifice,® the truth of all
-Passovers.® But it also looks forward to the future beyond the end of time,
-as a mysterious anticipation of the final judgement of God,7 a foretaste of
+'true'[^o3] and the 'secret'[^o4] manna, the meaning of all sacrifice,[^sacr] the truth of all
+Passovers.[^pass] But it also looks forward to the future beyond the end of time,
+as a mysterious anticipation of the final judgement of God,[^judg] a foretaste of
 the eternal Messianic banquet of heaven,3 a 'tasting of 1 lie powers of the
 world to come.3 It foreshadowed the exultant welcome of His own at that
 Second Coming,10 for which those who had first lost thei r hearts to Him in
@@ -163,6 +163,15 @@ other matters, which is what is significant for our purposk They shew that
 the church had found in the eucharist an entire epitome of 'the Gospel'
 before our four gospels had been written.
 
+[^judg]: 1 Cor. xi. 30, 31, 32.
+
+[^o3]: John vi. 52.
+
+[^o4]: Rev. ii. 17.
+
+[^sacr]: Heb. viii. 10.
+
+[^pass]: 1 Cor. v. 7; Luke xxii. 18.
 
 [^9]: *Cf. e.g.* the Ep. to the Hebrews or 1 Clem. 41 above, or other documents. The
 tendency in some form was universal.
@@ -262,7 +271,7 @@ the meaning of that action had necessarily certain fixed characteristics,
 though these were phrased and expressed in a great variety of ways by
 different churches.
 
-The explanation is that the pre-Nicene1 church faithfully reflects in its
+The explanation is that the pre-Nicene[^nice] church faithfully reflects in its
 eucharistic practice the conditions of the most primitive period of Christian
 history, the period before the canonization of the New Testament, before
 the great intellectual structure of doctrinal orthodoxy had reached more
@@ -272,7 +281,7 @@ were therefore largely self-administered in their internal daily life under
 their own bishops. But the vigour of this local life of the churches must not
 conceal from us the fact that they conceived of themselves not as a 'federation' but as a 'unity'.
 
-1 Pre-Nicene = the period before the first General Council of Nicaea a.d. 325.
+[^nice]: Pre-Nicene = the period before the first General Council of Nicaea a.d. 325.
 The final toleration of Christianity by the Roman empire dates from a.d. 3 12-321.
 So. 'pre-Nicene* roughly means the period of the persecutions, during which
 Christian worship was always a private not a public worship.
@@ -299,10 +308,8 @@ And even the developed local tradition of the meaning of the eucharistic
 action— which was what was expressed in the local tradition of the eucharistic prayer—could not be an entirely static thing, becau se the prayer was
 not yet a fixed formula. Within a customary outline the celebrant-bishop
 was to a considerable extent free to phrase the prayer is seemed to him
-best.1 Thus the local tradition of the prayer in any church could grow from
+best.[^just] Thus the local tradition of the prayer in any church could grow from
 many sources besides the teaching of the original founders— from the
-
-
 prayers and meditations and happy (or less happy) insp irations of subsequent bishops; from the devout study by them or by others of the Old
 Testament scriptures, and later on of the new Christian writings; or by
 deliberate borrowings from other churches far or near. Over the lapse of a
@@ -315,12 +322,12 @@ more deeply into the meaning of revelation, and so theological science
 grew, we can actually trace, even in the scanty and fragmentary surviving
 evidence, the continual repercussions of general theological advance on the
 phrasing of all eucharistic prayers, by a process of ceaseless liturgical
-revision carried on independently in every local church.1 Liturgical texts
+revision carried on independently in every local church.[^hippo] Liturgical texts
 were becoming more fixed in the fourth century, but the traditional freedom of phrasing allowed to celebrants ensured a certain elasticity in the
-prayer at least until well after a.d. 350 in most places.2
+prayer at least until well after a.d. 350 in most places.[^rome]
 
 
-1 Cf. Justin Martyr, Apology, I. 67 (c. A.D. 150); Hippolytus; Ap. Trad., x. 4, 5
+[^just]: Cf. Justin Martyr, Apology, I. 67 (c. A.D. 150); Hippolytus; Ap. Trad., x. 4, 5
 (c. A.D. 215).
 
 
@@ -334,7 +341,7 @@ rote; and to change these, which were as much their 'special liturgies' as
 the celebrant's prayer was his, was a much more difficult matter. Thus there
 is a constant tendency for the people's responses, the deacon's proclamations, etc., which form the framework in which the celebrant's prayer (or
 prayers, as the rite developed) is set, to remain more archaic than the
-prayers themselves.3 Theology is a progressive technical science, and remains therefore always the professional preserve of the clergy and the
+prayers themselves.[^resp] Theology is a progressive technical science, and remains therefore always the professional preserve of the clergy and the
 interest of a comparatively small educated elite of the laity. Liturgy, on the
 contrary, is a universal Christian activity, and so a popular interest; and
 therefore always remains a very conservative thing. It was the fact that the
@@ -353,20 +360,20 @@ which contemporary theology could not always easily come to terms, and
 which it constantly attempted to modify or to explain away.
 
 
-1 Hippolytus' eucharistic prayer (c. a.d. 215) in some of its phrases expresses his
+[^hippo]: Hippolytus' eucharistic prayer (c. a.d. 215) in some of its phrases expresses his
 own peculiar theology of the Trinity; the opponents of this theology, even if they
 used a prayer of that type, would not have used those particular expressions. So the
 prayer of Sarapion (Egypt c. a.d. 340) reflects the third century 'Logos-theology*
 of the Egyptian school, but with a fourth century explicitly anti-Arian turn, which can
 only be due to his own revision of the old prayer of his church of Thmuis; and so on.
 
-2 The church of Rome was always conservative, and early tended to fixity of
+[^rome]: The church of Rome was always conservative, and early tended to fixity of
 forms. By A. D. 450 the addition there of an adjectival phrase to the fixed traditional
 form of the prayer by S. Leo the Great becomes a matter of remark and worthy of
 record. Yet the Roman canon has suffered one great upheaval since his day, probably under S. Gelasius (a.d. 494-6) and, oddly enough, without any record being
 preserved of what was done; and there was a further revision c. a.d. 600.
 
-3 E.g. the people's response at the end of Sarapion's eucharistic prayer (a.d. 340)
+[^resp]: E.g. the people's response at the end of Sarapion's eucharistic prayer (a.d. 340)
 is the one already traditional at that point in Egypt, but it does not grammatically
 fit the end of his particular prayer. We have an instance of the same thing among
 ourselves in the survival of the people's responses before and after the gospel by
@@ -375,7 +382,7 @@ continuous popular tradition, where the official rite no longer provides for the
 
 Throughout the pre-Nicene age these local eucharistic prayers were continuously developing, dear to the people from local tradition and lifelong
 personal associations and the habits of devotion, and hallowed by the
-memory of great saints and martyrs who had observed or ordained them.1
+memory of great saints and martyrs who had observed or ordained them.[^poly]
 In an age when scripture, doctrinal tradition, ecclesiastical machinery of all
 sorts, and so much else which we can take for granted, were not yet such
 firm elements in the framework of church life and Ch ristian thinking as
@@ -408,10 +415,10 @@ of liturgical uniformity too. It is an instance of that effect of political
 history upon the liturgy of which we have another in sixteenth century
 England, when the new royal centralisation of English life into a much
 more conscious national unity destroyed the old local 'uses' of England in
-favour of one national uniform rite.1
+favour of one national uniform rite.[^eng]
 
 
-1 pf; e-8- the letter of Polycrates, bishop of Ephesus c. a.d. 195 (ap. Eusebius,
+[^poly]: *Cf. e.g.* the letter of Polycrates, bishop of Ephesus c. a.d. 195 (ap. Eusebius,
 Ecclesiastical History V, xxiv, 2) for the pride which churches already took in their
 local customs and the local saints to whom they were attributed, before a.d. 200.
 By then the last living links with even the sub-apostolic age— men like the nonagenarian bishop Pothinus of Lyons, martyred c. a.d. 180—were being broken, and
@@ -424,7 +431,7 @@ century with a fresh series of different developments, this time in the outline 
 varieties after the fifth century goes much further in the West than in the
 East, because the West becomes much more completely disintegrated
 politically. This made contacts between provincial churches and between
-the provinces and the central church of Rome more difficult and infrequent.2 Only when Charlemagne once more brings the West in large part
+the provinces and the central church of Rome more difficult and infrequent.[^vaison] Only when Charlemagne once more brings the West in large part
 under a single political control, round about a.d. 800, do we find another
 impulse towards uniformity arising, this time under direct imperial
 encouragement. This dies away once more into a renewed growth of
@@ -437,36 +444,36 @@ uniformity. But the rite which eventually prevails in the East is again the
 rite of the political capital, Byzantium (Constantinople), which had hoisted
 itself into the position of a new patriarchate, at first beside and then
 dominating the older patriarchates of Alexandria and Antioch. By the
-thirteenth century this Byzantine rite had virtually ousted the old patriarchal rites of Egypt and Syria from their own churches among the Orthodox.3
-
-1 In England the state hastened the process by force, whereas in the fourth
-century it was natural and voluntary. But it would probably have happened in
-England at some point in any case', had the state not intervened; leaving perhaps
-isolated local peculiarities in some places, like the Lyons use in France, or that of
-Milan in Italy, or those of Toledo or Braga in Spain and Portugal, as interesting
-survivals. . .
-
-2 The attempt to keep them up was nevertheless made in matters of liturgy. E.g.
-the Council of Vaison in Gaul (a.d. 529) prescribes conformity to the use of Kyrie
-eleison in Gaul, as it had recently been introduced at Rome and in most other
-western churches. But the attempts at uniformity were spasmodic, and died away
-as the political confusion grew worse during the sixth century.
-
-3 The liturgy of Alexandria finally gave way to that of Byzantium among the
-Egyptian Orthodox churches under Byzantine pressure in a.d. 1193, but it had
-been considerably 'Byzantinised' before that. In Syria the Greek rite of 5. Jaynes
-was still occasionally used in the thirteenth century, but its use even on the feast of
-S. James finally died out altogether. It was revived for use on S. James' Day once a
-year at Jerusalem in 1905, not with the old Jerusalem text, but in the Byzantinised
-form in which it had survived once a year as a curiosity in the island of Zante.
-
+thirteenth century this Byzantine rite had virtually ousted the old patriarchal rites of Egypt and Syria from their own churches among the Orthodox.[^alex]
 Only the political revolt of racial groups in Syria and Egypt preserved the
 old patriarchal rites in the vernacular as symbols of political independence,
 in schismatic churches which began rather as instruments of nationalist
 aspiration than in genuine theological differences. Thus was completed
 the development of a single uniform liturgical use throughout the Orthodox
 East, which has come in the course of time to influence very considerably
-even the rites of the dissidents.1
+even the rites of the dissidents.[^vern]
+
+
+[^eng]: In England the state hastened the process by force, whereas in the fourth
+century it was natural and voluntary. But it would probably have happened in
+England at some point in any case', had the state not intervened; leaving perhaps
+isolated local peculiarities in some places, like the Lyons use in France, or that of
+Milan in Italy, or those of Toledo or Braga in Spain and Portugal, as interesting
+survivals...
+
+[^vaison]: The attempt to keep them up was nevertheless made in matters of liturgy. E.g.
+the Council of Vaison in Gaul (a.d. 529) prescribes conformity to the use of Kyrie
+eleison in Gaul, as it had recently been introduced at Rome and in most other
+western churches. But the attempts at uniformity were spasmodic, and died away
+as the political confusion grew worse during the sixth century.
+
+[^alex]: The liturgy of Alexandria finally gave way to that of Byzantium among the
+Egyptian Orthodox churches under Byzantine pressure in a.d. 1193, but it had
+been considerably 'Byzantinised' before that. In Syria the Greek rite of 5. James
+was still occasionally used in the thirteenth century, but its use even on the feast of
+S. James finally died out altogether. It was revived for use on S. James' Day once a
+year at Jerusalem in 1905, not with the old Jerusalem text, but in the Byzantinised
+form in which it had survived once a year as a curiosity in the island of Zante.
 
 In the Latin West modem ease of intercourse between the churches has
 brought about much the same state of affairs in spite of political disunity.
@@ -500,7 +507,7 @@ nucleus of Charlemagne's empire in Gaul and the Rhineland. The most
 important formula, the eucharistic prayer, in these two types seems to
 have been sufficiently similar in the second and third centuries for us to
 be able to postulate an original similarity, at least of general type in the
-first century.1 But the two rites are now very different from each other after
+first century. But the two rites are now very different from each other after
 a separation of 1,600 years, even in striking features of what anciently was
 uniform everywhere, the Shape of the Liturgy?Yet under this later growth
 the Eastern and Western types of rite both still maintain what may be
@@ -510,15 +517,12 @@ purpose to study.
 
 
 
-1 The vernacular is the badge of the dissident churches of the West as it was in
+[^vern]: The vernacular is the badge of the dissident churches of the West as it was in
 some measure in the East. But the rites they maintain in the West are not ancient
 local rites adopted as badges of national independence under a theological cover (as
-in the East), but products of the genuine theological revolution o : the Reformation;
+in the East), but products of the genuine theological revolution of the Reformation;
 though political differences had a great influence here, too. The tendency of the
-followers of the catholic revival in nineteenth century Anglicanism to 'Romanise*
+followers of the catholic revival in nineteenth century Anglicanism to 'Romanise'
 in their use of the Anglican liturgy is exactly parallel to the tendency of the later
-Copts and Jacobites to 'Byzantinise* their own rites, by the introduction of the
-Prothesis y the Monogcnes> the Great Entrance, and other purely By can tine features.
-
-
-1 Qf. p. 231 sqq.
+Copts and Jacobites to 'Byzantinise' their own rites, by the introduction of the
+*Prothesis*, the *Monogenes*, the Great Entrance, and other purely Byzantine features.

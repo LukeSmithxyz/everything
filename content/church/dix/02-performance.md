@@ -4,68 +4,52 @@ author: "Gregory Dix"
 params:
   da: 1945
   order: 2
-worktitle: The Shape of the Liturgy
+worktitle: "The Shape of the Liturgy"
 ---
 
 
 
 
-Saying and Doing
-T F such an abstraction as 'the general conception entertained by the typi-
+# Saying and Doing
 
-
-damentally is' can
+If such an abstraction as 'the general conception entertained by the typical Anglican priest or layman of what the eucharist fudamentally is' can
+be analysed, it will be found, I believe, that he thinks
 of it primarily as
-
-
-A cal Anglican priest or layman of what the eucharist fim|
-be analysed* it will be found* I believe* that he thinks
-something which is said, to which is attached an action!* the act of com¬
-munion. He regards this, of course, as an essential constituent part of the
-whole* but it is nevertheless something attached to the laying'* and rather
+something which is *said*, to which is attached an action, the act of communion.
+He regards this, of course, as an essential constituent part of the
+whole, but it is nevertheless something attached to the 'saying', and rather
 as a consequence than as a climax. The conception before the fourth
 century and in the New Testament is almost the reverse of this. It regards
-the rite as primarily something done, of which what is said is only one inci¬
-dental constituent part* though of course an essential one.
+the rite as primarily something done, of which what is said is only one incidental constituent part, though of course an essential one.
 
 In pointing such a contrast there is always a danger of making it sharper
 than the realities warrant. But in this case I am confident that the contrast
-is really there. The modem conception is not characteristic of any one
-'school of thought' in modem Anglicanism, or indeed confined to Angli¬
-canism at all* but is true of modem Western devotion as a whole* catholic
-and protestant alike. We all find it easy and natural to use such phrases as*
-of the clergy* 'saying mass', and of the laity* ' hearing mass'; or in other
-circles* 'Will you say the Eight?' or ' attending the early Service'. The
-ancients on the contrary habitually spoke of 'doing the eucharist' ( eucharis -
-tiamfacere )* 'performing the mysteries' (mysteria telein )* ' making the synaxis'
-{synaxin agein , collectam facere) and 'doing the oblation' (oblationem facere,
-prosphoran poiein ). And there is the further contrast* that while our
+is really there. The modern conception is not characteristic of any one
+'school of thought' in modern Anglicanism, or indeed confined to Anglicanism at all, but is true of modern Western devotion as a whole, catholic
+and protestant alike. We all find it easy and natural to use such phrases as,
+of the clergy, '*saying* mass', and of the laity, '*hearing* mass'; or in other
+circles, 'Will you *say* the Eight?' or '*attending* the early Service'. The
+ancients on the contrary habitually spoke of '*doing* the eucharist' (*eucharistiam facere*), '*performing* the mysteries' (*mysteria telein*), '*making* the synaxis'
+(*synaxin agein, collectam facere*) and '*doing* the oblation' (*oblationem facere, prosphoran poiein*).
+And there is the further contrast, that while our
 language implies a certain difference between the functions of the clergy
-and the laity, as between active and passive (' taking the service' and
-' attending the service'; ' saying ' and ' hearing ' mass), the indents used all
-their active language about 'doing' the liturgy quite indifferently of laity
-and clergy alike. The irreplaceable function of the celeb rant* his 'spedal
+and the laity, as between active and passive ('*taking* the service' and
+'*attending* the service'; '*saying*' and '*hearing*' mass), the ancients used all
+their active language about '*doing*' the liturgy quite indifferently of laity
+and clergy alike. The irreplaceable function of the celebrant, his 'special
 liturgy', was to 'make' the prayer; just as the irreplaceable function of the
-deacon or the people was to do something else which the celebrant did not
+deacon or the people was to *do* something else which the celebrant did not
 do. There was difference of function but no distinction in kind between
 the activities of the various orders in the worship of the whole church.
 
-This contrast between the modem Western and the an dent and primi¬
-tive conception of the liturgy as something 'said' and something 'done'
-could be carried* I think* a good deal deeper* into the rejilm of the whole
-psychological approach to the rite* and would prove illuminating in many
-directions. It would explain* for instance* what is to us very striking* the
-
-
-
-
-
-
-
+This contrast between the modem Western and the an dent and primitive conception of the liturgy as something 'said' and something 'done'
+could be carried, I think, a good deal deeper, into the realm of the whole
+psychological approach to the rite, and would prove illuminating in many
+directions. It would explain, for instance, what is to us very striking, the
 complete absence from the original outline of the rite of anything in the
 nature of 'communion devotions'. The ancient approach did not preoccupy
 itself at all with devout feelings, though it recognised that they would be
-there. It concentrated attention entirely on the sacramental act , as the
+there. It concentrated attention entirely on the sacramental *act*, as the
 expression of a will already intent on amendment of life, and as the occasion
 of its acceptance and sanctification by God; and so far as the liturgy was
 concerned, it left the matter at that, in a way which our more introspective
@@ -82,8 +66,7 @@ centuries, and spread to the West from there.) We need continually to be
 on our guard against taking our own essentially 'late' and specifically
 'Western' and 'Mediaeval' approach to eucharistic worship as the only
 or the original understanding of it. As Anglicans that is necessarily ours
-(I am not trying to be paradoxical) because the Anglican devotional tradi¬
-tion is exclusively grounded on the Western and Mediaeval devotional
+(I am not trying to be paradoxical) because the Anglican devotional tradition is exclusively grounded on the Western and Mediaeval devotional
 tradition. This is not a matter of 'party'; under all the party-labels and
 theological catchwords this devotional tradition is quite remarkably
 homogeneous, and betrays its origins at once under historical investigation.
@@ -105,25 +88,19 @@ to this day to witness by its provisions that she did so not so much on
 theological grounds as out of deference to a devotional instinct which is
 entirely a product of the Latin middle ages.
 
-Or take again the devotions our manuals commonly contain as 'Prepara¬
-tion for communion'. The 'Seven Prayers ascribed to S. Ambrose' are by
+Or take again the devotions our manuals commonly contain as 'Preparation for communion'. The 'Seven Prayers ascribed to S. Ambrose' are by
 Abbot John of Fecamp, of the early twelfth century. The prayer 'Almighty
-and everlasting God, behold I approach the sacrament of Thy only be-
-
-
-
-gotten Son . . .' is by S. Thomas Aquinas of the thirteenth century. The
+and everlasting God, behold I approach the sacrament of Thy only begotten Son...'
+is by S. Thomas Aquinas of the thirteenth century. The
 prayer after communion 'Most sweet Lord Jesus, pierce my soul with the
-wound of Thy love . . is by his contemporary, S. Bomventura, and so
+wound of Thy love... is by his contemporary, S. Bomventura, and so
 on. There is nothing new or specially 'Anglo-catholic' about the use of
 these and other mediaeval prayers by Anglicans. Versions of some of them
-are to be found in Sutton's Godly Meditations upon the Most Holy Sacrament
-of the Lord's Supper (1630) and in The New Manual of Devotions 1, of which
-the twenty-eighth edition was published in 1822. One of them has fur¬
-nished a prayer to the well-known manual of Bishop Walsh am How. Others
+are to be found in Sutton's *Godly Meditations upon the Most Holy Sacrament of the Lord's Supper* (1630) and in *The New Manual of Devotions*, of which
+the twenty-eighth edition was published in 1822. One of them has furnished a prayer to the well-known manual of Bishop Walsham How. Others
 were used in part by Bp. Simon Patrick of Ely in his Christian Sacrifice,
-first published in 1671 and republished four times in the fightpem-h
-century.1 They are not used out of reverence for their authors; they are
+first published in 1671 and republished four times in the eighteenth
+century.[^morning] They are not used out of reverence for their authors; they are
 generally printed anonymously. Their only appeal is tint they express
 faithfully what the devout Anglican communicant wants to say. And what
 he wants to say was said for the first time by the Latin Midc lie Ages.
@@ -150,46 +127,31 @@ sacrament which originally sent the Anglican clergy round to the awkward
 'North End'. (Incidentally, there are implications in the whole notion that
 'consecration' is a thing to be effected by the clergy, while Ihe laity merely
 'watch' and 'hear', which the student of mediaeval doctrine and, especially,
-mediaeval practice will recognise as familiar.) But the idea mitself that the
-laity should see the consecrated sacrament is not new in the sivtwmth
-century. Doubtless it was given then a new theological pretext. But devo-
-tionally it is only an echo of the mediaeval layman's plea, 'Heave it higher.
+mediaeval practice will recognise as familiar.) But the idea itself that the
+laity should see the consecrated sacrament is not new in the sixteenth
+century. Doubtless it was given then a new theological pretext. But devotionally it is only an echo of the mediaeval layman's plea, 'Heave it higher.
 Sir Priest!' when he could not see the elevated Host at the consecration.
-
-
-the
-
-
-1 Cf. also his translation of hymns by S. Thomas Aquinas On u
-Communion, publ. A.D. 1721. Cf. also the devotions by S. Ansehrj ;
-(twelfth century) recommended by Stanhope in 1701 and republish
-before the last edition in 1918. '
-
-
-morning before
-and S. Bernard
-ted several times
-
-
-
 This may sound fantastic until one looks for a moment at a devotional
-tradition which has not descended through the Latin middle ages. Id the East
+tradition which has not descended through the Latin middle ages. In the East
 the layman early came to feel that he ought not to see the consecration. The
 veil which hid the whole sanctuary at that moment was already coming into
 use in North Syria in the later fourth century. It spread widely, and was
 later reinforced elsewhere by a solid screen of masonry and painting, the
-ikonostasion , whose purpose was to prevent the laity from doing precisely
-what the Western Elevation was introduced to help them to do— to see the
+ikonostasion, whose purpose was to prevent the laity from doing precisely
+what the Western Elevation was introduced to help them to do---to see the
 sacrament at the consecration. This development was not forced upon the
 Eastern laity by the clergy; it was and is their own strong feeling about
 the matter, that they ought not to see the consecration. A devout and highly
 educated Orthodox layman, a former cabinet minister, has told me of the
 profound shock he received when he first attended an Anglican celebration
 (done, apparently, quite 'decently and in order') and witnessed what he
-called our 'strange publicity* in this. This is only the result of another
+called our 'strange publicity' in this. This is only the result of another
 devotional tradition than that of the Latin middle ages, which has formed
 and moulded our own, even when we seem to be most strongly reacting
 against it.
+
+[^morning]: Cf. also his translation of hymns by S. Thomas Aquinas On the morning before Communion, publ. A.D. 1721. Cf. also the devotions by S. Anselm and S. Bernard
+(twelfth century) recommended by Stanhope in 1701 and republished several times before the last edition in 1918.
 
 This question might be carried much further. But it is sufficient here to
 have indicated that there is a considerable difference between our own
@@ -201,7 +163,7 @@ devotional tradition just because it is Western and mediaeval in origin. It is
 not in itself any more or any less desirable to pray like the third century
 than like the thirteenth, provided always that we know what we are doing.
 But if we are to penetrate to the universal principles which underlie all
-eucharisdc worship, we must be able for the moment to think ourselves
+eucharistic worship, we must be able for the moment to think ourselves
 out of the particular devotional approach which is our own, and to free
 ourselves from the assumption that it is the only or the original approach.
 Otherwise it must operate as a barrier to all clear understanding of other
@@ -209,7 +171,7 @@ and older traditions, and so impoverish our own possibilities in worship.
 
 The first main distinction, then, which we have to bear in mind, is that
 the apostolic and primitive church regarded the eucharist as primarily an
-action, something 'done', not something 'said'; and that it had a clear and
+*action*, something 'done', not something 'said'; and that it had a clear and
 unhesitating grasp of the fact that this action was corporate , the united
 joint action of the whole church and not of the celebrant only. The prayer
 which the celebrant 'said' was not the predominant thing in the rite. It took
@@ -219,18 +181,12 @@ most important essential, but not to the exclusion of the essential character
 of the others.
 
 
-i6
-
-
-
-
-• Public and Private
+# Public and Private
 
 The second main distinction we have to bear in mind is this: We regard
 Christian worship in general, not excluding the eucharist, as essentially a
 public activity, in the sense that it ought to be open to all comers, and that
-the stranger (even the non-christian, though he may not be a communi¬
-cant) ought to be welcomed and even attracted to be present and to take
+the stranger (even the non-christian, though he may not be a communicant) ought to be welcomed and even attracted to be present and to take
 part. The apostolic and primitive church, on the contrary, regarded all
 Christian worship, and especially the eucharist, as a highly private activity,
 and rigidly excluded all strangers from taking any part in it whatsoever,
@@ -239,44 +195,35 @@ corporate, but it was not 'public'.
 
 Our own attitude is the result of living in a world which has been
 nominally Christian for fourteen or fifteen centuries. The attitude of the
-ancient church did not arise, however, from the circum* tances of a non-
-christian world, for it was adopted before opposition began, and continued
+ancient church did not arise, however, from the circumstances of a non-christian
+world, for it was adopted before opposition began, and continued
 in circumstances when it would have been quite easy to modify it. The
-fact is that Christian worship in itself, and especially the e icharist, was not
-by origin, and is not by nature intended to be, a 'public5 worship at all, in
-the sense that we have come to accept, but a highly exclurive thing, whose
+fact is that Christian worship in itself, and especially the eucharist, was not
+by origin, and is not by nature intended to be, a 'public' worship at all, in
+the sense that we have come to accept, but a highly *exclusive* thing, whose
 original setting is entirely domestic and private. This has had abiding
 results on its performance. Even in a nominally Christian world, the
 eucharist has always retained some of the characteristics of a private
-domestic gathering of 'the household of God5.1 I
+domestic gathering of 'the household of God'.[^eph2]
 
 Let us look for a moment at its beginnings. It was instituted not in a
-public place of worship but in an upper room of a private ijouse, in circum¬
-stances arranged with a seemingly deliberate secrecy,2 among a restricted
+public place of worship but in an upper room of a private house, in circumstances arranged with a seemingly deliberate secrecy,[^mark14] among a restricted
 company long selected and prepared. In the first years after the Ascension
 we do indeed still find the apostles and their followers frequenting a public
-worship, but it is the Jewish public worship of the temple and the syna¬
-gogue, in which they still felt at home. Their specifically Christian worship
+worship, but it is the Jewish public worship of the temple and the synagogue, in which they still felt at home. Their specifically Christian worship
 is from the first a domestic and private thing. They met in one another's
-houses for the Breaking of Bread.3 There was no Christian public worship
+houses for the Breaking of Bread.[^acts2] There was no Christian public worship
 in our sense at all.
 
 The jews did not exclude non-jews from attendance at their public
 worship in the synagogues, where they encouraged them, or from the
 outer court of the Temple where they at least tolerated then. But the rules
-which excluded all who were not jews, either by race or by a thorough¬
-going 'naturalisation' as proselytes, from all domestic intercourse with
+which excluded all who were not jews, either by race or by a thoroughgoing 'naturalisation' as proselytes, from all domestic intercourse with
 jews were strict. It was because of the specifically domestic character of
 Christian worship and especially the eucharist, that the admission to it of
 gentiles who had not passed into the church through judaism provoked the
 crisis between S. Paul and the jewish Christians which we can discern in
-'Eph. ii. 19. * Mark xiv. 13. • 4 \cts ii. 46.
-
-
-
-
-
-the N.T.,1 though we cannot trace the details of its settlement. In the
+the N.T.,[^nt] though we cannot trace the details of its settlement. In the
 circles and period from which our documents come the whole question
 was over and settled before they were written, and no longer excited a
 living interest. Perhaps the question never was properly settled in principle
@@ -286,8 +233,19 @@ forty years of the Last Supper what had begun as a small and exclusive
 jewish sect had become a large and swiftly growing but still rigidly exclusive
 gentile society which retained a small jewish wing.
 
+
+[^eph2]: Eph. ii. 19.
+
+[^mark14]: Mark xiv. 13.
+
+[^acts2]: Acts ii. 46.
+
+
+
+
+
 This left the question of whether Christianity was to develop into a
-public worship still an open one. In Syria the jewish Christians dung with a
+public worship still an open one. In Syria the jewish Christians clung with a
 pathetic loyalty to their double allegiance for centuries, and maintained a
 jewish public worship either in the ordinary synagogues or in public
 synagogue assemblies of their own. But to the gentile churches the matter
@@ -303,7 +261,7 @@ all, in the face of all the needs of missionary propaganda. The state was not
 yet officially hostile, and it would have been comparatively easy to organise
 some sort of public worship, open to all who might chance to enter. There
 was, for instance, a time when S. Paul was 'lecturing daily in the school of
-one Tyrannus' at Ephesus2 which might well have proved the starting
+one Tyrannus' at Ephesus[^moreacts] which might well have proved the starting
 point of such a development, and doubtless there were many such moments.
 What decisively prevented any such idea was the rigidly exclusive and
 domestic character of specifically Christian worship, and especially of the
@@ -311,53 +269,42 @@ eucharist. Thus early Christian worship developed along its own inherent
 and original line of exclusiveness even in the gentile churches.
 
 It was not that the church did not desire converts; she was ardently
-missionary to all who would hear, as jews and pagans were quick to com¬
-plain. But propaganda meetings were rigidly separated from 'worship', so
+missionary to all who would hear, as jews and pagans were quick to complain.
+But propaganda meetings were rigidly separated from 'worship', so
 that they were not even accompanied by prayer. They were confined to the
 announcing of the Christian message by the reading of the scriptures and
-oral instruction, and then all who were not already of the 'laity9 by baptism
-and confirmation—even those who were already convinced of the truth of
-the gospel but had not yet received those sacraments— were invariably
+oral instruction, and then all who were not already of the 'laity' by baptism
+and confirmation---even those who were already convinced of the truth of
+the gospel but had not yet received those sacraments---were invariably
 turned out before prayer of any kind was offered, let alone the eucharist.
 Thus Christianity was able to dispense with the erection of any sort of
-special buildings for its worship for at least a century and a half, andcon-
-3Acts x.-xv.; Gal. i. and ii., etc. * Acts xix. 9.
-
-
-i8
-
-
-
-
-centrated itself instead in those 'house-churches* which meet us every¬
-where in the N.T. and the 2nd century. In these the exclu sive and domestic
-character of its eucharistic worship was entirely at home., and their atmos¬
-phere also informed the spirit and the arrangements of the liturgical wor¬
-ship at the synaxis or syneleusis , the non-eucharistic 'general meeting* of
+special buildings for its worship for at least a century and a half, and
+concentrated itself instead in those 'house-churches* which meet us everywhere in the N.T. and the 2nd century. In these the exclusive and domestic
+character of its eucharistic worship was entirely at home., and their atmosphere also informed the spirit and the arrangements of the liturgical worship at the *synaxis* or *syneleusis*, the non-eucharistic 'general meeting* of
 the whole local church. It was this originally domestic spirit of Christian
 worship as much as anything else that preserved the clear understanding
 of its corporate nature. The understanding of this began to fade at once
-when it was transformed into a 'public* worship in the great basilicas of
+when it was transformed into a 'public' worship in the great basilicas of
 the fourth century.
 
-Nevertheless, the exclusive character of eucharistic worship still con¬
-tinued to manifest itself, though in a different way, after ii : had taken on the
-new character of a truly public worship in a nominally cliristian world. In
+
+[^nt]: Acts x.-xv.; Gal. i. and ii., etc.
+
+[^moreacts]: Acts xix. 9.
+
+
+Nevertheless, the exclusive character of eucharistic worship still continued to manifest itself, though in a different way, after it had taken on the
+new character of a truly public worship in a nominally christian world. In
 the first three centuries to be present at the eucharist virtually meant being
 a communicant. The Christian had a personal qualification for being
 present, baptism and confirmation. Before receiving these sacraments he
-was required to make an explicit statement that he shared xht faith of the
-church in the revelation and redemption by Jesus Christ,1 Without this he
-could not be of that 'household of faith*2 whose domestic worship the
-eucharist was. It was the indiscriminate admission to baptism and confir¬
-mation of the infant children of Christian parents when all society began to
-turn nominally Christian which was at the root of that decline of lay com¬
-munion which set in during the fourth and fifth centuries. This reached
-its lowest point in the West in the seventh century, ana was met by the
-establishment of a rule during the ninth century that laymen must commu¬
-nicate once a year at Easter at the least. In the East, where even this mini¬
-mum rule was not formally established, many devout laity ceased alto¬
-gether to communicate for many years, while continuing regularly to
+was required to make an explicit statement that he shared the *faith* of the
+church in the revelation and redemption by Jesus Christ,[^redemp] Without this he
+could not be of that 'household of faith'[^gal6] whose domestic worship the
+eucharist was. It was the indiscriminate admission to baptism and confirmation of the infant children of Christian parents when all society began to
+turn nominally Christian which was at the root of that decline of lay communion which set in during the fourth and fifth centuries. This reached
+its lowest point in the West in the seventh century, and was met by the
+establishment of a rule during the ninth century that laymen must communicate once a year at Easter at the least. In the East, where even this minimum rule was not formally established, many devout laity ceased altogether to communicate for many years, while continuing regularly to
 attend the liturgy. The clergy strove everywhere to avert this decline of
 communion. Sermons abound in the works of the Fathers, especially in
 those of the West, entreating and exhorting the laity to communicate more
@@ -368,20 +315,17 @@ more frequent communion, by the odd device of making it a statutory
 duty of the citizen, and by forbidding the clergy to celebrate at all without
 three lay communicants at the least, quite failed of their object. The chief
 practical results of these measures were a certain amount of profanation of
+the sacrament as a political qualification for public office, and the prevention of celebrations by the lack of lay communicants.
 
-1 This is, of course, still retained in the Book of Common Prayer. C/. the ques¬
-tions and answers before baptism, 'Dost thou believe* the Apostles* Creed? 'All this
-I stedfastly believe.' 'Wilt thou be baptised in this faith?* C/i also the bishop's
-question of candidates for confirmation, *. . . acknowledging yourselves bound to
-believe and to do all those things which your Godfathers and Godmothers then under¬
-took for you?* |
+[^redemp]: This is, of course, still retained in the Book of Common Prayer. *Cf.* the questions and answers before baptism, 'Dost thou believe' the Apostles' Creed? 'All this
+I stedfastly believe.' 'Wilt thou be baptised in this faith?' *Cf* also the bishop's
+question of candidates for confirmation, '...acknowledging yourselves bound to
+believe and to do all those things which your Godfathers and Godmothers then undertook for you?'
 
-8 Gal. vi. io.
-
+[^gal6]: Gal. vi. 10.
 
 
-the sacrament as a political qualification for public office, and the preven¬
-tion of celebrations by the lack of lay communicants.
+
 
 There seems to be a deep underlying reason for this universal refusal of
 the laity in all churches to receive holy communion with any frequency.
@@ -392,42 +336,54 @@ intended to be 'for everybody'. And since 'everybody' was now equally
 qualified in theory by having received baptism and confirmation, the only
 line of demarcation which remained was that between clergy and laity.
 Between the seventh century and the nineteenth all over Christendom the
-clergy were normally the only really frequent communicants. The de-
-christianisation of society in general in the nineteenth and twentieth
-centuries has once more marked out the practising Christian laity as mem¬
-bers of 'the household of God',1 and so included them again within that
+clergy were normally the only really frequent communicants. The de-christianisation of society in general in the nineteenth and twentieth
+centuries has once more marked out the practising Christian laity as members of 'the household of God',[^household] and so included them again within that
 'exclusiveness' which the eucharist has always been instinctively felt to
 demand. That seems to be why the laity in all communions alike have
 begun during this period to respond for the first time to the exhortations
 which the clergy never entirely ceased to make to them to communicate
-more often.2
+more often.[^often]
 
-Wc have now to describe the form and arrangement of this domestic
-gathering of 'the family of God, which is the church of the living God'.8
+We have now to describe the form and arrangement of this domestic
+gathering of 'the family of God, which is the church of the living God'.[^1tim3]
 
-The 'Church'
+# The 'Church'
 
-Until the third century the word 'church' {ecclesia) means invariably not
-the building for Christian worship4 but the solemn assembly for the liturgy,
+Until the third century the word 'church' (*ecclesia*) means invariably *not*
+the building for Christian worship[^for] but the solemn assembly for the liturgy,
 and by extension those who have a right to take part in this. There were of
 course plenty of other meetings of groups of Christians in one another's
-houses for prayer and edification and for the agape or 'Lord's supper' (not
+houses for prayer and edification and for the *agape* or 'Lord's supper' (not
+to be confused with the eucharist). But these gatherings were never called
+'*ecclesia*', 'the general assembly and church of the first-born',[^firstborn] as the
+Episde to the Hebrews terms it, but *syneleuseis* or 'meetings'. The distinction between them lay partly in the corporate all-ijnclusive nature of
+the ecclesia, which every Christian had a right and a duty to attend; whereas
+the syneleuseis were groups of Christian friends and acquaintances. The
+phrase is constant in early Christian authors from S. Paul onwards that the
+ecclesia is a 'coming together *epi to auto*', (or *eis to hen*) not merely 'in one
+place', but almost in a technical sense, of the 'general assembly'. But above
+all what distinguished the liturgical ecclesia from even the largest private
+meeting was the official presence of the liturgical miiistry, the bishop,
+presbyters and deacons, and their exercise there of those special 'liturgical'
+functions in which they were irreplaceable. 'Without these it is not called
+an *ecclesia*.[^tralles]
 
-1 Eph. ii. 19.
 
-* The dependence of frequent lay communion on the existence of openly non-
-christian surroundings, at least in the West, is very remarkable indeed when it is
+[^household]: Eph. ii. 19.
+
+[^often]: The dependence of frequent lay communion on the existence of openly non-christian
+surroundings, at least in the West, is very remarkable indeed when it is
 examined historically. And it continues. I remember the late Cardinal Verdier
-telling me that in France, where la communion friquente has been preached perhaps
+telling me that in France, where *la communion fréquente* has been preached perhaps
 more successfully than anywhere else in our generation, the results in practice were
 still largely confined to Paris, the big towns and certain districts. Elsewhere, where
 a peasant population mostly retains the social tradition of Catholicism in daily life,
 the old rule of lay communion at Easter only is still general, despite vigorous
 propaganda in favour of frequency.
 
-a 1 Tim. iii. 15.
+[^1tim3]: 1 Tim. iii. 15.
 
-4 It used to be said that the first use of ecclesia for a building occurs in the
+[^for]: It used to be said that the first use of ecclesia for a building occurs in the
 Chronicle of Edessa (a small 'native* state on the frontier of the empire in N.E.
 Syria) for the year A.D. 201, when 'the ecclesia of the Christians* there was damaged
 by a flood. But the authenticity of this passage in this chronicle has been challenged.
@@ -438,239 +394,200 @@ fourth centuries were therefore at work in Edessa in the later second century.
 
 
 
-
-
-to be confused with the eucharist). But these gatherings were never called
-'ecclesia9, 'the general assembly and church of the first-born5,1 as the
-Episde to the Hebrews terms it, but syneleuseis or 'meetings5. The dis¬
-tinction between them lay partly in the corporate all-ijnclusive nature of
-the ecclesia, which every Christian had a right and a duty to attend; whereas
-the syneleuseis were groups of Christian friends and acquaintances. The
-phrase is constant in early Christian authors from S. Paul onwards that the
-ecclesia is a 'coming together epi to auto9, (or eis to hen ) not merely 'in one
-place5, but almost in a technical sense, of the 'general assembly5. But above
-all what distinguished the liturgical ecclesia from even the largest private
-meeting was the official presence of the liturgical miiistry, the bishop,
-presbyters and deacons, and their exercise there of those special 'liturgical5
-functions in which they were irreplaceable. 'Without these it is not called
-an ecclesia9?
-
 We get a vivid little side-light on such 'private meetings5 of Christian
-groups for prayer and instruction in the contemporary record (from short¬
-hand notes taken in court) of the cross-examination of the Christian layman
-S. Justin, during the trial which ended in his martyrdom 'a.d. 165).
+groups for prayer and instruction in the contemporary record (from shorthand notes taken in court) of the cross-examination of the Christian layman
+S. Justin, during the trial which ended in his martyrdom (A.D. 165).
 
-'Rusticus, Prefect of Rome, asked: "Where do you meet?55 Justin said,
+'Rusticus, Prefect of Rome, asked: "Where do you meet?" Justin said,
 "Where each one chooses and can. Do you really suppose we all meet in
-the same place {epi to auto)} It is not so at all. For because the God of
+the same place (*epi to auto*)? It is not so at all. For because the God of
 Christians is not circumscribed by place, but is invisible and fills all
-heaven and earth, He is worshipped and glorified by the faithful any¬
-where.55 Rusticus the Prefect said, "Tell me, where do you meet, or in
-what place do you collect your disciples?55 Justin said, "This is my second
+heaven and earth, He is worshipped and glorified by the faithful anywhere."
+Rusticus the Prefect said, "Tell me, where do you meet, or in
+what place do you collect your disciples?" Justin said, "This is my second
 stay in Rome, and I have lodgings above one Martm by the baths of
 Timothy; and the whole time I have known no other meeting-place
-( syneleusis ) but this. And if any one desired instruction from me, I have
-been accustomed there to impart to him the teachings of the truth.55
-Rusticus the Prefect said, "Well then, are you a Christian?55 Justin said,
-"Yes, I am a Christian.55 53
+(*syneleusis*) but this. And if any one desired instruction from me, I have
+been accustomed there to impart to him the teachings of the truth."
+Rusticus the Prefect said, "Well then, are you a christian?" Justin said,
+"Yes, I am a Christian."'[^actajustinii]
 
-This confession sealed Justin5s fate, and the Prefect turns at once to the
+This confession sealed Justin's fate, and the Prefect turns at once to the
 examination of the litde group of six men and one woman arrested with
 him in his lodgings, who also confessed and shared his martyrdom. But
-Justin in his answers is deliberately hedging behind the word syneleusis , to
-avoid imperilling the ecclesia by revealing its meeting place. Ten years
+Justin in his answers is deliberately hedging behind the word *syneleusis*, to
+avoid imperilling the *ecclesia* by revealing its meeting place. Ten years
 before his arrest he had described in his Apology (65) how the catechumen
 was brought from the private instructions in which he hid been prepared
-for baptism to where 'the brethren have their synaxis 5 (public meeting)
+for baptism to where 'the brethren have their *synaxis*' (public meeting)
 for the eucharist and first communion; and how (67) 'On the day which is
-called Sunday there is a general {epi to auto) meeting of all who live in the
-
-1 Heb. xii. 23.
-
-* S. Ignatius (second bishop of Antioch in Syria, martyred c. A.D. 115), Epistle to
-the church of Tralles , iii. I.
-
-8 Acta Justini iii.
-
-
-THE PERFORMANCE OF THE LITURGY zx
-
-cities or the countryside*, for the liturgical synaxis and eucharist under the
+called Sunday there is a general (epi to auto) meeting of all who live in the
+cities or the countryside', for the liturgical synaxis and eucharist under the
 bishop.
 
-It was at the ecclesia—in 'the church*—alone that a Christian could fulfil
-his personal 'liturgy*, that divinely-given personal part in the corporate act
+
+[^firstborn]: Heb. xii. 23.
+
+[^tralles]: S. Ignatius (second bishop of Antioch in Syria, martyred c. A.D. 115), Epistle to
+the church of Tralles , iii. I.
+
+[^actajustinii]: Acta Justini iii.
+
+
+It was at the *ecclesia*---in 'the church'---alone that a Christian could fulfil
+his personal 'liturgy', that divinely-given personal part in the corporate act
 of the church, the eucharist which expressed before God the vital being of
 the church and each of its members. The greatest emphasis was always laid
 upon the duty of being present at this, for which no group-meeting could
 be a substitute. Thus S. Ignatius writes to the Christians of Magnesia in
-Asia Minor, cas the Lord did nothing without the Father . . . so neither do
+Asia Minor, cas the Lord did nothing without the Father... so neither do
 you anything without the bishop and presbyters. And attempt not to
 suppose anything to be right for yourselves apart (from others). But at the
-general meeting (epi to auto ) let there be one prayer, one supplication, one
-mind, one hope, in love and joy unblameable. ... Be zealous to come to¬
-gether, all of you, as to one temple, even God; as to one altar, even to one
-Jesus Christ. . . .'x So he writes to the church of Philadelphia, 'Be careful
+general meeting (*epi to auto*) let there be one prayer, one supplication, one
+mind, one hope, in love and joy unblameable. ... Be zealous to come together, all of you, as to one temple, even God; as to one altar, even to one
+Jesus Christ...'[^magn] So he writes to the church of Philadelphia, 'Be careful
 to observe one eucharist, for there is one Flesh of our Lord Jesus Christ
 and one Cup unto union in His Blood; there is one altar, as there is one
-bishop together with the presbytery and the deacons*.2
+bishop together with the presbytery and the deacons'.[^phil]
 
 We shall meet again this insistence on a single eucharistic assembly of
 the whole church, bishop, presbyters, deacons and laity together. This
 always remained the ideal, until it was finally lost to sight in the later
 middle ages. But the growth of numbers and the size of the great cities
-early made it impossible to fulfil it in practice; and Ignatius already recog¬
-nises that the bishop may have to delegate his 'special liturgy' to others at
+early made it impossible to fulfil it in practice; and Ignatius already recognises that the bishop may have to delegate his 'special liturgy' to others at
 minor eucharistic assemblies: 'Let that be accounted a valid eucharist
 which is either under the bishop or under one to whom the bishop has
-assigned this*.3 The last church to abandon the tradition of a single
+assigned this'.[^smyr] The last church to abandon the tradition of a single
 eucharist under the bishop as at least an ideal was the church of the city
 of Rome. There the Pope's 'stational mass' at which he was assisted by
 representatives of the whole clergy and laity of the city continued as the
 central eucharistic observance right down to the fourteenth century, and
 did not wholly die out until 1870. Of course there were other celebrations
-simultaneously in the 'Tides' or parish churches. But for centuries it was
-the custom at Rome to despatch to each of these by an acolyte thzfermen -
-turn, a fragment from the Breads consecrated by the Pope at 'the* eucharist
+simultaneously in the 'Titles' or parish churches. But for centuries it was
+the custom at Rome to despatch to each of these by an acolyte the *fermentum*,
+a fragment from the Breads consecrated by the Pope at 'the' eucharist
 of the whole church, to be placed in the Chalice at every parish eucharist,
-in token that each of these was still in Ignatius* phrase, 'under the bishop',
-as the 'liturgy' of the presbyter to whom 'the bishop had assigned* it.
+in token that each of these was still in Ignatius' phrase, 'under the bishop',
+as the 'liturgy' of the presbyter to whom 'the bishop had assigned' it.
 
 The fact that the whole church or a very large part of it was expected to
 be present at the weekly Sunday ecclesia forced the church from the outset
-
-1 Ignatius, Ep. to Magnesians, vii. 1 and 2 (A.D. 115).
-
-2 Ignatius, Ep. to Philadelphians, iv. 1. ...
-
-8 Ignatius, Ep. to Smyrnaeans, viii. 1. (N.B. The bishop or his delegate is not yet
-thought of as the 'celebrant* of the eucharist, which is the act of the whole church
-'under* the presidency of the bishop.)
-
-
-
-
-
-
 to hold this in the houses of its wealthier members, for there alone could it
 be accommodated in a domestic setting. Certain families of Roman nobles
 had been attracted to the church, and even, perhaps, furnished martyrs for
 the faith, before the end of the first century. And fortunately the great
 Roman mansion of the period offered in its traditional lay-out certain
-arrangements not found in the tenements in which the mass of the popu¬
-lation lived, which precisely suited the needs of the church .
+arrangements not found in the tenements in which the mass of the population lived, which precisely suited the needs of the church.
+
+
+[^magn]: Ignatius, Ep. to Magnesians, vii. 1 and 2 (A.D. 115).
+
+[^phil]: 2 Ignatius, Ep. to Philadelphians, iv. 1.
+
+[^smyr]: Ignatius, Ep. to Smyrnaeans, viii. 1. (N.B. The bishop or his delegate is not yet
+thought of as the 'celebrant* of the eucharist, which is the act of the whole church
+'under* the presidency of the bishop.)
+
 
 The domestic apartments of the noble family were a modem addition to
-the traditional scheme of old Roman houses, and lay ai: the back of the
-palace. With typical Roman conservatism the front hah' of the patrician
+the traditional scheme of old Roman houses, and lay at the back of the
+palace. With typical Roman conservatism the front half of the patrician
 great house in the first century retained for its public rooms the exact
 ground-plan of the peasant's hut of the first Latin settlements twelve or
 fifteen hundred years before, though, of course, immensely enlarged and
-embellished. The entrance hall ( vestibulum ) led to a large pillared hall,
-the atrium , which was always lighted by skylights or open to the air in the
+embellished. The entrance hall (*vestibulum*) led to a large pillared hall,
+the *atrium*, which was always lighted by skylights or open to the air in the
 centre. This formed, as it were, a broad nave with narrow aisles. At the
 further end from the entrance, and generally forming a dais up one or two
-steps, was a further room, open along its whole front t > the atrium ; this
-inner room was known as the tablinum . The central part of this (forming a
+steps, was a further room, open along its whole front to the *atrium*; this
+inner room was known as the *tablinum*. The central part of this (forming a
 sort of chancel) was separated from its side-portions, the aloe or 'wings'
-(= choir-aisles) by low walls or pierced screens. Behind the tablinum a
-further door led to the private apartments and domest c quarters of the
+(= choir-aisles) by low walls or pierced screens. Behind the *tablinum* a
+further door led to the private apartments and domestic quarters of the
 house.
 
 The tablinum represents the original log-cabin of the primitive settler,
-with a lean-to (the aloe) on either side. The atrium was the old fore-court
-or farmyard, roofed over—( atrium displuviatum = 'foi e-court sheltered
-from the rain' was its full name)—and the rooms whicti opened off it at
+with a lean-to (the *alae*) on either side. The *atrium* was the old fore-court
+or farmyard, roofed over—(*atrium displuviatum* = 'fore-court sheltered
+from the rain' was its full name)—and the rooms which opened off it at
 the sides represented the old farm-buildings and sheds of the steading.
 But the intense conservatism of the Roman patricians preserved more
-than the mere plan of their ancestral huts; it rigorously ke pt up the memory
+than the mere plan of their ancestral huts; it rigorously kept up the memory
 of their primitive fittings. Let into the floor of the atrium was always a large
-tank of water, the impluvium , representing the original well or pond beside
+tank of water, the *impluvium*, representing the original well or pond beside
 which the form had been built. Between this and the entrance to the
-tablinum there stood always a fixed stone table, the narkbulum, the 'chop¬
-ping-block* outside the door of the hut. |
+*tablinum* there stood always a fixed stone table, the *cartibulum*, the 'chopping-block' outside the door of the hut.
 
-The tablinum, the original home, was revered as the family shrine, even
+The *tablinum*, the original home, was revered as the family shrine, even
 though it was also used as a reception room. There in a pagan household
 was the sacred hearth; there stood the altar of the Lads and Penates , the
 ancestral spirits and the gods of hearth and home. There at the marriage of
 the heir was placed the nuptial bed from which the old line should be
 continued. When the whole patrician clan met in family conclave or for
-family rites, there was placed the great chair of the paterfamilias, the head
-of the dan, and around him sat the heads of the junior branches, while the
+family rites, there was placed the great chair of the *paterfamilias*, the head
+of the clan, and around him sat the heads of the junior branches, while the
 younger members and dependents stood assembled facing them in the
-
-
-
-
-
-atrium. On the walls of the alae and the atrium were hung the trophies and
+*atrium*. On the walls of the *alae* and the *atrium* were hung the trophies and
 portraits of generation upon generation of nobles who in the past had
 brought honour to the name and house.
 
-Here ready to hand was the ideal setting for the church's 'domestic*
+Here ready to hand was the ideal setting for the church's 'domestic'
 worship at the eucharist, in surroundings which spoke for themselves of
 the noblest traditions of family life. The quaint old images of the household
 gods and their altar must go, of course, along with the sacred hearth and its
-undying fire. All else was exactly what was needed. The chair of the pater¬
-familias became the bishop's throne; the heads of families were replaced by
+undying fire. All else was exactly what was needed. The chair of the *paterfamilias* became the bishop's throne; the heads of families were replaced by
 the presbyters, and the clansmen by the laity, the members of the household
 of God. Virgins and widows and any others for whom it might be desirable
 to avoid the crowding in the atrium could be placed behind the screens of
-the alae. At the back near the door, whpre the clients and slaves of the
-patrician house—attached to it but not of it—had once stood at its assem¬
-blies, were now to be found the catechumens and enquirers, attached to
+the *alae*. At the back near the door, where the clients and slaves of the
+patrician house—attached to it but not of it—had once stood at its assemblies, were now to be found the catechumens and enquirers, attached to
 the church but not yet members of it. The place of the stone table was that
-of the Christian altar; the tank of the impluvium would serve for the solemn
+of the Christian altar; the tank of the *impluvium* would serve for the solemn
 immersion of baptism in the presence of the whole church. When the
 'candidates' ( = 'clothed in white') emerged, they could dry in one of the
 side rooms; and then, clothed in the white linen garments they received
-after baptism in token that they had entered the kingdom of God1, they
+after baptism in token that they had entered the kingdom of God[^kingdom], they
 were led straight to the bishop to receive the unction of confirmation.
 This was what actually made them members of the 'order' of laity, with
-whom they would henceforward stand in the ecclesia. The dining room of
-the house (triclinium) which usually opened off the atrium could be used
-when needed for the Christian 'love-feast' (agape or 'the Lord's supper';
-by the second century this had lost its original connection with the eucha-
-rist, if indeed it had much connection with it even in later apostolic times).2
+whom they would henceforward stand in the *ecclesia*. The dining room of
+the house (*triclinium*) which usually opened off the atrium could be used
+when needed for the Christian 'love-feast' (*agape* or 'the Lord's supper';
+by the second century this had lost its original connection with the eucharist,
+if indeed it had much connection with it even in later apostolic times).
 
 The only addition to the furnishings of such a house which Christian
 worship required was a raised pulpit or reading-desk from which the lector
 could make the lessons heard, and on the steps of which the soloists could
 stand to sing. (Hence the name 'gradual' for the oldest chant of the liturgy,
-the psalm between the epistle and gospel lections, from gradus = 'a step').
+the psalm between the epistle and gospel lections, from *gradus* = 'a step').
 Beside the lectern at vigil services was placed a large lamp-stand or else a
 great taper, to give light to the lector. It was the business of the deacon as
 the general 'servant of the church' to place this ready burning, or to light
-it and bless it, when it was required. This blessing of the lamp is a survi¬
-val of jewish practice into Christian worship. The chief continuing survival
+it and bless it, when it was required. This blessing of the lamp is a survival of jewish practice into Christian worship. The chief continuing survival
 of this originally utilitarian ritual is seen to-day in the paschal candle of
 the Roman rite, which the deacon still lights and blesses beside the lectern
-at the beginning of the Easter vigil service on Holy Saturday.3
+at the beginning of the Easter vigil service on Holy Saturday.[^fire]
 
-1 Cf. Rev. iv. 5; vii. 9; xix. 14. ^ t . 1 Cf. p. 260.
-
-3 The symbolic blessing of fire which now precedes the deacon s blessmg of the
-vigil light is a late (eleventh cent.) intrusion into the Roman rite, from Galilean
+[^kingdom]: Cf. Rev. iv. 5; vii. 9; xix. 14.
 
 
-
-
+[^fire]: The symbolic blessing of fire which now precedes the deacon s blessmg of the
+vigil light is a late (eleventh cent.) intrusion into the Roman rite, from Gallican
+sources, of a ceremony already in use at Jerusalem before the end of the fourth
+century. The original Roman beginning of the vigil is the practical one of getting
+a light to hold the service by.
 
 
 Thus Christian worship was normally carried out during the centuries of
-persecution, not by any means in the secrecy and squalor which is popu¬
-larly associated with 'the catacombs', though in the strict privacy and se¬
-clusion which Roman tradition attached to the home. The surroundings
-might inde ed have about them not a little grandeur in the great atrium of a
+persecution, not by any means in the secrecy and squalor which is popularly associated with 'the catacombs', though in the strict privacy and seclusion which Roman tradition attached to the home. The surroundings
+might indeed have about them not a little grandeur in the great atrium of a
 Roman palace with its marbles and mosaics and rich metal furnishings.
 We get a vivid little picture of the possibilities of such domestic worship
 even in much less impressive surroundings from the official report of the
-seizure of the Christian place of worship at Cirta1 in North Africa, at the
-beginning of the last great persecution in a.d. 303. It happens to have sur¬
-vived because the report of the occasion officially filed in the municipal
+seizure of the Christian place of worship at Cirta[^cirta] in North Africa, at the
+beginning of the last great persecution in a.d. 303. It happens to have survived because the report of the occasion officially filed in the municipal
 archives was put in as evidence in a cause celebre in the African courts half
-a generat ion later.
+a generation later.
 
 'In the viiith consulship of Diocletian and the viith of Maximian on the
 xivth day before the Kalends of June (May 19th, 303 a.d.) from the official
@@ -678,47 +595,39 @@ acts of Munatus Felix, high-priest (of the emperor) for life and Warden
 of the Colony of the Cirtensians.
 
 'Upon arrival at the house where the Christians customarily met, Felix,
-high-pr est etc. said to the bishop Paul: "Bring forth the scriptures of your
+high-priest etc. said to the bishop Paul: "Bring forth the scriptures of your
 law and anything else you have here, as has been ordered by the edict, that
 you may carry out the law." Paul the bishop said: "The lectors have the
 scriptures, but we surrender what we have got here." Felix, high-priest
 etc. said to Paul the bishop: "Point out the lectors or send for them." Paul
 etc. said: "You know who they all are." Felix etc. said: "We do not know
-them.' Paul etc. said: "Your staff know them, that is Edusius and Junius
-the notary clerks." Felix etc. said: "Leaving aside the question of the lec¬
-tors, whom my staff will identify, surrender what you have here." Paul the
+them." Paul etc. said: "Your staff know them, that is Edusius and Junius
+the notary clerks." Felix etc. said: "Leaving aside the question of the lectors, whom my staff will identify, surrender what you have here." Paul the
 bishop sat down, with Montanus and Victor of Deiisatelium and Memorius
 the presbyters, the deacons Mars and Helios standing by him, Marcuclius,
-Catuliinus, Silvanus and Carosus the subdeacons, Januarius, Maracius,
+Catullinus, Silvanus and Carosus the subdeacons, Januarius, Maracius,
 Fructuosus, Miggin, Satuminus, Victor and the other sextons standing
 present, and Victor of Aufidum writing before them the inventory thus:
 
-2 golden chalices
-item 6 silver chalices
-item 6 silver dishes
-item a silver bowl
-item 7 silver lamps
-item 2 torches
-
-item 7 short bronze candlesticks with their lamps
-item 11 bronze lamps with their chains
-
-sources, of a ceremony already in use at Jerusalem before the end of the fourth
-century. The original Roman beginning of the vigil is the practical one of getting
-a light to hold the service by.
-
-1 Now Constantine, in Algeria.
-
+- 2 golden chalices
+- item 6 silver chalices
+- item 6 silver dishes
+- item a silver bowl
+- item 7 silver lamps
+- item 2 torches
+- item 7 short bronze candlesticks with their lamps
+- item 11 bronze lamps with their chains
+- item 82 women's tunics[^tunics]
+- item 38 veils
+- item 16 men's tunics
+- item 13 pairs of men's slippers
+- item 47 pairs of women's slippers
+- item 18 pairs of clogs[^clogs]
 
 
+[^cirta]: Now Constantine, in Algeria.
 
 
-item 82 women's tunics1
-item 38 veils
-item 16 men's tunics
-item 13 pairs of men's slippers
-item 47 pairs of women's slippers
-item 18 pairs of clogs2
 
 Felix etc. said to Marcuclius, Silvanus and Carosus the sextons, "Bring
 out all you have here." Silvanus and Carosus said: "We have brought out
@@ -741,12 +650,10 @@ Felix etc. said to them: "If you don't know where they are, tell us their
 names." Catullinus and Marcuclius said: "We are not informers. Here we
 stand. Command us to be executed." Felix said: "Put them under arrest." '
 
-The account goes on in the same meticulous photographic detail, recor¬
-ded in the shorthand of the public slave standing behind Felix, to recount
+The account goes on in the same meticulous photographic detail, recorded in the shorthand of the public slave standing behind Felix, to recount
 the search of the lectors' houses. Every word, every action is pitilessly
 noted, so that each man's exact responsibility can be fixed if the record ever
-has to be produced in court; how one lector was a tailor; how the school¬
-master, evidently the copyist of the local church, was found with two
+has to be produced in court; how one lector was a tailor; how the schoolmaster, evidently the copyist of the local church, was found with two
 books and some loose quires still unbound; how the wife of one of the
 lectors surrendered six books lest her absent husband be accused of hiding
 them; and how the public slave nicknamed 'The Ox' was sent in to search
@@ -754,34 +661,23 @@ her house and see if he could find more, and reported 'I have searched and
 found nothing.' The veil of the centuries seldom wears so thin as in that
 piercing moment when Paul the bishop silently sat down, for the last time,
 on his episcopal throne; and his presbyters came and sat around him as
-usual, and the deacons took their stand on either side—almost automati¬
-cally—as they had done so often at mass, to watch the heathen high-priest
-
-1 These and the fallowing items are for use at solemn baptism.
-
-2 1 have no idea what these were for. Perhaps for baptism, or possibly some
-Christian had left them there to be called for later.
-
-
-D.S.L.
-
-
-
-
-
-
-
-
+usual, and the deacons took their stand on either side—almost automatically—as they had done so often at mass, to watch the heathen high-priest
 pile together before their eyes the sacramental vessels which their own
 hands had handled. And the level voice of the clerk Victor of Aufidum
 making the inventory goes on—'Two gold chalices—six silver chalices —
 six silver dishes—. .
 
+
+[^tunics]: These and the fallowing items are for use at solemn baptism.
+
+[^clogs]: 1 have no idea what these were for. Perhaps for baptism, or possibly some
+Christian had left them there to be called for later.
+
+
 They sat through it all in silence, even when the two subdeacons made
-their gallant useless refusal to betray men whose nam< :s were already per¬
-fectly well known. What could they have said? To have surrendered the
+their gallant useless refusal to betray men whose names were already perfectly well known. What could they have said? To have surrendered the
 scriptures and the sacred vessels was 'apostasy', still for clerics (though not
-for laymen) the irremissible sin, for which there was r o possible penance.
+for laymen) the irremissible sin, for which there was no possible penance.
 And they knew it; Felix knew it; even the grinning public slaves knew it.
 They had saved their lives—but they had all irremedably forfeited their
 orders in that quarter of an hour. I know no more me ving picture of the
@@ -794,8 +690,7 @@ sixteen centuries ago.
 What is more to our immediate purpose, the church of Cirta was a small
 church in an unimportant provincial town. It had not vet needed to build
 itself a basilica as many of the more thriving churches had done or begun to
-do in the later third century, but still worshipped in the old way in a con¬
-verted private house. The majority of its clergy were quite evidently 'of
+do in the later third century, but still worshipped in the old way in a converted private house. The majority of its clergy were quite evidently 'of
 the people.' But they had a collection of church plate which few parish
 churches in England at the present day could rival.
 
@@ -812,8 +707,7 @@ already have semi-circular tablina. The plan of the bas lica with an apse
 which was thus formed had been coming into general use for various public
 buildings for some time. The alae> which even in private houses often
 
-1 The first exception is found in Constantine*s churches at Jerusalem and Bethle¬
-hem, built between A.D. 320 and 330, which were modelled on Syrian pagan
+1 The first exception is found in Constantine*s churches at Jerusalem and Bethlehem, built between A.D. 320 and 330, which were modelled on Syrian pagan
 sanctuaries. Hut the only certainly pre-Nicene Christian church in the East yet
 found, at Dura-Europos in Mesopotamia (c. a.d. 230), was a converted private
 house. For other types see G. Bagnani > Journal of Roman Studies ix (1919), pp. 78
@@ -856,12 +750,10 @@ the basilica of S. Clement excavations have revealed three stages one above
 the other. Below the ground is what seems to be part of the first century
 Roman palace from which in January a.d. 96 the prince Titus Flavius
 Clemens, the father of the heirs-presumptive to the imperial throne, went
-out to die for the 'foreign superstition5 to which his wife Domitilla cer¬
-tainly, and he himself probably, had given their allegiance. Here S. Peter
+out to die for the 'foreign superstition5 to which his wife Domitilla certainly, and he himself probably, had given their allegiance. Here S. Peter
 is reputed to have preached, and here certainly Pope S. Clement before
 the end of the first century must have done his 'liturgy5 at the eucharist in
-the way of which he wrote to the Corinthians.1 Above this house of memo¬
-ries has been found the fourth century basilica of which S. Jerome writes,
+the way of which he wrote to the Corinthians.1 Above this house of memories has been found the fourth century basilica of which S. Jerome writes,
 and which saw the condemnation of the doctrines of the British heretic
 Pelagius in the years when Rome was falling and the barbarians were at
 last within the gates. Above that again, on the same site and plan, is the
@@ -881,8 +773,7 @@ have not the same office; so we being many are one body in Christ, and are
 
 
 every one members one of another; having spiritual gifts (charismata)
-differing according to the grace (charts) that is given uls.'1 'Office' or 'func¬
-tion' in the body of Christ can only be fulfilled by a special spiritual effect
+differing according to the grace (charts) that is given uls.'1 'Office' or 'function' in the body of Christ can only be fulfilled by a special spiritual effect
 (charisma) of the grace (charts) of the 'Spirit' of Christ! The 'orders' in the
 church exercised their 'spiritual gifts' each in its own 'office' or 'liturgy',
 to complete the living act of the whole Body of Christ towards God. That,
@@ -903,11 +794,8 @@ When this arrangement of the assembly was first adopted is unknown.
 But it must have been well within the first century, for not only is it the
 absolutely universal later traditional arrangement, but it is clearly reflected
 in the symbolism of the heavenly 'assembly' of the church triumphant—the
-real 'assembly' of which all earthly churches are only symbols and fore¬
-shadowings—in the visions of the Revelation of S. John, which was pub¬
-lished probably in a.d. 93. In this book everything centres upon 'the
-golden altar which is before the throne of God'. Before it stands the multi¬
-tude, 'which no man can number', of the redeemed. Everywhere are the
+real 'assembly' of which all earthly churches are only symbols and foreshadowings—in the visions of the Revelation of S. John, which was published probably in a.d. 93. In this book everything centres upon 'the
+golden altar which is before the throne of God'. Before it stands the multitude, 'which no man can number', of the redeemed. Everywhere are the
 ministering angels. And the four and twenty elders of heaven have their
 seats in a semi-circle around the 'great white throne of Gad and the Lamb',
 as the earthly presbyters have their seats around the white-clothed throne
@@ -921,8 +809,7 @@ even in the third century).
 Thus when S. Ignatius speaks of the bishop as 'enthroned as the type of
 God, and the presbyters as the type of the college of the apostles, and the
 deacons entrusted with the deaconship of Jesus Christ'2 lie is referring to
-that same eucharistic ordering of the church which we find already pre¬
-supposed in the Apocalypse. I
+that same eucharistic ordering of the church which we find already presupposed in the Apocalypse. I
 
 The particular comparisons which Ignatius finds apt here for the three
 orders, and which he repeats some twenty times in seven short epistles,
@@ -936,8 +823,7 @@ strike modern students as a surprising choice. When we think about it we
 
 can readily recognise the force of likening the deacons, whom he elsewhere
 describes as cthe servants of the ecclesian> to our Lord, Who was among us
-'as he that serveth',2 even though that is hardly our normal way of regard¬
-ing the diaconate. But, doubtless under the influences of ideas about the
+'as he that serveth',2 even though that is hardly our normal way of regarding the diaconate. But, doubtless under the influences of ideas about the
 Apostolic Succession, we should in practice probably be more likely to
 compare the collective episcopate than the collective presbyterate to the
 'college of the apostles'— a comparison which Ignatius never makes, and
@@ -945,8 +831,7 @@ of which he apparently has no idea. And while we recognise in theory that
 the individual bishop has the final pastoral and priestly responsibility for
 souls throughout his diocese and that the parish priest is only his delegate,
 yet bishops are in practice so remote from the spiritual life of their flocks
-that it is the individual presbyter of whom we naturally think as repre¬
-senting to his people the pastoral and priestly office of our Lord, the true
+that it is the individual presbyter of whom we naturally think as representing to his people the pastoral and priestly office of our Lord, the true
 Shepherd and High-priest of all Christians. But there is in the difference
 between our usage and that which Ignatius represents (and which is by no
 means confined to him among early writers) much more than a mere
@@ -963,14 +848,11 @@ involved is significant of a profound difference in our way of regarding the
 church, and consequently amongst other things the eucharist.
 
 In the idea of Ignatius, and of the primitive writers generally, it is the
-church as a whole , and not any one order in it, which not so much 'repre¬
-sents' as 'is' Christ on earth. Our Lord had repeatedly identified Himself
+church as a whole , and not any one order in it, which not so much 'represents' as 'is' Christ on earth. Our Lord had repeatedly identified Himself
 with all who should be His. The recognition of Him in His members is to
 be His own supreme test for His followers at the judgment: 'Inasmuch as
 ye did it unto one of the least of these My brethren, ye did it unto Me.'3
-S. Paul had systematised this teaching of our Lord Himself into the doc¬
-trine of the church as 'the Body of Christ', and all Christians as His 'mem¬
-bers in particular'. The primitive church took this conception with its
+S. Paul had systematised this teaching of our Lord Himself into the doctrine of the church as 'the Body of Christ', and all Christians as His 'members in particular'. The primitive church took this conception with its
 fullest force, and pressed it with a rigour which is quite foreign to our
 weakened notions. The whole church prayed in the Person of Christ; the
 whole church was charged with the office of 'proclaiming' the revelation of
@@ -1025,8 +907,7 @@ shall say: "The Bread of Heaven in Christ Jesus." '9 j
 But however dear the understanding of the whole matter in this way
 might be, there was in practice another side to it. The throne of the bishop
 was in reality—as the Apocalypse expressed it—'the throne of God and
-the Lamb.'10 The bishop represented God revealing, butjalso God redeem¬
-ing. He had really a double relation to his church, and a twofold 'liturgy'
+the Lamb.'10 The bishop represented God revealing, butjalso God redeeming. He had really a double relation to his church, and a twofold 'liturgy'
 as prophet cind priest, of which only one half could be c uite satisfactorily
 attributed to him as the representative of the Father. This comes out
 dearly in the terms in which S. Hippolytus describes the special 'office' or
@@ -1049,26 +930,20 @@ Tgnatius, Ep. to Smyrnaeans, viii. r. *Eph. in. 15.
 
 
 writer can be shewn to agree entirely with the conceptions held by S.
-Clement c . a.d. 96, though the latter never clarifies his notion of the epis¬
-copate quite in this way by a brief definition. Hippolytus writes, 'Being
+Clement c . a.d. 96, though the latter never clarifies his notion of the episcopate quite in this way by a brief definition. Hippolytus writes, 'Being
 found successors of the apostles, and partakers with them of the same
 grace (charts) of high-priesthood and the teaching office, and reckoned
-watchmen of the church.'1 Hippolytus here regards priesthood and teach¬
-ing as the two aspects of the special grace of the Holy Ghost given in episco¬
-pal consecration.2 But it was more than a mere matter of practice that the
+watchmen of the church.'1 Hippolytus here regards priesthood and teaching as the two aspects of the special grace of the Holy Ghost given in episcopal consecration.2 But it was more than a mere matter of practice that the
 bishop's 'liturgy' of teaching was exercised actually sitting upon the throne,
 while that of priesthood was fulfilled away from the throne and standing at
-the altar; even though as priest he still faced the people as God's repre¬
-sentative, and did not stand with his back to them as their leader. The
+the altar; even though as priest he still faced the people as God's representative, and did not stand with his back to them as their leader. The
 bishop unmistakeably spoke to the church for God as prophet and teacher;
 but he spoke for the church to God in the eucharistic prayer, however
 clearly it might be understood that the eucharist was the act of the whole
 church. There was here an aspect of his office which would one day make
-of the eucharist in practice something which was rather the act of the cele¬
-brant on behalf of the church than the act of the church as a whole.
+of the eucharist in practice something which was rather the act of the celebrant on behalf of the church than the act of the church as a whole.
 
-The power of prophecy no less than the power of priesthood was con¬
-veyed in the bishop's ordination. Passages are numerous which refer to
+The power of prophecy no less than the power of priesthood was conveyed in the bishop's ordination. Passages are numerous which refer to
 this special grace of 'teaching' as a unique sacramental endowment of his
 office, and not as an exercise of such intellectual powers as he might possess.
 
@@ -1078,8 +953,7 @@ succession in the episcopate have received the unfailing spiritual gift of the
 truth (charisma veritatis cerium) according to the Father's good pleasure.
 But others who are outside the original succession, and who hold meetings
 where they can, we ought to hold suspect as being either heretics and men
-of evil doctrine, or else as creating a schism and self-important and self¬
-pleasing, or again as hypocrites, doing what they do for the sake of gain and
+of evil doctrine, or else as creating a schism and self-important and selfpleasing, or again as hypocrites, doing what they do for the sake of gain and
 vain-glory.'3 It was as an inspired teacher 'according to the Father's good-
 pleasure' that the bishop taught from the 'throne' or cathedra—the official
 'chair' of his church which he shared with no one else but inherited from
@@ -1120,8 +994,7 @@ alone shall be its bishop—He and your love.' As teacher of the church the
 bishop presided throughout the synaxis from his throne. As high-priest
 (not priest) he presided over the eucharist at the altar. Here comparison of
 the bishop's 'liturgy' with the office of the Son became, as we have seen,
-inevitable. What we have already said forbids us to make too rigid a dis¬
-tinction between his representation of the Father at the synaxis, and of the
+inevitable. What we have already said forbids us to make too rigid a distinction between his representation of the Father at the synaxis, and of the
 Son at the eucharist respectively. But once the celebrant had come round to
 the front of the altar2 the tendency was to regard him first as the leader and
 then as the representative of the 'priestly people of Goa'; and finally as the
@@ -1135,8 +1008,7 @@ God and the Lamb.' But there was a natural reluctance to figure above it
 the Person of the invisible Father, though it is surprising how many of the
 old mosaics do contain somewhere, under the form qf a Hand pointing
 from a nimbus or some such symbol, a reminder of this aspect of the
-primitive office of the bishop who sat below.3 But it evitably the repre¬
-sentation concentrated on the figure of the Son, Who is the express image'
+primitive office of the bishop who sat below.3 But it evitably the representation concentrated on the figure of the Son, Who is the express image'
 of the Father.4 Here the traditions of East and West began to diverge. In
 the East it is the figure of Christ the Pantocrator (=Riler of all things) —
 'untoMe all power is given in heaven and in earth'5—as 'the image and
@@ -1149,8 +1021,7 @@ the world.'8 By a not unnatural development this latter was eventually trans-
 
 1 Ep. to the Romans , viii. and ix.
 
-a This change took place in the East at large between the fourth and fifth centu¬
-ries, and in the West in the eighth-tenth centuries. It had orig inally no particular
+a This change took place in the East at large between the fourth and fifth centuries, and in the West in the eighth-tenth centuries. It had orig inally no particular
 reason beyond that of fashion and convenience.
 
 z The last survival of the early tradition is found in mediaev; 1 England, where a
@@ -1170,13 +1041,11 @@ formed into a 'realistic' crucifix.1 As the long Romanesque and Gothic
 choirs grew out of the short apse of the basilica, and the art of mosaics
 declined in the West, the crucifix came to be set as a carved figure within
 the arch and not above it— the great Rood of our mediaeval churches.
-There are no breaks in the liturgical tradition in these things—only a con¬
-tinual evolution. Those who have most deeply pondered the different
+There are no breaks in the liturgical tradition in these things—only a continual evolution. Those who have most deeply pondered the different
 genius of the Eastern and Western rites of the eucharist will most readily
 seize the significance of these two different evolutions in the central motif
 of the decoration of the church, alike for eucharistic theology, for liturgical
-ethos and for devotional approach to the sacrament itself. But this diver¬
-gence of symbols is in itself only a symptom and not a cause of divergent
+ethos and for devotional approach to the sacrament itself. But this divergence of symbols is in itself only a symptom and not a cause of divergent
 theological tendencies, which were there in the Eastern and Western
 churches from at least the third century. The important point for our
 immediate purpose is that in East and West alike the later symbolism
@@ -1205,8 +1074,7 @@ their own 'special place9 , in the semi-circle of seats around the throne.3 * Ye
 
 1 Realistic representations of the crucifixion are not, as is sometimes supposed, a
 Western innovation. They appear for the first time in Christian art in S.E. Asia
-Minor during the sixth century and spread thence to the West by way of Constanti¬
-nople during the eighth-ninth centuries, becoming common in the West only
+Minor during the sixth century and spread thence to the West by way of Constantinople during the eighth-ninth centuries, becoming common in the West only
 during the twelfth-thirteenth centuries. The crucifix crowned and robed seems to
 be a compromise between the old Eastern figure of the Pantocrator and the new
 Eastern figure of the crucifix. It is found in the West chiefly in the tenth-eleventh
@@ -1257,8 +1125,7 @@ that the bishop is the real high-priest of his whole church still forbids the
 application to the presbyter of exactly the same term of 'high-priest'
 ( archiereus , sacerdos without qualification). Thus 'priesthood', which had
 formerly been the function of all members of the churcjh with the bishop as
-'high-priest', becomes a special attribute of the second order of the minis¬
-try. On the other hand, the presbyterate by thus being split up into a number
+'high-priest', becomes a special attribute of the second order of the ministry. On the other hand, the presbyterate by thus being split up into a number
 of individual liturgical deputies of the bishop has lost its old corporate
 character, and with it its old corporate governmental authority. The bishop
 
@@ -1311,7 +1178,7 @@ the widow be appointed by word only and let her then be reckoned among
 the (enrolled) widows. But she shall not be ordained* for she does not
 offer the oblation nor has she a "liturgy." But ordination is for the clergy
 on account of their "liturgy." But the widow is appointed for prayer* and
-this is (a function) of all.' 2
+this is (a function) of all.'[^cor7]
 
 We return* therefore* to the conception of the eucharist as the act of
 the whole Body of Christ through its many members* each with its own
@@ -1328,4 +1195,4 @@ which worketh all in all.'3
 
 1 Ignatius, Ep, to Trallians * ii. 1. 2 Hippolytus* Ap. Trad xi. 4 and 5.
 
-8 1 Cor. xii. 4-6.
+[^cor7]: 1 Cor. xii. 4-6.

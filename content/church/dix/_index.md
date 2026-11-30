@@ -4,4 +4,7 @@ author: "Gregory Dix"
 params:
   shownums: 1
   da: 1946
+work: true
+shownums: true
+regions: britain
 ---

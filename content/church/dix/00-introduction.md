@@ -419,7 +419,7 @@ In this period of the disintegration and attempted reconstruction of
 thought about our secular society, the individual's relation to society and
 his need for and securing of material things are the haunting problems of the
 There is a Christian pattern of a solution which is expressed for us and
-■ by us at the eucharist. There the individual is perfectly integrated in
+by us at the eucharist. There the individual is perfectly integrated in
 society, for there the individual Christian only exists as a Christian individual inasmuch as he is fully exercising his own function in the Christian
 society. There his need of and utter dependence upon material things even
 for the good life' in this world is not denied or even ascetically repressed,
