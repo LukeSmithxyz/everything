@@ -1,0 +1,10 @@
+---
+worktitle: "Democracy in America"
+title: "Part I"
+author: "Alexis de Tocqueville"
+params:
+  order: 1
+  da: 1840
+  translator: "Henry Reeve"
+  shownums: 1
+---
