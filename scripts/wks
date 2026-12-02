@@ -16,30 +16,30 @@ imgdir="/home/luke/work/code/everything/static/pix"
 IFS='
 '
 
-lines=$(grep -o "<img resource[^>]*>" "$file")
+# lines=$(grep -o "<img resource[^>]*>" "$file")
 
-for line in $lines; do
-	a="${line#*resource=\"}"
-	a="${a%%\"*}"
-	a="${a##*File:}"
-	b="${line#*/thumb/}"
-	b="${b%%.*}"
-	b="${b%/*}"
-	ext="${a##*.}"
-	name="${a%%.*}"
-	target="https://upload.wikimedia.org/wikipedia/commons/$b/$a"
-	# curl -LO "$target"
-	if [ -z "$repl" ]; then
-		export repl="s|<figure.*<img resource=\".*$a[^>]*>.*</figure>|{{< img src=\"/$name.$ext\" >}}|g"
-		# export todl="{$target}"
-		[ ! -f "$imgdir/$a" ] && export todl="$target	$imgdir/$a"
-	else
-		export repl="$repl;s|<figure.*<img resource=\".*$a[^>]*>.*</figure>|{{< img src=\"/$name.$ext\" >}}|g"
-		# export todl="${todl%\}},$target}"
-		[ ! -f "$imgdir/$a" ] && export todl="$todl
-$target	$imgdir/$a"
-	fi
-done
+# for line in $lines; do
+# 	a="${line#*resource=\"}"
+# 	a="${a%%\"*}"
+# 	a="${a##*File:}"
+# 	b="${line#*/thumb/}"
+# 	b="${b%%.*}"
+# 	b="${b%/*}"
+# 	ext="${a##*.}"
+# 	name="${a%%.*}"
+# 	target="https://upload.wikimedia.org/wikipedia/commons/$b/$a"
+# 	# curl -LO "$target"
+# 	if [ -z "$repl" ]; then
+# 		export repl="s|<figure.*<img resource=\".*$a[^>]*>.*</figure>|{{< img src=\"/$name.$ext\" >}}|g"
+# 		# export todl="{$target}"
+# 		[ ! -f "$imgdir/$a" ] && export todl="$target	$imgdir/$a"
+# 	else
+# 		export repl="$repl;s|<figure.*<img resource=\".*$a[^>]*>.*</figure>|{{< img src=\"/$name.$ext\" >}}|g"
+# 		# export todl="${todl%\}},$target}"
+# 		[ ! -f "$imgdir/$a" ] && export todl="$todl
+# $target	$imgdir/$a"
+# 	fi
+# done
 
 [ ! -z "$todl" ] && echo "$todl" >> "$dlfile"
 
@@ -50,8 +50,7 @@ done
 # hxextract '.prp-pages-output'
 
 
-sed "$repl" "$file" | sed -n '/ws-article-id/,$p' | sed '1d' | w3m -T text/html -dump | sed  "
-	$repl
+sed -n '/ws-article-id/,$p' "$file" | sed '1d' | w3m -T text/html -dump | sed  "
 	s|^\s*\([0-9]\+\)\. ↑ |[^$pre\1]: |
 	s|\^\[\([0-9]\+\)\]|[^$pre\1]|
 	s|^\([0-9]\+\)\. |\1\\\. |
@@ -59,6 +58,7 @@ sed "$repl" "$file" | sed -n '/ws-article-id/,$p' | sed '1d' | w3m -T text/html 
 	s|[‘’]|'|g
 	s|​||g
 	/^Footnotes$/d
+	s/^Chapter \([XVILCM0-9]\+\)\.?$/# Chapter \1/
 	/^\[edit\]$/d
 		" | sed "/^\*$/Q"
 
