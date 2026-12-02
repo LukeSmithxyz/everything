@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1103
   def: 1130
+genres:
+  - history
 ---
 # Beginning of the Reign of King Magnus's Sons.
 

@@ -6,6 +6,8 @@ params:
   da: 616
   des: -5198
   def: 616
+genres:
+  - history
 ---
 
 

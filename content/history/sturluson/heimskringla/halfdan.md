@@ -6,6 +6,8 @@ params:
   dt: 1844
   order: 2
   da: 1230
+genres:
+  - history
 ---
 
 

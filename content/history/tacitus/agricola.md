@@ -6,6 +6,8 @@ params:
   des: 77
   def: 84
   translator: "Edward Brooks, Jr."
+genres:
+  - history
 ---
 
 ¶ 1. The ancient custom of transmitting to posterity the actions and

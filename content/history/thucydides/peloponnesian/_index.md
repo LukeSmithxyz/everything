@@ -5,4 +5,6 @@ params:
   translator: "Richard Crawley"
   des: -431
   def: -411
+genres:
+  - history
 ---

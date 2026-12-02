@@ -7,4 +7,6 @@ params:
   def: 96
   translator: "W. Hamilton Fyfe"
   dt: 1912
+genres:
+  - history
 ---

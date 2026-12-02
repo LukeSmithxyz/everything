@@ -7,4 +7,6 @@ params:
   da: -46
   translator: William Alexander McDevitte and W. S. Bohn
   dt: 1859
+genres:
+  - history
 ---

@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1130
   def: 1136
+genres:
+  - history
 ---
 # Magnus and Harald Proclaimed Kings.
 

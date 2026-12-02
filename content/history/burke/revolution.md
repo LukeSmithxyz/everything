@@ -3,6 +3,8 @@ title: "Reflections on the Revolution in France"
 authors: "Edmund Burke"
 params:
   da: 1790
+genres:
+  - history
 ---
 
 IT MAY NOT BE UNNECESSARY to inform the reader that the following Reflections

@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1035
   def: 1043
+genres:
+  - history
 ---
 # Magnus Olafson's Journey from the West.
 

@@ -6,4 +6,6 @@ params:
   order: 2
   da: 1840
   translator: "Henry Reeve"
+genres:
+  - history
 ---

@@ -4,6 +4,8 @@ authors: "Tacitus"
 params:
   da: 98
   translator: "Edward Brooks, Jr."
+genres:
+  - history
 ---
 
 ¶ 1. Germany[^2] is separated from Gaul, Rhaetia,[^3] and Pannonia,[^4] by

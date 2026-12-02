@@ -7,4 +7,6 @@ params:
   da: 1840
   translator: "Henry Reeve"
   shownums: 1
+genres:
+  - history
 ---

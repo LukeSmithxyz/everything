@@ -8,4 +8,6 @@ params:
   def: 400
   das: 363
   daf: 425
+genres:
+  - history
 ---

@@ -7,6 +7,8 @@ params:
   translator: "W. Hamilton Fyfe"
   dt: 1912
   order: 6
+genres:
+  - history
 ---
 
 After the severe reverse at Trier[518] Civilis recruited his army       14

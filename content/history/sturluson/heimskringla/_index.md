@@ -4,4 +4,6 @@ authors: "Snorri Sturluson"
 params:
   da: 1230
   shownums: 1
+genres:
+  - history
 ---

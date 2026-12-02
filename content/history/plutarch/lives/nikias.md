@@ -6,6 +6,8 @@ params:
   order: 38
   des: -470
   def: -413
+genres:
+  - history
 ---
 
 As it appears to me that the life of Nikias forms a good

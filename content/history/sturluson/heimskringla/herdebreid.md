@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1157
   def: 1162
+genres:
+  - history
 ---
 
 # Beginning of Hakon Herdebreid.

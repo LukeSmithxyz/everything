@@ -5,6 +5,8 @@ params:
   translator: "George Long and Aubrey Stewart"
   order: 8
   de: -500
+genres:
+  - history
 ---
 
 

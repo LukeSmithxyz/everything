@@ -8,4 +8,6 @@ params:
   da: 1230
   des: 1030
   def: 1067
+genres:
+  - history
 ---

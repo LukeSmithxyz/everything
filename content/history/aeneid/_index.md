@@ -6,4 +6,7 @@ params:
   dt: 1703
   das: -29
   daf: -19
+genres:
+  - history
+  - poetry
 ---

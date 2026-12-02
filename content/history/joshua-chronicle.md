@@ -7,6 +7,8 @@ params:
   des: 502
   def: 506
   translator: "William Wright"
+genres:
+  - history
 ---
 
 

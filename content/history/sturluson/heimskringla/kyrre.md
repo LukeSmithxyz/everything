@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1069
   def: 1093
+genres:
+  - history
 ---
 # Olaf's Personal Appearance.
 

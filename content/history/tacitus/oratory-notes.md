@@ -3,6 +3,8 @@ title: "Notes on the Dialogue Concerning Oratory"
 authors: "Arthur Murphy, Esq."
 params:
   da: 1811
+genres:
+  - history
 ---
 
 The scene of the following Dialogue is laid in the sixth year of

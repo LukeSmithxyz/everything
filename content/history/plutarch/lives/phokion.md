@@ -6,6 +6,8 @@ params:
   order: 49
   des: -402
   def: -317
+genres:
+  - history
 ---
 
 I. The orator Demades, who became one of the chief men in Athens by

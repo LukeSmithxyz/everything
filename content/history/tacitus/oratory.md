@@ -6,6 +6,8 @@ params:
   da: 102
   translator: "Arthur Murphy, Esq."
   dt: 1811
+genres:
+  - history
 ---
 
 *This dialogue is set in A. D. 75.*

@@ -6,6 +6,8 @@ params:
   des: 46
   def: 120
   da: 1844
+genres:
+  - history
 ---
 
 Plutarch was born probably between A.D. 45 and A.D. 50, at the little

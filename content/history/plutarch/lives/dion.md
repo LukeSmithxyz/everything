@@ -6,6 +6,8 @@ params:
   order: 62
   des: -408
   def: -353
+genres:
+  - history
 ---
 
 

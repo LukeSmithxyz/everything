@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1136
   def: 1161
+genres:
+  - history
 ---
 # History of Kings Sigurd and Inge.
 

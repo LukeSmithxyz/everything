@@ -5,6 +5,8 @@ params:
   translator: "Arthur Cushman McGiffert"
   order: 8.5
 worktitle: Church History
+genres:
+  - history
 ---
 
 The Following also we found in a Certain Copy in the Eighth Book.

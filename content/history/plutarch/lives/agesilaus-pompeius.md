@@ -4,6 +4,8 @@ authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 46
+genres:
+  - history
 ---
 
 

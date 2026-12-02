@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1161
   def: 1184
+genres:
+  - history
 ---
 # Of Magnus Erlingson's Beginning.
 

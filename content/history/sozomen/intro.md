@@ -4,6 +4,8 @@ worktitle: "Ecclesiastical History"
 authors: "Sozomen"
 params:
   order: 0
+genres:
+  - history
 ---
 
 Address to the Emperor Theodosius by Salaminius Hermias Sozomen, and Proposal for an Ecclesiastical History

@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 928
   def: 963
+genres:
+  - history
 ---
 
 # Chapter I. Olaf Trygvesson's birth.

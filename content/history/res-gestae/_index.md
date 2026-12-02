@@ -6,6 +6,8 @@ params:
   dt: 1911
   des: 353
   def: 378
+genres:
+  - history
 ---
 
 

@@ -3,6 +3,8 @@ title: "The Annals of Ulster"
 params:
   des: 431
   def: 1201
+genres:
+  - history
 ---
 
 

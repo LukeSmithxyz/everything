@@ -8,6 +8,8 @@ params:
   da: 1230
   des: 1093
   def: 1103
+genres:
+  - history
 ---
 # Beginning of the Reign of King Magnus and His Cousin Hakon.
 
