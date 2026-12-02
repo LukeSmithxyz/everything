@@ -4,9 +4,10 @@ authors: "St. Adamnán of Iona"
 params:
   des: 521
   def: 597
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 

@@ -4,9 +4,10 @@ authors: "St. Nennius"
 params:
   translator: "J. A. Giles"
   da: 830
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 # Prologue

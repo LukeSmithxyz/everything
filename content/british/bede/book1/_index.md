@@ -8,7 +8,8 @@ params:
   def: 603
 authors: "The Venerable Bede"
 shownums: true
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---

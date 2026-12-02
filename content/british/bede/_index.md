@@ -5,7 +5,8 @@ params:
   des: -55
   def: 731
 authors: "The Venerable Bede"
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---

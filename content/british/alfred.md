@@ -4,9 +4,10 @@ params:
   translator: "J. A. Giles"
   des: 849
   def: 887
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 BY ASSER OF SAINT DAVID'S.

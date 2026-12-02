@@ -1,9 +1,10 @@
 ---
 title: "Brendan's Fabulous Voyage"
 authors: "Marquess of John Patrick Crichton-Stuart Bute"
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 [_A Lecture delivered on January 19, 1893, before the Scottish Society

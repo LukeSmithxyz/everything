@@ -5,9 +5,10 @@ params:
   dt: 1912
   des: 447
   def: 954
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 

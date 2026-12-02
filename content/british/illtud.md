@@ -1,8 +1,9 @@
 ---
 title: "The Life of Saint Illtud"
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 # § 1. Of the union of his parents and the birth of the boy.

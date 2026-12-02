@@ -7,9 +7,10 @@ params:
   des: 634
   def: 709
   da: 720
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 

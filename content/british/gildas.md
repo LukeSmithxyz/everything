@@ -6,9 +6,10 @@ params:
   des: -55
   def: 500
   dt: 1841
-regions: britain
 genres:
   - history
+regions:
+  - britain
 ---
 
 # Preface

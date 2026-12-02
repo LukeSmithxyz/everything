@@ -3,9 +3,12 @@ title: "The Life of St. Cuthbert, Bishop of Lindisfarne"
 params:
   humandate: "698"
   da: 700
-regions: britain
+  des: 634
+  def: 687
 genres:
   - history
+regions:
+  - britain
 ---
 
 # Prologue
