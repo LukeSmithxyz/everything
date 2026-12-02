@@ -1,6 +1,7 @@
 ---
 title: "Glycemia, starch, and sugar in context"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

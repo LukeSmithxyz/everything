@@ -1,7 +1,8 @@
 ---
 title: "James, the brother of our Lord"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 2
   da: 492

@@ -1,6 +1,7 @@
 ---
 title: "Galba"
-authors: "Plutarch"
+authors:
+ - plutarch
 params:
   translator: "George Long and Aubrey Stewart"
   order: 67

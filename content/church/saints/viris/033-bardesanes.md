@@ -1,7 +1,8 @@
 ---
 title: "Bardesanes the heresiarch"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 33
   da: 492

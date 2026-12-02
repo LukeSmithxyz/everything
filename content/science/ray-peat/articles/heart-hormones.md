@@ -1,6 +1,7 @@
 ---
 title: "Heart and hormones"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

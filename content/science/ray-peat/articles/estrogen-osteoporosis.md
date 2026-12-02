@@ -1,6 +1,7 @@
 ---
 title: "Estrogen and Osteoporosis"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

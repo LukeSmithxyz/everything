@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+ - cyprian-of-carthage
 title: "On the Lord's Prayer"
 params:
   translator: "Robert Ernest Wallis"

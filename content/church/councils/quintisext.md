@@ -3,6 +3,8 @@ title: "The Quintisext Council (Canons of the Fifth and Sixth Ecumenical Council
 params:
   order: 6.5
   de: 691
+regions:
+  - rome
 ---
 
 # Canon 1

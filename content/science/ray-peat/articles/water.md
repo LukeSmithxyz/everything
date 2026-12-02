@@ -1,6 +1,7 @@
 ---
 title: "Water: swelling, tension, pain, fatigue, aging"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

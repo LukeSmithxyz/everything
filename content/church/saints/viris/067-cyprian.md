@@ -1,7 +1,8 @@
 ---
 title: "Cyprian the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 67
   da: 492

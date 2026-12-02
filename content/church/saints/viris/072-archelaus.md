@@ -1,7 +1,8 @@
 ---
 title: "Archelaus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 72
   da: 492

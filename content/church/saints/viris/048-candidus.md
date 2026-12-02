@@ -1,7 +1,8 @@
 ---
 title: "Candidus"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 48
   da: 492

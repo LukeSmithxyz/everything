@@ -1,6 +1,7 @@
 ---
 title: "Copper"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

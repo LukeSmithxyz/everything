@@ -1,7 +1,8 @@
 ---
 title: "Pomerius the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 233
   da: 495

@@ -1,6 +1,7 @@
 ---
 title: "Brendan's Fabulous Voyage"
-authors: "Marquess of John Patrick Crichton-Stuart Bute"
+authors:
+ - marquess-of-john-patrick-crichtonstuart-bute
 genres:
   - history
 regions:

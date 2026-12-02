@@ -1,6 +1,7 @@
 ---
 title: "Red Light"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

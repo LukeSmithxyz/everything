@@ -1,6 +1,7 @@
 ---
 title: "Unsaturated Vegetable Oils: Toxic"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

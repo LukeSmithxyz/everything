@@ -1,6 +1,7 @@
 ---
 title: "Magnus Erlingson's Saga"
-authors: "Snorri Sturluson"
+authors:
+ - snorri-sturluson
 params:
   translator: "Samuel Laing"
   dt: 1844

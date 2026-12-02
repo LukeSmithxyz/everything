@@ -1,6 +1,7 @@
 ---
 title: "Bleeding, clotting, cancer  "
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

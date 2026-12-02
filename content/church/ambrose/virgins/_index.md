@@ -1,6 +1,7 @@
 ---
 title: "Concerning Virgins"
-authors: "St. Ambrose of Milan"
+authors:
+ - ambrose-of-milan
 params:
   translator: "Alexander Roberts and James Donaldson"
   dt: 1885

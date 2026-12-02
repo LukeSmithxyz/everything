@@ -1,6 +1,7 @@
 ---
 title: "Eggs"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

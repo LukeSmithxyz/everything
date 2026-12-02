@@ -1,7 +1,8 @@
 ---
 title: "Tiberianus"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 123
   da: 492

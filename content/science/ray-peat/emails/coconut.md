@@ -1,6 +1,7 @@
 ---
 title: "Coconut"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

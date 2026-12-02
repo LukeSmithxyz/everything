@@ -1,7 +1,8 @@
 ---
 title: "Eusebius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 81
   da: 492

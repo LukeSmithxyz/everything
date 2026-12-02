@@ -1,6 +1,7 @@
 ---
 title: "Cassava"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

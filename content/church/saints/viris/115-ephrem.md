@@ -1,7 +1,8 @@
 ---
 title: "Ephrem the deacon"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 115
   da: 492

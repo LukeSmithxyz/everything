@@ -1,6 +1,7 @@
 ---
 title: "On the Lapsed"
-authors: "St. Cyprian of Carthage"
+authors:
+ - cyprian-of-carthage
 params:
   da: 251
   translator: "Robert Ernest Wallis"

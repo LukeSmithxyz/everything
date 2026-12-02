@@ -1,6 +1,7 @@
 ---
 title: "The Medieval Development"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 15

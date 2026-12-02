@@ -1,7 +1,8 @@
 ---
 title: "Victor the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 34
   da: 492

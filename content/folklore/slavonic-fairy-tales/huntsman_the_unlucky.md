@@ -3,6 +3,8 @@ title: "Huntsman the Unlucky"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

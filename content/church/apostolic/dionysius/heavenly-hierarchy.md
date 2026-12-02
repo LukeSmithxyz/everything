@@ -1,6 +1,7 @@
 ---
 title: "On the Heavenly Hierarchy"
-authors: "St. Dionysius the Areopagite"
+authors:
+ - dionysius-the-areopagite
 params:
   translator: "John Parker"
   dt: 1898

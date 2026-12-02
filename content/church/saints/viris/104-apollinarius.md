@@ -1,7 +1,8 @@
 ---
 title: "Apollinarius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 104
   da: 492

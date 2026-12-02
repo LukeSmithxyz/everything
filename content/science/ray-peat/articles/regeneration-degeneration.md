@@ -1,6 +1,7 @@
 ---
 title: "Regeneration and degeneration: Types of inflammation change with aging"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

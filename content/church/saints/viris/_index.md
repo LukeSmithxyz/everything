@@ -1,6 +1,7 @@
 ---
 title: "On Illustrious Men"
-authors: "St. Jerome and Gennadius of Massilla"
+authors:
+ - jerome-and-gennadius-of-massilla
 params:
   das: 492
   daf: 495

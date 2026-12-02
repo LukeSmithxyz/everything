@@ -1,7 +1,8 @@
 ---
 title: "Evagrius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 125
   da: 492

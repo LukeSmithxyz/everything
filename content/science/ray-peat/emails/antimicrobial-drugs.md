@@ -1,6 +1,7 @@
 ---
 title: "Antimicrobial Drugs"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

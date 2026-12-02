@@ -1,6 +1,7 @@
 ---
 title: "Cholesterol"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Fruit Juice"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

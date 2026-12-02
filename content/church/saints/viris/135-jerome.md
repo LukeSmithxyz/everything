@@ -1,7 +1,8 @@
 ---
 title: "Jerome the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 135
   da: 492

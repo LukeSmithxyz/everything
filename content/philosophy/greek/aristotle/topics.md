@@ -1,6 +1,7 @@
 ---
 title: "Topics"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "W. A. Pickard-Cambridge"
 genres:

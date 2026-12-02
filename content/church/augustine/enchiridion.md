@@ -1,9 +1,12 @@
 ---
 title: "The Enchiridion"
-authors: "St. Augustine of Hippo"
+authors:
+ - augustine-of-hippo
 params:
   da: 420
   translator: "J. F. Shaw"
+regions:
+  - asia-minor
 ---
 # 1.—The Author Desires the Gift of True Wisdom for Laurentius.
 

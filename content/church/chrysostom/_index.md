@@ -1,4 +1,5 @@
 ---
 title: "St. John Chrysostom"
-authors: "St. John Chrysostom"
+authors:
+ - john-chrysostom
 ---

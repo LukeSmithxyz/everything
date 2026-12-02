@@ -1,7 +1,8 @@
 ---
 title: "Helvidius"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 168
   da: 495

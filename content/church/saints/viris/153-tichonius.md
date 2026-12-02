@@ -1,7 +1,8 @@
 ---
 title: "Tichonius the African"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 153
   da: 495

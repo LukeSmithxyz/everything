@@ -1,6 +1,7 @@
 ---
 title: "Saga of Olaf Haraldson (St. Olaf)"
-authors: "Snorri Sturluson"
+authors:
+ - snorri-sturluson
 params:
   translator: "Samuel Laing"
   dt: 1844

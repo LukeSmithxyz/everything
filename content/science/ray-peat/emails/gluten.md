@@ -1,6 +1,7 @@
 ---
 title: "Gluten"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

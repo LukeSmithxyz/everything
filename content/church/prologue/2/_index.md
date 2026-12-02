@@ -1,7 +1,8 @@
 ---
 title: "February"
 worktitle: "The Prologue of Ohrid"
-authors: "St. Nikolai Velimirovich"
+authors:
+ - nikolai-velimirovich
 params:
   order: 2
   shownums: "1"

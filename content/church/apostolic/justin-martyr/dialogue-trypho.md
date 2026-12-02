@@ -1,6 +1,7 @@
 ---
 title: "Dialogue with Trypho"
-authors: "St. Justin Martyr"
+authors:
+ - justin-martyr
 params:
   da: 155
   translator: "Alexander Roberts and James Donaldson"

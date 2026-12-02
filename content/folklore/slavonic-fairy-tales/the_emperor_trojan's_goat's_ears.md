@@ -3,6 +3,8 @@ title: "The Emperor Trojan's Goat's Ears"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

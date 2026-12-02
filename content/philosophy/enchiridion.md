@@ -1,6 +1,7 @@
 ---
 title: "The Enchiridion"
-authors: "Epictetus"
+authors:
+ - epictetus
 params:
   translator: "Thomas Wentworth Higginson"
   dt: 1890

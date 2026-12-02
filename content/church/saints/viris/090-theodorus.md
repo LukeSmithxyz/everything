@@ -1,7 +1,8 @@
 ---
 title: "Theodorus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 90
   da: 492

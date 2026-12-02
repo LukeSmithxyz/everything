@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+ - cyprian-of-carthage
 title: "On the Dress of Virgins"
 params:
   translator: "Robert Ernest Wallis"

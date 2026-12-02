@@ -1,6 +1,7 @@
 ---
 title: "History of the Wars"
-authors: "Procopius"
+authors:
+ - procopius
 params:
   da: 545
 genres:

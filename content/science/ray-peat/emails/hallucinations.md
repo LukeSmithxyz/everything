@@ -1,6 +1,7 @@
 ---
 title: "Hallucinations"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

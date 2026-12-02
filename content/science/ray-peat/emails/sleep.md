@@ -1,6 +1,7 @@
 ---
 title: "Sleep"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,7 +1,8 @@
 ---
 title: "Another Evagrius"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 186
   da: 495

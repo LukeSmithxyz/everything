@@ -1,6 +1,7 @@
 ---
 title: "Saga of Magnus the Blind and of Harald Gille"
-authors: "Snorri Sturluson"
+authors:
+ - snorri-sturluson
 params:
   translator: "Samuel Laing"
   dt: 1844

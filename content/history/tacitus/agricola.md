@@ -1,6 +1,7 @@
 ---
 title: "The Life of Cnaeus Julius Agricola"
-authors: "Tacitus"
+authors:
+ - tacitus
 params:
   da: 98
   des: 77

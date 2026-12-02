@@ -1,7 +1,8 @@
 ---
 worktitle: "The Enneads"
 title: "The Third Ennead"
-authors: "Plotinus"
+authors:
+ - plotinus
 params:
   translator: "Stephen MacKenna"
   order: 3

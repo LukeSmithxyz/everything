@@ -1,6 +1,7 @@
 ---
 title: "Against Baron and Helix (Fragments)"
-authors: "St. Hippolytus of Rome"
+authors:
+ - hippolytus-of-rome
 params:
   translator: "Alexander Roberts and James Donaldson"
   td: 1885

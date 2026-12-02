@@ -1,7 +1,8 @@
 ---
 title: "Fortunatianus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 97
   da: 492

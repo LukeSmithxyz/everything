@@ -1,6 +1,7 @@
 ---
 title: "Rifaximin"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

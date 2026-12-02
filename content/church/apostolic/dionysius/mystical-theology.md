@@ -1,6 +1,7 @@
 ---
 title: "Mystical Theology"
-authors: "St. Dionysius the Areopagite"
+authors:
+ - dionysius-the-areopagite
 params:
   translator: "John Parker"
   dt: 1897

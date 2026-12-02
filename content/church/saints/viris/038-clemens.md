@@ -1,7 +1,8 @@
 ---
 title: "Clemens the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 38
   da: 492

@@ -1,7 +1,8 @@
 ---
 title: "Severianus the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 156
   da: 495

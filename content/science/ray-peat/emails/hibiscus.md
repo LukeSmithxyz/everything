@@ -1,6 +1,7 @@
 ---
 title: "Hibiscus"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

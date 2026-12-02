@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+ - cyprian-of-carthage
 title: "An Address to Demetrianus"
 params:
   translator: "Robert Ernest Wallis"

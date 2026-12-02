@@ -8,4 +8,7 @@ params:
   daf: 1000
 genres:
   - poetry
+regions:
+  - scandinavia
+  - britain
 ---

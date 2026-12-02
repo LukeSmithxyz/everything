@@ -1,6 +1,7 @@
 ---
 title: "Proclus"
-authors: "Proclus"
+authors:
+ - proclus
 genres:
   - philosophy
 regions:

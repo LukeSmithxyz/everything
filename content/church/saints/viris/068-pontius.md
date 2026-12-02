@@ -1,7 +1,8 @@
 ---
 title: "Pontius the deacon"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 68
   da: 492

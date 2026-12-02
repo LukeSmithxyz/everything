@@ -1,6 +1,7 @@
 ---
 title: "Lesser Hippias"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

@@ -1,6 +1,7 @@
 ---
 title: "Cascara"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

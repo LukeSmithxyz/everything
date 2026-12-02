@@ -1,7 +1,8 @@
 ---
 worktitle: "Book V: Free Will and God's Foreknowledge"
 title: "Epilogue"
-authors: "Elliot Stock"
+authors:
+ - elliot-stock
 params:
   order: 6
   da: 1897

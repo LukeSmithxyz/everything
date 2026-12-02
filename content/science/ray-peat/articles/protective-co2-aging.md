@@ -1,6 +1,7 @@
 ---
 title: "Protective CO2 and aging"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

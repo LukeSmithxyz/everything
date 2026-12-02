@@ -1,6 +1,7 @@
 ---
 title: "Critias"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

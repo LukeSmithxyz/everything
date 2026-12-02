@@ -1,6 +1,7 @@
 ---
 title: "Osteoporosis, aging, tissue renewal, and product science"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

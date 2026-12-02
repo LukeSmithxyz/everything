@@ -1,6 +1,7 @@
 ---
 title: "High Metabolism"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Vitamin E: Estrogen antagonist, energy promoter, and anti-inflammatory "
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

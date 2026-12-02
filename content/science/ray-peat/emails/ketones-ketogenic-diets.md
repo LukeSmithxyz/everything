@@ -1,6 +1,7 @@
 ---
 title: "Ketones & Ketogenic Diets"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

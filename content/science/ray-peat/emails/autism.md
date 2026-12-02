@@ -1,6 +1,7 @@
 ---
 title: "Autism"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

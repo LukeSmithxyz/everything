@@ -1,7 +1,8 @@
 ---
 title: "Theophilus another bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 43
   da: 492

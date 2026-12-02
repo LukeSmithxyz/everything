@@ -1,7 +1,8 @@
 ---
 title: "Papias the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 18
   da: 492

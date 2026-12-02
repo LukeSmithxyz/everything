@@ -1,7 +1,8 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book VI"
-authors: "St. Gregory of Nyssa"
+authors:
+ - gregory-of-nyssa
 params:
   order: 6
   dt: 1885

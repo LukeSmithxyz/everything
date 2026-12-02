@@ -1,6 +1,7 @@
 ---
 title: "Pulse"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

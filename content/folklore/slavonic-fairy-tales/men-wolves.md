@@ -3,6 +3,8 @@ title: "Men-Wolves"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

@@ -1,7 +1,8 @@
 ---
 title: "Gesta Romanorum"
 subtitle: "Entertaining Stories, invented by the monks as a fire-side recreation; and commonly applied in their discourses from the pulpit"
-authors: "Anonymous"
+authors:
+ - anonymous
 params:
   translator: "Charles Swan"
   dt: 1871

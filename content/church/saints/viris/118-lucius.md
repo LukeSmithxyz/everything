@@ -1,7 +1,8 @@
 ---
 title: "Lucius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 118
   da: 492

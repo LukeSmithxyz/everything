@@ -1,6 +1,7 @@
 ---
 title: "Membranes, plasma membranes, and surfaces  "
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

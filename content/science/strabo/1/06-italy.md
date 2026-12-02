@@ -1,7 +1,8 @@
 ---
 worktitle: "The Geography of Strabo, Volume 1 (of 3)"
 title: "Italy (Continued)"
-authors: "Strabo"
+authors:
+ - strabo
 params:
   translator: "H. C. Hamilton"
   order: 6

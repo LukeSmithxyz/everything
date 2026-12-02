@@ -1,7 +1,8 @@
 ---
 title: "Juvencus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 84
   da: 492

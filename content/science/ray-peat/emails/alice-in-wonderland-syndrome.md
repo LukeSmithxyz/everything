@@ -1,6 +1,7 @@
 ---
 title: "Alice in Wonderland / Todd's Syndrome"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

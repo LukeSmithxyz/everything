@@ -1,6 +1,7 @@
 ---
 title: "The Theology of the Consecration"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 10

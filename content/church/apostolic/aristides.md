@@ -1,6 +1,7 @@
 ---
 title: "Apology"
-authors: "Aristides of Athens"
+authors:
+ - aristides-of-athens
 params:
   dt: 1891
   translator: "D. M. Kay"

@@ -1,7 +1,8 @@
 ---
 title: "Another Macarius"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 163
   da: 495

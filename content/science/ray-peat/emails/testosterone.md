@@ -1,6 +1,7 @@
 ---
 title: "Testosterone"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

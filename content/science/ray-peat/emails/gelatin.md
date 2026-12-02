@@ -1,6 +1,7 @@
 ---
 title: "Gelatin"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

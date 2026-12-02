@@ -1,6 +1,7 @@
 ---
 title: "When energy fails: Edema, heart failure, hypertension, sarcopenia, etc."
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

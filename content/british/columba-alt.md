@@ -1,6 +1,7 @@
 ---
 title: "The Life of Saint Columba, Apostle of Scotland"
-authors: "F. A. Forbes"
+authors:
+ - f-a-forbes
 params:
   des: 521
   def: 597

@@ -1,6 +1,7 @@
 ---
 title: "Cramps"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

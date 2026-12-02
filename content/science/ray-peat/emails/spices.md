@@ -1,6 +1,7 @@
 ---
 title: "Spices"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

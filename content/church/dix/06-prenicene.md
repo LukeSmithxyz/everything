@@ -1,6 +1,7 @@
 ---
 title: "The Pre-Nicene Background of the Liturgy"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 6

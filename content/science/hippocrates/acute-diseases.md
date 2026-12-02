@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+ - hippocrates
 title: "On Regimen in Acute Diseases"
 params:
   dt: 1849

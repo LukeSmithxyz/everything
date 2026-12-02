@@ -1,6 +1,7 @@
 ---
 title: "Moles"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

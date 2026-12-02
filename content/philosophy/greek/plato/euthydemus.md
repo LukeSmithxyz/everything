@@ -1,6 +1,7 @@
 ---
 title: "Euthydemus"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

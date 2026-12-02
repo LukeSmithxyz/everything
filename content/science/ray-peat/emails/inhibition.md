@@ -1,6 +1,7 @@
 ---
 title: "Inhibition"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

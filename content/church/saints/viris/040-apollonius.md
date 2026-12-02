@@ -1,7 +1,8 @@
 ---
 title: "Apollonius"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 40
   da: 492

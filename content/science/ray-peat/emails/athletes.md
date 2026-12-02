@@ -1,6 +1,7 @@
 ---
 title: "Athletes"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

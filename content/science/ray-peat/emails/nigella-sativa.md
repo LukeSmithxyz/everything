@@ -1,6 +1,7 @@
 ---
 title: "Nigella Sativa (Black Cumin Seed)"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

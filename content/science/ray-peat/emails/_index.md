@@ -1,5 +1,6 @@
 ---
-authors: "Ray Peat"
+authors:
+ - ray-peat
 title: "Emails"
 genres:
   - science

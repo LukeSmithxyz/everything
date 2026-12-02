@@ -1,6 +1,7 @@
 ---
 title: "Blood Tests"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Acetaminophen"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

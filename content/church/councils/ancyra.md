@@ -5,6 +5,8 @@ params:
   humandate: 314
   translator: "Henry R. Percival"
   dt: 1900
+regions:
+  - asia-minor
 ---
 
 # Canon 1

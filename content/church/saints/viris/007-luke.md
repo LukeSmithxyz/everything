@@ -1,7 +1,8 @@
 ---
 title: "Luke, the evangelist"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 7
   da: 492

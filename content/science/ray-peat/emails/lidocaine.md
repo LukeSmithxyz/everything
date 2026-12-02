@@ -1,6 +1,7 @@
 ---
 title: "Lidocaine"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

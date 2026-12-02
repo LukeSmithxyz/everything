@@ -1,6 +1,7 @@
 ---
 title: "Introduction: The Purpose of This Essay"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 0

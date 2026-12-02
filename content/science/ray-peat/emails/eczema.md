@@ -1,6 +1,7 @@
 ---
 title: "Eczema"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

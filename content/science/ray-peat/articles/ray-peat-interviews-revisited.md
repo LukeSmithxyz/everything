@@ -1,6 +1,7 @@
 ---
 title: "Ray Peat Interviews Revisited"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

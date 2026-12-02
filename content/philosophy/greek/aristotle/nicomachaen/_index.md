@@ -1,6 +1,7 @@
 ---
 title: "Nicomachean Ethics"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "W. D. Ross"
 genres:

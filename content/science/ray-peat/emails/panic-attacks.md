@@ -1,6 +1,7 @@
 ---
 title: "Panic Attacks"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+ - hippocrates
 title: "Ancient Medicine"
 params:
   dt: 1849

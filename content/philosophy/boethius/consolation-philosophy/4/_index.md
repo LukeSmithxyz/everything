@@ -1,7 +1,8 @@
 ---
 worktitle: "The Consolation of Philosophy"
 title: "Book IV: Good and Ill Fortune"
-authors: "St. Boethius"
+authors:
+ - boethius
 params:
   order: 4
   translator: "H. R. James"

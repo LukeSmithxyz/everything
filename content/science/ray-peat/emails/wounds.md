@@ -1,6 +1,7 @@
 ---
 title: "Wounds"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

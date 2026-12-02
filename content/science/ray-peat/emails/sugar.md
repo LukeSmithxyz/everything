@@ -1,6 +1,7 @@
 ---
 title: "Sugar"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

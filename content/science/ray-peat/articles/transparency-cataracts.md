@@ -1,6 +1,7 @@
 ---
 title: "The transparency of life: Cataracts as a model of age-related disease  "
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

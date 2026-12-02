@@ -1,6 +1,7 @@
 ---
 title: "On Prophesying by Dreams"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "J. I. Beare"
 genres:

@@ -1,7 +1,8 @@
 ---
 title: "Priscillianus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 121
   da: 492

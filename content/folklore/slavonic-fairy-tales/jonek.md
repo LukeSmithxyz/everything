@@ -3,6 +3,8 @@ title: "Jonek"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

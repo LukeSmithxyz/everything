@@ -1,6 +1,7 @@
 ---
 title: "Apology"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

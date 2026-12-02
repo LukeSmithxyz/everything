@@ -1,6 +1,7 @@
 ---
 title: "April"
-authors: "St. Nikolai Velimirovich"
+authors:
+ - nikolai-velimirovich
 params:
   order: 4
   shownums: "1"

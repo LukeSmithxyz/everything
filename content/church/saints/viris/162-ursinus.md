@@ -1,7 +1,8 @@
 ---
 title: "Ursinus"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 162
   da: 495

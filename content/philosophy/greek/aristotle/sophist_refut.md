@@ -1,6 +1,7 @@
 ---
 title: "On Sophistical Refutations"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "W. A. Pickard-Cambridge"
 genres:

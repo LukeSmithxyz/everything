@@ -1,6 +1,7 @@
 ---
 title: "Fluoride"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

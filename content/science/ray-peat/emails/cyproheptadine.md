@@ -1,6 +1,7 @@
 ---
 title: "Cyproheptadine"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,7 +1,8 @@
 ---
 title: "John the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 227
   da: 495

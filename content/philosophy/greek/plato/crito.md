@@ -1,6 +1,7 @@
 ---
 title: "Crito"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

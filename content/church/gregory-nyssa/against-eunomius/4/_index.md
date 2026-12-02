@@ -1,7 +1,8 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book IV"
-authors: "St. Gregory of Nyssa"
+authors:
+ - gregory-of-nyssa
 params:
   order: 4
   dt: 1885

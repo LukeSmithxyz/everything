@@ -1,6 +1,7 @@
 ---
 title: "Symposium"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

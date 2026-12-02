@@ -1,6 +1,7 @@
 ---
 title: "Saga of Sigurd the Crusader and His Brothers Eystein and Olaf"
-authors: "Snorri Sturluson"
+authors:
+ - snorri-sturluson
 params:
   translator: "Samuel Laing"
   dt: 1844

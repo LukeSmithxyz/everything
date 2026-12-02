@@ -1,6 +1,7 @@
 ---
 title: "Bruising"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Academic authoritarians, language, metaphor, animals, and science"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

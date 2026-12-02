@@ -1,6 +1,7 @@
 ---
 title: "Chest Pain"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

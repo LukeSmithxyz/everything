@@ -1,6 +1,7 @@
 ---
 title: "To the Philadelphians"
-authors: "St. Ignatius of Antioch"
+authors:
+ - ignatius-of-antioch
 params:
   da: 107
   translator: "J. B. Lightfoot"

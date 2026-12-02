@@ -3,6 +3,9 @@ title: "The Canons of the Ecumenical Council of Constantinople"
 params:
   order: 2
   de: 381
+regions:
+  - asia-minor
+  - rome
 ---
 
 # Canon 1

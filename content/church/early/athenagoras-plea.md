@@ -1,5 +1,6 @@
 ---
-authors: "St. Athenagoras of Athens"
+authors:
+ - athenagoras-of-athens
 title: "A Plea for the Christians"
 params:
   translator: "Benjamin Plumber Pratten"

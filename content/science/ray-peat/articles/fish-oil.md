@@ -1,6 +1,7 @@
 ---
 title: "The Great Fish Oil Experiment"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

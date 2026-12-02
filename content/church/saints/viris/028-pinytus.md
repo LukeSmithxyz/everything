@@ -1,7 +1,8 @@
 ---
 title: "Pinytus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 28
   da: 492

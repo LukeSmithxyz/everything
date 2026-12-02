@@ -1,7 +1,8 @@
 ---
 title: "Serapion the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 41
   da: 492

@@ -1,7 +1,8 @@
 ---
 title: "Philip the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 30
   da: 492

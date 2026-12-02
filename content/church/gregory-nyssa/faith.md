@@ -1,7 +1,8 @@
 ---
 title: "On the Faith"
 subtitle: "To Simplicius"
-authors: "St. Gregory of Nyssa"
+authors:
+ - gregory-of-nyssa
 params:
   dt: 1885
   translator: "William Moore and Henry Austin Wilson"

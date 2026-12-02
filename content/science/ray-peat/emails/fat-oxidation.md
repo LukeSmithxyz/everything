@@ -1,6 +1,7 @@
 ---
 title: "Fat Oxidation"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

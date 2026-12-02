@@ -1,6 +1,7 @@
 ---
 title: "Phosphate, activation, and aging"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

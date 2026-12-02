@@ -1,6 +1,7 @@
 ---
 title: "MDMA"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

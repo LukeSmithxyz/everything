@@ -1,4 +1,5 @@
 ---
 title: "The Jordanville Prayerbook"
-authors: "Holy Trinity Monastery"
+authors:
+ - holy-trinity-monastery
 ---

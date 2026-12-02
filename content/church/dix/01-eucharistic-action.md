@@ -1,6 +1,7 @@
 ---
 title: "The Liturgy and Eucharistic Action"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 1

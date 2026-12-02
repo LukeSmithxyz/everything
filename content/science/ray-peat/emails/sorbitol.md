@@ -1,6 +1,7 @@
 ---
 title: "Sorbitol"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

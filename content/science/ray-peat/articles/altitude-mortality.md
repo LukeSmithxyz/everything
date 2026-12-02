@@ -1,6 +1,7 @@
 ---
 title: "Altitude and Mortality"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

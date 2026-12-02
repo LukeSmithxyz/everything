@@ -1,6 +1,7 @@
 ---
 title: "Aspirin"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

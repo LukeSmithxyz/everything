@@ -1,6 +1,7 @@
 ---
 title: "Life of Plutarch"
-authors: "George Long"
+authors:
+ - george-long
 params:
   order: 0
   des: 46

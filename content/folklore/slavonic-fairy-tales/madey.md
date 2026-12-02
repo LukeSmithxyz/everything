@@ -3,6 +3,8 @@ title: "Madey"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

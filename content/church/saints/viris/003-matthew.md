@@ -1,7 +1,8 @@
 ---
 title: "Matthew, surnamed Levi"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 3
   da: 492

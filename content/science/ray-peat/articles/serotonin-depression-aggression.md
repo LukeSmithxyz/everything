@@ -1,6 +1,7 @@
 ---
 title: "Serotonin, depression, and aggression: The problem of brain energy"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

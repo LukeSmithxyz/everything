@@ -1,6 +1,7 @@
 ---
 title: "Estrogen, progesterone, and cancer: Conflicts of interest in regulation and product promotion"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

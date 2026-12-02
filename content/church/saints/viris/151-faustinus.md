@@ -1,7 +1,8 @@
 ---
 title: "Faustinus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 151
   da: 495

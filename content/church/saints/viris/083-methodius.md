@@ -1,7 +1,8 @@
 ---
 title: "Methodius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 83
   da: 492

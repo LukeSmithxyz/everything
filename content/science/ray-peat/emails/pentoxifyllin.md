@@ -1,6 +1,7 @@
 ---
 title: "Pentoxifyllin"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

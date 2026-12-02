@@ -1,6 +1,7 @@
 ---
 title: "Treatise on Christ and Antichrist"
-authors: "St. Hippolytus of Rome"
+authors:
+ - hippolytus-of-rome
 params:
   translator: "Alexander Roberts and James Donaldson"
   td: 1885

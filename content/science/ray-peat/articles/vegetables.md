@@ -1,6 +1,7 @@
 ---
 title: "Vegetables, etc.-Who Defines Food? "
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

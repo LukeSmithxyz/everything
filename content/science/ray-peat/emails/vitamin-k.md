@@ -1,6 +1,7 @@
 ---
 title: "Vitamin K"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

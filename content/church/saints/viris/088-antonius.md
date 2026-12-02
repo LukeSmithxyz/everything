@@ -1,7 +1,8 @@
 ---
 title: "Antonius the monk"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 88
   da: 492

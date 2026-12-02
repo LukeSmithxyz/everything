@@ -1,6 +1,7 @@
 ---
 title: "Memory"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

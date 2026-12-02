@@ -1,6 +1,7 @@
 ---
 title: "Hormone Creams"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

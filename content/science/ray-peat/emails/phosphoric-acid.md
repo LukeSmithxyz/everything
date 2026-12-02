@@ -1,6 +1,7 @@
 ---
 title: "Phosphoric Acid"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

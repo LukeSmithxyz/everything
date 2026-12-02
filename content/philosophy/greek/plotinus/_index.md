@@ -1,6 +1,7 @@
 ---
 title: "The Enneads"
-authors: "Plotinus"
+authors:
+ - plotinus
 params:
   translator: "Stephen MacKenna and Bertram Samuel Page"
   dt: 1926

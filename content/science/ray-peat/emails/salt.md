@@ -1,6 +1,7 @@
 ---
 title: "Salt"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

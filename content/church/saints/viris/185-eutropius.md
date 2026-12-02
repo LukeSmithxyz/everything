@@ -1,7 +1,8 @@
 ---
 title: "Eutropius the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 185
   da: 495

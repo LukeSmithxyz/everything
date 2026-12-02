@@ -1,7 +1,8 @@
 ---
 title: "Josephus, son of Matthias"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 13
   da: 492

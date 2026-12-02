@@ -1,6 +1,7 @@
 ---
 title: "Baking Soda"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

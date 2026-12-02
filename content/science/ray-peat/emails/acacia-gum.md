@@ -1,6 +1,7 @@
 ---
 title: "Acacia Gum"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "History of the Britons"
-authors: "St. Nennius"
+authors:
+ - nennius
 params:
   translator: "J. A. Giles"
   da: 830

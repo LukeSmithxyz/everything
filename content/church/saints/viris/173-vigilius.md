@@ -1,7 +1,8 @@
 ---
 title: "Vigilius the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 173
   da: 495

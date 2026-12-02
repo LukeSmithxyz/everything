@@ -1,6 +1,7 @@
 ---
 title: "Alcibiades I"
-authors: "Plato"
+authors:
+ - plato
 params:
   translator: "Benjamin Jowett"
 genres:

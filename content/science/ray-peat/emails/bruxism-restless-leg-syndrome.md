@@ -1,6 +1,7 @@
 ---
 title: "Bruxism / Restless Leg Syndrome"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

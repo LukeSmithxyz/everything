@@ -1,6 +1,7 @@
 ---
 title: "On the Soul"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "J. A. Smith"
 genres:

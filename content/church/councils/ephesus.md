@@ -4,6 +4,8 @@ params:
   order: 3
   humandate: 431
   de: 431
+regions:
+  - asia-minor
 ---
 
 # 1

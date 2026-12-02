@@ -1,7 +1,8 @@
 ---
 title: "John, the apostle and evangelist"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 9
   da: 492

@@ -1,6 +1,7 @@
 ---
 title: "Activated Charcoal"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

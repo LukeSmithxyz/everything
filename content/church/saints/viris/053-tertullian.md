@@ -1,7 +1,8 @@
 ---
 title: "Tertullian the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 53
   da: 492

@@ -1,6 +1,7 @@
 ---
 title: "Metaphysics"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "W. D. Ross"
 genres:

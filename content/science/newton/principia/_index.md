@@ -1,5 +1,6 @@
 ---
-authors: "Isaac Newton"
+authors:
+ - isaac-newton
 title: "The Mathematical Principles of Natural Philosophy"
 params:
   translator: "Andrew Motte"

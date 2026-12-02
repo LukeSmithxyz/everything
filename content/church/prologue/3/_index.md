@@ -1,6 +1,7 @@
 ---
 title: "March"
-authors: "St. Nikolai Velimirovich"
+authors:
+ - nikolai-velimirovich
 params:
   order: 3
   shownums: "1"

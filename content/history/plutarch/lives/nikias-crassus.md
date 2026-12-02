@@ -1,6 +1,7 @@
 ---
 title: "Nikias and Crassus"
-authors: "Plutarch"
+authors:
+ - plutarch
 params:
   translator: "George Long and Aubrey Stewart"
   order: 40

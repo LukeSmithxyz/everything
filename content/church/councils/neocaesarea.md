@@ -4,6 +4,8 @@ params:
   da: 315
   de: 315
   humandate: 315
+regions:
+  - asia-minor
 ---
 
 # Canon 1

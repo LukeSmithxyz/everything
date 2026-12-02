@@ -1,6 +1,7 @@
 ---
 title: "Hortatory Address to the Greeks"
-authors: "St. Justin Martyr"
+authors:
+ - justin-martyr
 params:
   da: 155
   translator: "Alexander Roberts and James Donaldson"

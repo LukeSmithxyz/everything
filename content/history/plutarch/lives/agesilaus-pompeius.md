@@ -1,6 +1,7 @@
 ---
 title: "Agesilaus and Pompeius"
-authors: "Plutarch"
+authors:
+ - plutarch
 params:
   translator: "George Long and Aubrey Stewart"
   order: 46

@@ -1,6 +1,7 @@
 ---
 title: "November"
-authors: "St. Nikolai Velimirovich"
+authors:
+ - nikolai-velimirovich
 params:
   order: 11
   shownums: "1"

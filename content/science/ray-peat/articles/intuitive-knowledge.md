@@ -1,6 +1,7 @@
 ---
 title: "Intuitive knowledge and its development"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

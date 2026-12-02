@@ -1,6 +1,7 @@
 ---
 title: "Plastic"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

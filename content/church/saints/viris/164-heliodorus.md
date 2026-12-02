@@ -1,7 +1,8 @@
 ---
 title: "Heliodorus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 164
   da: 495

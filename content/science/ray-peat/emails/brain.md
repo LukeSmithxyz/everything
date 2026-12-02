@@ -1,6 +1,7 @@
 ---
 title: "Brain"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

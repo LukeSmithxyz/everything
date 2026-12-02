@@ -1,6 +1,7 @@
 ---
 title: "Tacitus"
-authors: "Tacitus"
+authors:
+ - tacitus
 genres:
   - history
 ---

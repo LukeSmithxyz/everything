@@ -1,7 +1,8 @@
 ---
 worktitle: "Democracy in America"
 title: "Part I"
-authors: "Alexis de Tocqueville"
+authors:
+ - alexis-de-tocqueville
 params:
   order: 1
   da: 1840

@@ -1,6 +1,7 @@
 ---
 title: "Thyroid, insomnia, and the insanities: Commonalities in disease  "
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

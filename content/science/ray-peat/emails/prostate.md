@@ -1,6 +1,7 @@
 ---
 title: "Prostate"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

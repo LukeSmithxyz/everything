@@ -1,6 +1,7 @@
 ---
 title: "Resonance"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

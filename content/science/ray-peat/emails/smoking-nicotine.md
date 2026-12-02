@@ -1,6 +1,7 @@
 ---
 title: "Smoking / Nicotine"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

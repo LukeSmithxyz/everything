@@ -1,6 +1,7 @@
 ---
 title: "Kefir, Kefiran"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

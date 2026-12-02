@@ -1,7 +1,8 @@
 ---
 title: "Basil another bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 116
   da: 492

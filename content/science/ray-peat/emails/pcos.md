@@ -1,6 +1,7 @@
 ---
 title: "Polycystic Ovary Syndrome (PCOS)"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

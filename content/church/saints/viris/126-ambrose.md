@@ -1,7 +1,8 @@
 ---
 title: "Ambrose the disciple of Didymus"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 126
   da: 492

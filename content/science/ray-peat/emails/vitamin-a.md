@@ -1,6 +1,7 @@
 ---
 title: "Vitamin A"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

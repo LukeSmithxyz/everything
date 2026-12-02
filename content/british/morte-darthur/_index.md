@@ -1,6 +1,7 @@
 ---
 title: "Le Morte d'Arthur"
-authors: "Thomas Malory"
+authors:
+ - thomas-malory
 regions:
   - britain
 ---

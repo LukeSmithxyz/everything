@@ -1,6 +1,7 @@
 ---
 title: "Gastoesophageal Reflux"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

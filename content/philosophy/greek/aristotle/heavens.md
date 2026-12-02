@@ -1,6 +1,7 @@
 ---
 title: "On the Heavens"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "J. L. Stocks"
 genres:

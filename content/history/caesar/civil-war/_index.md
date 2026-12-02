@@ -1,6 +1,7 @@
 ---
 title: "On the Civil War"
-authors: "Julius Caesar"
+authors:
+ - julius-caesar
 params:
   des: -49
   def: -48

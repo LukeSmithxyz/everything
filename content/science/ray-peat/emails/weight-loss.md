@@ -1,6 +1,7 @@
 ---
 title: "Weight Loss"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

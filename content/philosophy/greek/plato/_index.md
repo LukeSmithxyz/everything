@@ -1,5 +1,6 @@
 ---
-authors: "Plato"
+authors:
+ - plato
 title: "Plato"
 params:
   das: -429

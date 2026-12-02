@@ -1,6 +1,7 @@
 ---
 title: "Supplements"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

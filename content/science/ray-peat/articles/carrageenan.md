@@ -1,6 +1,7 @@
 ---
 title: "Food-junk and some mystery ailments: Fatigue, Alzheimer's, Colitis, Immunodeficiency"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

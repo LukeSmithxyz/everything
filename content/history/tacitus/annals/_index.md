@@ -1,5 +1,6 @@
 ---
-authors: "Tacitus"
+authors:
+ - tacitus
 title: "Annals"
 params:
   translator: "Alfred John Church and William Jackson Brodribb"

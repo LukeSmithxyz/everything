@@ -1,6 +1,7 @@
 ---
 title: "The Completion of the Shape of the Liturgy"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 13

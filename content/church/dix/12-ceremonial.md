@@ -1,6 +1,7 @@
 ---
 title: "The Development of the Ceremonial"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 12

@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+ - hippocrates
 title: "On Injuries of the Head"
 params:
   dt: 1849

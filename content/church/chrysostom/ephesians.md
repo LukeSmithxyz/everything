@@ -1,6 +1,7 @@
 ---
 title: "Homilies on Ephesians"
-authors: "St. John Chrysostom"
+authors:
+ - john-chrysostom
 params:
   translator: "Alexander Gross"
   dt: 1889

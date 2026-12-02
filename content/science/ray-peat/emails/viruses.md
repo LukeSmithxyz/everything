@@ -1,6 +1,7 @@
 ---
 title: "Viruses"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

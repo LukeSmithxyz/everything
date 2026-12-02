@@ -1,6 +1,7 @@
 ---
 title: "Saga of Harald Hardrade"
-authors: "Snorri Sturluson"
+authors:
+ - snorri-sturluson
 params:
   translator: "Samuel Laing"
   dt: 1844

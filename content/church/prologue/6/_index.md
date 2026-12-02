@@ -1,6 +1,7 @@
 ---
 title: "June"
-authors: "St. Nikolai Velimirovich"
+authors:
+ - nikolai-velimirovich
 params:
   order: 6
   shownums: "1"

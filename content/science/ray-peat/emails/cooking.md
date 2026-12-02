@@ -1,6 +1,7 @@
 ---
 title: "Cooking"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

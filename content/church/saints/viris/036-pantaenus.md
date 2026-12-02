@@ -1,7 +1,8 @@
 ---
 title: "Pantaenus the philosopher"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 36
   da: 492

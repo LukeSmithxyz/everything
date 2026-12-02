@@ -1,6 +1,7 @@
 ---
 title: "Lunulas"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Yeast (Candida)"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,5 +1,6 @@
 ---
-authors: "Horace"
+authors:
+ - horace
 title: "First Book of Satires"
 params:
   shownums: 1
@@ -9,4 +10,6 @@ params:
   dt: 1874
 genres:
   - poetry
+regions:
+  - rome
 ---

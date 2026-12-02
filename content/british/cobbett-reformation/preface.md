@@ -1,6 +1,7 @@
 ---
 title: "Preface"
-authors: "F. A. Gasket"
+authors:
+ - f-a-gasket
 params:
   da: 1826
   order: 0

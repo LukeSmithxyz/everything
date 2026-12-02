@@ -1,6 +1,7 @@
 ---
 title: "TSH, temperature, pulse rate, and other indicators in hypothyroidism"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

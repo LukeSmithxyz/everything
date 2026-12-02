@@ -1,6 +1,7 @@
 ---
 title: "Preventing and treating cancer with progesterone."
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

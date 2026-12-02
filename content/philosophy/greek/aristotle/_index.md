@@ -1,6 +1,7 @@
 ---
 title: "Aristotle"
-authors: "Aristotle"
+authors:
+ - aristotle
 genres:
   - philosophy
 regions:

@@ -1,6 +1,7 @@
 ---
 title: "The Athenian Constitution"
-authors: "Aristotle"
+authors:
+ - aristotle
 params:
   translator: "Sir Frederic G. Kenyon"
 genres:

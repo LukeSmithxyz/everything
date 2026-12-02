@@ -1,6 +1,7 @@
 ---
 title: "Muscle Work"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

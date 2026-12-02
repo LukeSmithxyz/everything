@@ -1,6 +1,7 @@
 ---
 title: "The Liturgy of St. Dionysius, Bishop of Athens"
-authors: "St. Dionysius the Areopagite"
+authors:
+ - dionysius-the-areopagite
 params:
   translator: "John Parker"
   dt: 1896

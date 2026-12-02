@@ -1,6 +1,7 @@
 ---
 title: "Bone Density: First Do No Harm"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -3,6 +3,8 @@ title: "Story of Little Simpleton"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

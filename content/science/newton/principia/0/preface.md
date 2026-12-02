@@ -1,5 +1,6 @@
 ---
-authors: "Isaac Newton"
+authors:
+ - isaac-newton
 worktitle: "Opening"
 title: "Author's Preface"
 params:

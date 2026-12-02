@@ -1,6 +1,7 @@
 ---
 title: "On the Nature of the Gods"
-authors: "Cicero"
+authors:
+ - cicero
 params:
   translator: "Charles Duke Yonge"
   dt: 1888

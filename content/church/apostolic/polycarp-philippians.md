@@ -1,6 +1,7 @@
 ---
 title: "Epistle of Polycarp to the Philippians"
-authors: "St. Polycarp of Smyrna"
+authors:
+ - polycarp-of-smyrna
 params:
   da: 108
   translator: "J. B. Lightfoot"

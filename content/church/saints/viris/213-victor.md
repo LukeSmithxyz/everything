@@ -1,7 +1,8 @@
 ---
 title: "Victor the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 213
   da: 495

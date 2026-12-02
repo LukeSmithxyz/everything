@@ -1,6 +1,7 @@
 ---
 title: "Throughout All Ages, World Without End"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 17

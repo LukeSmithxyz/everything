@@ -1,7 +1,8 @@
 ---
 title: "Simplicianus the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 172
   da: 495

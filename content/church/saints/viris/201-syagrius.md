@@ -1,7 +1,8 @@
 ---
 title: "Syagrius"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 201
   da: 495

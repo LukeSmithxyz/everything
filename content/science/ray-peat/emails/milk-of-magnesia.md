@@ -1,6 +1,7 @@
 ---
 title: "Milk of Magnesia"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

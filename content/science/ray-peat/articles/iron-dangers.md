@@ -1,6 +1,7 @@
 ---
 title: "Iron's Dangers"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

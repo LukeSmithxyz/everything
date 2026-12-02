@@ -1,7 +1,8 @@
 ---
 title: "Arnobius the rhetorician"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 79
   da: 492

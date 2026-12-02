@@ -6,6 +6,8 @@ params:
   oriname: "Hænsna-Þóris saga"
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 

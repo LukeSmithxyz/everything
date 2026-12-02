@@ -1,6 +1,7 @@
 ---
 title: "Tinnitus"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

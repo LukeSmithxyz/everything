@@ -1,6 +1,7 @@
 ---
 title: "Behind the Local Traditions"
-authors: "Gregory Dix"
+authors:
+ - gregory-dix
 params:
   da: 1945
   order: 8

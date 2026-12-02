@@ -6,6 +6,8 @@ params:
   oriname: "Eyrbyggja saga"
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 # Chapter 1 - Herein Is Told How Ketil Flatneb Fares To West-Over-Sea.

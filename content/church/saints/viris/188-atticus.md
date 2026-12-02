@@ -1,7 +1,8 @@
 ---
 title: "Atticus the holy bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 188
   da: 495

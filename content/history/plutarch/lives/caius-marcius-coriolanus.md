@@ -1,6 +1,7 @@
 ---
 title: "Caius Marcius Coriolanus"
-authors: "Plutarch"
+authors:
+ - plutarch
 params:
   translator: "George Long and Aubrey Stewart"
   order: 16

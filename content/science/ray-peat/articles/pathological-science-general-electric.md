@@ -1,6 +1,7 @@
 ---
 title: "Pathological Science & General Electric: Threatening the paradigm"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

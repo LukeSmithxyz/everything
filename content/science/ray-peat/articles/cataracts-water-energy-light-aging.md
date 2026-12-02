@@ -1,6 +1,7 @@
 ---
 title: "Cataracts: water, energy, light, and aging"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Hypothyroidism"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

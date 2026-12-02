@@ -1,7 +1,8 @@
 ---
 title: "Apollonius the senator"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 42
   da: 492

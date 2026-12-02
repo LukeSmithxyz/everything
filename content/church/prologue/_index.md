@@ -1,6 +1,7 @@
 ---
 title: "The Prologue of Ohrid"
-authors: "St. Nikolai Velimirovich"
+authors:
+ - nikolai-velimirovich
 params:
   shownums: "1"
 ---

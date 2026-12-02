@@ -1,7 +1,8 @@
 ---
 title: "Theodorus, his successor"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+ - gennadius-of-massilla
 params:
   order: 143
   da: 495

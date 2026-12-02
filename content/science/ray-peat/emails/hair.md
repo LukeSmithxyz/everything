@@ -1,6 +1,7 @@
 ---
 title: "Hair"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

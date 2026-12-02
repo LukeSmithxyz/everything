@@ -1,6 +1,7 @@
 ---
 title: "Sex and Masturbation"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

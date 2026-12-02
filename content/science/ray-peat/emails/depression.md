@@ -1,6 +1,7 @@
 ---
 title: "Depression"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

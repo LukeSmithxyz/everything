@@ -1,6 +1,7 @@
 ---
 title: "Rosacea, inflammation, and aging: The inefficiency of stress"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

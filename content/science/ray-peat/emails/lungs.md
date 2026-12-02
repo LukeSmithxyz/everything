@@ -1,6 +1,7 @@
 ---
 title: "Lungs"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

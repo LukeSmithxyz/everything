@@ -1,4 +1,5 @@
 ---
-authors: "St. Athanasius of Alexandria"
+authors:
+ - athanasius-of-alexandria
 title: "St. Athanasius of Alexandria"
 ---

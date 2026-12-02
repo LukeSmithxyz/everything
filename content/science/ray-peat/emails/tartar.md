@@ -1,6 +1,7 @@
 ---
 title: "Tartar"
-authors: "Ray Peat"
+authors:
+ - ray-peat
 genres:
   - science
 ---

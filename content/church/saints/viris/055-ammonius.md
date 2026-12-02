@@ -1,7 +1,8 @@
 ---
 title: "Ammonius"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 55
   da: 492

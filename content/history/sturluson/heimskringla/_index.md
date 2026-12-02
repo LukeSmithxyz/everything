@@ -1,6 +1,7 @@
 ---
 title: "Heimstringla (Nordic Kings' Sagas)"
-authors: "Snorri Sturluson"
+authors:
+ - snorri-sturluson
 params:
   da: 1230
   shownums: 1

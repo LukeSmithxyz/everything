@@ -1,7 +1,8 @@
 ---
 title: "Musanus"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 31
   da: 492

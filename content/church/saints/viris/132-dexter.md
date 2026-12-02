@@ -1,7 +1,8 @@
 ---
 title: "Dexter, son of Pacianus, now praetorian prefect"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+ - jerome
 params:
   order: 132
   da: 492
