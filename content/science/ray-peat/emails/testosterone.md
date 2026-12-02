@@ -1,6 +1,6 @@
 ---
 title: "Testosterone"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## TESTOSTERONE SUPPLEMENTATION

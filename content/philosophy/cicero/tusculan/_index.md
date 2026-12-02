@@ -1,6 +1,6 @@
 ---
 title: "The Tusculan Disputations"
-author: "Cicero"
+authors: "Cicero"
 params:
   translator: "Charles Duke Yonge"
   dt: 1888

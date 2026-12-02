@@ -1,6 +1,6 @@
 ---
 title: "On the Soul"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "J. A. Smith"
 ---

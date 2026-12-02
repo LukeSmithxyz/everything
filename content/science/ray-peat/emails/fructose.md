@@ -1,6 +1,6 @@
 ---
 title: "Fructose"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## LIVER, MUSCLE, BRAIN GLYCOGEN

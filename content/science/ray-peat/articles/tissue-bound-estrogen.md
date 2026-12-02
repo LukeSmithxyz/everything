@@ -1,6 +1,6 @@
 ---
 title: "Tissue-bound estrogen in aging  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

@@ -1,6 +1,6 @@
 ---
 title: "Alcohol (or Cannabis)"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Have you ever had a thyroid test or tried a thyroid supplement? High serotonin activity is often presentin hypothyroidism, and alcohol can probably provide temporary compensation for that.

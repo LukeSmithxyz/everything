@@ -1,6 +1,6 @@
 ---
 title: "Thyroid Hormones"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## General Questions

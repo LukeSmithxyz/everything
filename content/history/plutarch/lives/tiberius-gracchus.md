@@ -1,11 +1,11 @@
 ---
 title: "Tiberius Gracchus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 53
-  des: "-163"
-  def: "-133"
+  des: -163
+  def: -133
 ---
 
 

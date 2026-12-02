@@ -1,6 +1,6 @@
 ---
 title: "Suitable Fats, Unsuitable Fats: Issues in Nutrition "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 For fifty years, the mass media have been making the public think about the

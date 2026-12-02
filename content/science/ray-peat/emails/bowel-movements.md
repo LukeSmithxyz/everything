@@ -1,6 +1,6 @@
 ---
 title: "Bowel Movements"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Number of bowel movements increased since chewing gum

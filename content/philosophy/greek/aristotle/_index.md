@@ -1,4 +1,4 @@
 ---
 title: "Aristotle"
-author: "Aristotle"
+authors: "Aristotle"
 ---

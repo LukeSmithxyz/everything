@@ -1,6 +1,6 @@
 ---
 title: "Fats and degeneration  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

@@ -1,9 +1,9 @@
 ---
 title: "History of the Britons"
-author: "St. Nennius"
+authors: "St. Nennius"
 params:
   translator: "J. A. Giles"
-  da: "830"
+  da: 830
 ---
 
 # Prologue

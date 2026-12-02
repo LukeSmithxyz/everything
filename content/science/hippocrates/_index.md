@@ -1,4 +1,4 @@
 ---
 title: "Hippocrates"
-author: "Hippocrates"
+authors: "Hippocrates"
 ---

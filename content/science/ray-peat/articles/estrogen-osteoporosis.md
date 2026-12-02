@@ -1,6 +1,6 @@
 ---
 title: "Estrogen and Osteoporosis"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 _"How does estrogen enhance endotoxin toxicity? Let me count the ways."  

@@ -1,6 +1,6 @@
 ---
 title: "Receptors"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Alternative to 'receptors'

@@ -1,6 +1,6 @@
 ---
 title: "Bruising"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Type 1 diabetic

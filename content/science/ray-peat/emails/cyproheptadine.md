@@ -1,6 +1,6 @@
 ---
 title: "Cyproheptadine"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Cyproheptadine, 2 to 4 mg at bedtime, would help with his sleep as well as the cancer. It also has calcium blocking action, aldosterone antagonism, and antagonizes serotonin's antidiuretic effect.

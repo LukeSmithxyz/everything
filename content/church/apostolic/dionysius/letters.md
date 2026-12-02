@@ -1,6 +1,6 @@
 ---
 title: "The Letters of St. Dionysius the Areopagite"
-author: "St. Dionysius the Areopagite"
+authors: "St. Dionysius the Areopagite"
 params:
   translator: "John Parker"
   dt: 1897

@@ -1,11 +1,11 @@
 ---
 title: "Themistokles"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 10
-  des: "-527"
-  def: "-460"
+  des: -527
+  def: -460
 ---
 
 

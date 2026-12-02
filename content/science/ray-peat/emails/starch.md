@@ -1,6 +1,6 @@
 ---
 title: "Starch"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Potatoes

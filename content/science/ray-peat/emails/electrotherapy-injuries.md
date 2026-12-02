@@ -1,6 +1,6 @@
 ---
 title: "Electrotherapy to Treat Injuries"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 It can accelerate healing, especially bone.

@@ -1,6 +1,6 @@
 ---
 title: "Multiple sclerosis, protein, fats, and progesterone"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

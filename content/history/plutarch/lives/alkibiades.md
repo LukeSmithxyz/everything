@@ -1,11 +1,11 @@
 ---
 title: "Alkibiades"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 15
-  des: "-450"
-  def: "-404"
+  des: -450
+  def: -404
 ---
 
 

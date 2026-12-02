@@ -1,11 +1,11 @@
 ---
 title: "Eumenes"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 42
-  des: "-362"
-  def: "-316"
+  des: -362
+  def: -316
 ---
 
 

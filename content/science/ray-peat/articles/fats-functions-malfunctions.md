@@ -1,6 +1,6 @@
 ---
 title: "Fats, functions & malfunctions"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

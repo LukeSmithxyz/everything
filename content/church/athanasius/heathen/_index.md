@@ -1,4 +1,4 @@
 ---
 title: "Against the Heathen"
-author: "St. Athanasius of Alexandria"
+authors: "St. Athanasius of Alexandria"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Osteoporosis, aging, tissue renewal, and product science"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 The incidence of osteoporosis, like obesity, has been increasing in recent

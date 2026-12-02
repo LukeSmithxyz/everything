@@ -1,11 +1,11 @@
 ---
 title: "Artaxerxes"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 65
-  des: "-437"
-  def: "-359"
+  des: -437
+  def: -359
 ---
 
 

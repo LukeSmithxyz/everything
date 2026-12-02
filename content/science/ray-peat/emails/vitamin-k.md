@@ -1,6 +1,6 @@
 ---
 title: "Vitamin K"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 K1 is probably a little less active than K2.

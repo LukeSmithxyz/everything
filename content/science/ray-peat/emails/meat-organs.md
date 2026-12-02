@@ -1,6 +1,6 @@
 ---
 title: "Meat and Organ Meat"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## (Muscle) Meat

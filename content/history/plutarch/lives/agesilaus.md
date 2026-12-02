@@ -1,11 +1,11 @@
 ---
 title: "Agesilaus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 44
-  des: "-485"
-  def: "-401"
+  des: -485
+  def: -401
 ---
 
 

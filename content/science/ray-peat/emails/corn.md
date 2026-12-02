@@ -1,6 +1,6 @@
 ---
 title: "Corn"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## GE corn

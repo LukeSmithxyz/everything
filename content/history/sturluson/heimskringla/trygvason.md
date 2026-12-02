@@ -1,11 +1,11 @@
 ---
 title: "King Olaf Trygvason's Saga"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 6
-  da: "1230"
+  da: 1230
   des: 928
   def: 963
 ---

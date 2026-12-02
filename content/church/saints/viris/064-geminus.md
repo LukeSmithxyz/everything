@@ -1,12 +1,12 @@
 ---
 title: "Geminus the presbyter"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "64"
-  da: "492"
+  order: 64
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

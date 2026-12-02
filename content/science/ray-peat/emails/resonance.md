@@ -1,6 +1,6 @@
 ---
 title: "Resonance"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## LUCA TURINS' TED TALK ON RESONANCE

@@ -1,6 +1,6 @@
 ---
 title: "Pentoxifyllin"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I think pentoxifyllin can be very useful, it's more fat soluble than caffeine.

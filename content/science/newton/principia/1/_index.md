@@ -1,5 +1,5 @@
 ---
-author: "Isaac Newton"
+authors: "Isaac Newton"
 worktitle: "The Mathematical Principles of Natural Philosophy"
 title: "Book I: Of the Motion of Bodies"
 params:

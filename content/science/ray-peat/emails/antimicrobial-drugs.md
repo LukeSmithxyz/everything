@@ -1,6 +1,6 @@
 ---
 title: "Antimicrobial Drugs"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Nitazoxanide (sold as Alinia, Nizonide, etc) is for intestinal pathogens?

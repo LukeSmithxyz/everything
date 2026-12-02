@@ -1,10 +1,10 @@
 ---
 title: "Hortatory Address to the Greeks"
-author: "St. Justin Martyr"
+authors: "St. Justin Martyr"
 params:
-  da: "155"
+  da: 155
   translator: "Alexander Roberts and James Donaldson"
-  dt: "1885"
+  dt: 1885
 ---
 
 # I.-- REASONS FOR ADDRESSING THE GREEKS.

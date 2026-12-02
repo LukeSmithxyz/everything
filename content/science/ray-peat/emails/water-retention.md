@@ -1,6 +1,6 @@
 ---
 title: "Water Retention"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Increased water retention after use of T3, high dose caffeine or similar

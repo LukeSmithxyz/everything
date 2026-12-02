@@ -1,6 +1,6 @@
 ---
 title: "Coffee"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 A couple of times I have seen coffee that had been stored near herbs that made it slightly allergenic, but that could probably be noticed in the flavor.

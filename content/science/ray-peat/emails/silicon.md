@@ -1,6 +1,6 @@
 ---
 title: "Silicon"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Value for connective tissue health

@@ -1,6 +1,6 @@
 ---
 title: "Heart"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Atrial fibrillation

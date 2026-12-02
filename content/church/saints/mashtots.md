@@ -1,7 +1,7 @@
 ---
 title: "The Life of St. Mesrop Mashtots"
 subtitle: "History of the Life and Death of our Venerable and Blessed Vardapet Mashtots"
-author: "St. Koriwn"
+authors: "St. Koriwn"
 params:
   translator: "Manouk Abeghian"
   dt: 1964

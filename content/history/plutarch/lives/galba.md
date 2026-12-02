@@ -1,11 +1,11 @@
 ---
 title: "Galba"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 67
-  des: "-5"
-  def: "69"
+  des: -5
+  def: 69
 ---
 
 

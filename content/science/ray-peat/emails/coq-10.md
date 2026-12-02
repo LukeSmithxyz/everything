@@ -1,6 +1,6 @@
 ---
 title: "CoQ10"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I think it's safe.

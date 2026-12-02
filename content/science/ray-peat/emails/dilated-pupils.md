@@ -1,6 +1,6 @@
 ---
 title: "Dilated Pupils"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I would emphasize milk and orange juice, and some salty things, such as consomme or pork rinds (both with a lot of gelatin). Over a period of a few weeks, it helps the thyroid, pituitary, and liver to adjust. If the thyroid is low, estrogen is slow to be eliminated.

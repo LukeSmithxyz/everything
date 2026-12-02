@@ -1,6 +1,6 @@
 ---
 title: "Menopause and its causes"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 When I was in graduate school at the University of Oregon, everyone in our lab

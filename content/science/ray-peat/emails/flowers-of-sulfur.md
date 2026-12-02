@@ -1,6 +1,6 @@
 ---
 title: "Flowers of Sulfur"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Flowers of sulfur, USP (or precipitated sulfur powder) can be mixed with a little water and applied topically to eliminate yeast... since the yeast live in water, they can interact immediately with the sulfur when it's in water.

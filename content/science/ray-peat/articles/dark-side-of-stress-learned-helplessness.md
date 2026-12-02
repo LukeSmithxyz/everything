@@ -1,6 +1,6 @@
 ---
 title: "The dark side of stress (learned helplessness)"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

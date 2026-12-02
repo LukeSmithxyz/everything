@@ -1,6 +1,6 @@
 ---
 title: "Heart and hormones"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 The heart's unique behavior has given cardiologists a particularly mechanical

@@ -1,6 +1,6 @@
 ---
 title: "Sun"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## ZINC OXIDE LEAST HARMFUL SUNSCREEN

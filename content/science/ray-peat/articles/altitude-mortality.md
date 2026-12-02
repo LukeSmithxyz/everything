@@ -1,6 +1,6 @@
 ---
 title: "Altitude and Mortality"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

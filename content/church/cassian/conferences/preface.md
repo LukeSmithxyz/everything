@@ -1,7 +1,7 @@
 ---
 title: "Preface"
 worktitle: "Conferences"
-author: "St. John Cassian"
+authors: "St. John Cassian"
 params:
   order: 0
   dt: 1894

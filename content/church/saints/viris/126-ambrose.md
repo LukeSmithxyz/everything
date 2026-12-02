@@ -1,12 +1,12 @@
 ---
 title: "Ambrose the disciple of Didymus"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "126"
-  da: "492"
+  order: 126
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

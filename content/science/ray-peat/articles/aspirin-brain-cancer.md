@@ -1,6 +1,6 @@
 ---
 title: "Aspirin, brain, and cancer"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

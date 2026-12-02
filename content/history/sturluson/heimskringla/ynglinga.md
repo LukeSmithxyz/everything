@@ -1,11 +1,11 @@
 ---
 title: "Ynglinga Saga"
 subtitle: "The YngLing Family from Odin to Halfdan the Black"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
-  da: "1230"
+  da: 1230
   order: 1
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Acetaminophen"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Reaction to Excedrin

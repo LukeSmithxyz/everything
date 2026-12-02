@@ -1,6 +1,6 @@
 ---
 title: "Rifaximin"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Rifaximin is probably safe for short term use.

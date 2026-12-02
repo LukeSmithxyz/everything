@@ -1,6 +1,6 @@
 ---
 title: "Sugar"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## SUGAR HIGH

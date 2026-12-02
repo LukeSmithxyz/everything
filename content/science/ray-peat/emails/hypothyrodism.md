@@ -1,6 +1,6 @@
 ---
 title: "Hypothyroidism"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Why do people have such different problems due to hypothyroidism?

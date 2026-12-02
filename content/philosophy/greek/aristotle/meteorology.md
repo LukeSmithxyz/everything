@@ -1,6 +1,6 @@
 ---
 title: "Meteorology"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "E. W. Webster"
 ---

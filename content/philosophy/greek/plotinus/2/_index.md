@@ -1,7 +1,7 @@
 ---
 worktitle: "The Enneads"
 title: "The Second Ennead"
-author: "Plotinus"
+authors: "Plotinus"
 params:
   translator: "Stephen MacKenna"
   order: 2

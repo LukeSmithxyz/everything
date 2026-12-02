@@ -1,6 +1,6 @@
 ---
 title: "The Life of St. Mary of Egypt"
-author: "St. Sophronius of Jerusalem"
+authors: "St. Sophronius of Jerusalem"
 params:
   das: 580
   daf: 638

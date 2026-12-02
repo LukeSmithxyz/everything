@@ -1,6 +1,6 @@
 ---
 title: "Altitude"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 High altitudes are usually sunny.

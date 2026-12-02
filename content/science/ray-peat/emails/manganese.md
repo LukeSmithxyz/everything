@@ -1,6 +1,6 @@
 ---
 title: "Manganese"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Oranges and milk listed as having low manganese. Is this true?

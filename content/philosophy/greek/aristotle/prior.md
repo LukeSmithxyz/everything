@@ -1,6 +1,6 @@
 ---
 title: "Prior Analytics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "A. J. Jenkinson"
 ---

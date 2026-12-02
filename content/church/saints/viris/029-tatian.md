@@ -1,12 +1,12 @@
 ---
 title: "Tatian the heresiarch"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "29"
-  da: "492"
+  order: 29
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

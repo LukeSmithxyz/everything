@@ -1,6 +1,6 @@
 ---
 title: "The Classical Shape of the Liturgy II: The Eucharist"
-author: "Gregory Dix"
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 5

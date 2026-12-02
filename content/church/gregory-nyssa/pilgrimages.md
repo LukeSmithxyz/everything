@@ -1,8 +1,6 @@
 ---
 title: "On Pilgrimages"
-author: "St.
-
-Gregory of Nyssa"
+authors: "St.\nGregory of Nyssa"
 params:
   dt: 1885
   translator: "William Moore and Henry Austin Wilson"

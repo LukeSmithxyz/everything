@@ -1,6 +1,6 @@
 ---
 title: "Crito"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

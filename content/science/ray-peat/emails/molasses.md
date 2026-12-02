@@ -1,6 +1,6 @@
 ---
 title: "Molasses"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Blackstrap molasses?

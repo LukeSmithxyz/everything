@@ -1,6 +1,6 @@
 ---
 title: "History of the Empire from the Death of Marcus"
-author: "Herodian"
+authors: "Herodian"
 params:
   shownum: 1
   translator: "Edward C. Echols"

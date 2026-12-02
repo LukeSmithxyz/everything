@@ -1,6 +1,6 @@
 ---
 title: "The Confession of St. Patrick"
-author: "St. Patrick"
+authors: "St. Patrick"
 params:
   translator: "James O'Leary"
 ---

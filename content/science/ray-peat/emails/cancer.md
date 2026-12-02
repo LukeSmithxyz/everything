@@ -1,6 +1,6 @@
 ---
 title: "Cancer"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Genetic Dogma

@@ -1,11 +1,11 @@
 ---
 title: "Philopœmen"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 27
-  des: "-253"
-  def: "-183"
+  des: -253
+  def: -183
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 title: "Variable Prayers at the Eucharist"
-author: "Gregory Dix"
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 14

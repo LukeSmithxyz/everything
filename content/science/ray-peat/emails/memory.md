@@ -1,6 +1,6 @@
 ---
 title: "Memory"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## PHYSIOLOGY

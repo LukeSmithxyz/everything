@@ -1,6 +1,6 @@
 ---
 title: "Intelligence and metabolism"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

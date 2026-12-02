@@ -1,6 +1,6 @@
 ---
 title: "DHEA"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 It's very common for people in their forties to become deficient in both pregnenolone and DHEA, but occasionally it happens in younger people, usually because of an imbalance of thyroid and estrogen. In women, too much DHEA can have a masculinizing effect, so it's best to work on the diet, or to use pregnenolone, which doesn't lead to an imbalance between progesterone and DHEA, since it turns into either, according to need.

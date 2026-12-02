@@ -1,6 +1,6 @@
 ---
 title: "Tinnitus"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Loratidine or pseydoephedrine for tinnitus?

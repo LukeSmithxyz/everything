@@ -1,11 +1,11 @@
 ---
 title: "Demetrius"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 59
-  des: "-337"
-  def: "-283"
+  des: -337
+  def: -283
 ---
 
 

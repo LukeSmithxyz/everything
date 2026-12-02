@@ -1,6 +1,6 @@
 ---
 title: "Estrogen and brain aging in men and women: Depression, energy, stress"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Although the incidence of Alzheimer's disease is 2 or 3 times as high among

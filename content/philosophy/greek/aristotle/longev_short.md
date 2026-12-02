@@ -1,6 +1,6 @@
 ---
 title: "On Longevity and Shortness of Life"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "G. R. T. Ross"
 ---

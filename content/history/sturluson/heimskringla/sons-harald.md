@@ -1,11 +1,11 @@
 ---
 title: "Saga of Sigurd, Inge, and Eystein, the Sons of Harald"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 14
-  da: "1230"
+  da: 1230
   des: 1136
   def: 1161
 ---

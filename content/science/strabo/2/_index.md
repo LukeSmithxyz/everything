@@ -1,7 +1,7 @@
 ---
 worktitle: "Geography"
 title: "Volume 2"
-author: "Strabo"
+authors: "Strabo"
 params:
   translator: "W. Fanconer"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Hibiscus"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Are orange blossom, rose water, saffron and hibiscus tea safe/beneficial?

@@ -1,13 +1,13 @@
 ---
 title: "Ignatius the bishop"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "16"
-  da: "492"
+  order: 16
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
-  def: "107"
+  dt: 1885
+  def: 107
 ---
 
 

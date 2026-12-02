@@ -1,6 +1,6 @@
 ---
 title: "Rosacea, inflammation, and aging: The inefficiency of stress"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 > 'Rosacea, or acne rosacea, has been defined as "vascular and follicular

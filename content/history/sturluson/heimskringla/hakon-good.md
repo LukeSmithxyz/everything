@@ -1,11 +1,11 @@
 ---
 title: "Hakon the Good's Saga"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 4
-  da: "1230"
+  da: 1230
   des: 934
   def: 961
 ---

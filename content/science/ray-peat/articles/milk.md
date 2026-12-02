@@ -1,6 +1,6 @@
 ---
 title: "Milk in context: allergies, ecology, and some myths"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Food allergies are becoming much more common in recent decades, especially in

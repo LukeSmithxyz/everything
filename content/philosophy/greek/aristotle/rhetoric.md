@@ -1,6 +1,6 @@
 ---
 title: "Rhetoric"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "W. Rhys Roberts"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Cascara, energy, cancer and the FDA's laxative abuse "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 The medical culture and the general culture share some attitudes about the

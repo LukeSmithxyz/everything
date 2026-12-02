@@ -1,11 +1,11 @@
 ---
 title: "Pelopidas"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 21
-  des: "-410"
-  def: "-364"
+  des: -410
+  def: -364
 ---
 
 

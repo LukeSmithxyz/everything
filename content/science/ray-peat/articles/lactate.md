@@ -1,6 +1,6 @@
 ---
 title: "Lactate vs. CO2 in wounds, sickness, and aging; the other approach to cancer"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## GLOSSARY

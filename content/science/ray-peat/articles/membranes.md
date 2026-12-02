@@ -1,6 +1,6 @@
 ---
 title: "Membranes, plasma membranes, and surfaces  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## NOTES

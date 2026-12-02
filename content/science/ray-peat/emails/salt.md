@@ -1,6 +1,6 @@
 ---
 title: "Salt"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 A friend had the celtic salt analyzed, and found it was high in toxic heavy metals. The pure white common salt is best.

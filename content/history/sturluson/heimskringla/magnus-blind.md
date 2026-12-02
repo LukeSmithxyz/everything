@@ -1,11 +1,11 @@
 ---
 title: "Saga of Magnus the Blind and of Harald Gille"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 13
-  da: "1230"
+  da: 1230
   des: 1130
   def: 1136
 ---

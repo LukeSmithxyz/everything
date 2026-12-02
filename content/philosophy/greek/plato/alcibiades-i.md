@@ -1,6 +1,6 @@
 ---
 title: "Alcibiades I"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

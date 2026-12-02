@@ -1,6 +1,6 @@
 ---
 title: "On Memory and Reminiscence"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "J. I. Beare"
 ---

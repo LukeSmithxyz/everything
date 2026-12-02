@@ -1,6 +1,6 @@
 ---
 title: "Smoking / Nicotine"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Snus

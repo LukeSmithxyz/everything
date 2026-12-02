@@ -1,4 +1,4 @@
 ---
 title: "Slavonic Fairy Tales"
-author: "John T. Naaké"
+authors: "John T. Naaké"
 ---

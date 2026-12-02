@@ -1,6 +1,6 @@
 ---
 title: "Sugar issues"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Since the first doctor noticed, hundreds of years ago, that the urine of a

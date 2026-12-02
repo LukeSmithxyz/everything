@@ -1,6 +1,6 @@
 ---
 title: "Eyes"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Liquid used in eye-exam to dilate the pupils, is that best be avoided?

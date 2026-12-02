@@ -1,11 +1,11 @@
 ---
 title: "Demosthenes"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 56
-  des: "-385"
-  def: "-322"
+  des: -385
+  def: -322
 ---
 
 

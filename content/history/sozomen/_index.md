@@ -1,4 +1,4 @@
 ---
 title: "Ecclesiastical History"
-author: "Sozomen"
+authors: "Sozomen"
 ---

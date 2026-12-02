@@ -1,6 +1,6 @@
 ---
 title: "The History of Animals"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "D'Arcy Wentworth Thompson"
 ---

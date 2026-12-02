@@ -1,6 +1,6 @@
 ---
 title: "Politics, History"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Polititcal power and deception

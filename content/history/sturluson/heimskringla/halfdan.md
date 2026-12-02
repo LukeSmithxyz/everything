@@ -1,11 +1,11 @@
 ---
 title: "Halfdan the Black Saga"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 2
-  da: "1230"
+  da: 1230
 ---
 
 

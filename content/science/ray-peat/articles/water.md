@@ -1,6 +1,6 @@
 ---
 title: "Water: swelling, tension, pain, fatigue, aging"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I have spoken to many people who believe they should drink "8 glasses of water

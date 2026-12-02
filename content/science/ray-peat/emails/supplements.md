@@ -1,6 +1,6 @@
 ---
 title: "Supplements"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Because of contaminants in supplements I seldom recommend the oral use of any of them, except aspirin, which can be dissolved in warm water to remove most of the additives. In the winter I use vitamin D, but only on my skin in an oil. Using a thyroid supplement temporarily might help to lower your estrogen.

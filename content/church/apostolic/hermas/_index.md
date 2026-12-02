@@ -1,6 +1,6 @@
 ---
 title: "The Shepherd of Hermas"
-author: "Hermas"
+authors: "Hermas"
 params:
   translator: "Philip Schaff"
   dt: 1885

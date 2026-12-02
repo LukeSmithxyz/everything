@@ -1,6 +1,6 @@
 ---
 title: "Genes"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## On SNPs that have been linked to autism, chronic fatigue etc. (Yasko)

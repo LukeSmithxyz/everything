@@ -1,11 +1,11 @@
 ---
 title: "Titus Flamininus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 28
-  des: "-230"
-  def: "-174"
+  des: -230
+  def: -174
 ---
 
 

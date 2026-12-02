@@ -1,12 +1,12 @@
 ---
 title: "Photinus the heresiarch"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "107"
-  da: "492"
+  order: 107
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

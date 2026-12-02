@@ -1,11 +1,11 @@
 ---
 title: "Fabius Maximus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 13
-  des: "-270"
-  def: "-203"
+  des: -270
+  def: -203
 ---
 
 

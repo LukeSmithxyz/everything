@@ -1,5 +1,5 @@
 ---
-author: "Horace"
+authors: "Horace"
 title: "First Book of Satires"
 params:
   shownums: 1

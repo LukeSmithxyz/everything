@@ -1,11 +1,11 @@
 ---
 title: "Lucullus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 36
-  des: "-110"
-  def: "-56"
+  des: -110
+  def: -56
 ---
 
 

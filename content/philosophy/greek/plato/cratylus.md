@@ -1,6 +1,6 @@
 ---
 title: "Cratylus"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

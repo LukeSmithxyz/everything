@@ -1,12 +1,12 @@
 ---
 title: "Macarius the monk"
 worktitle: "On Illustrious Men"
-author: "Gennadius of Massilla"
+authors: "Gennadius of Massilla"
 params:
-  order: "145"
-  da: "495"
+  order: 145
+  da: 495
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 title: "The Hippocratic Oath"
-author: "Hippocrates"
+authors: "Hippocrates"
 params:
   da: -400
   translator: "Francis Adams"

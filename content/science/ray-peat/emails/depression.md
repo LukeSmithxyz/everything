@@ -1,6 +1,6 @@
 ---
 title: "Depression"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Childhood cancer, PTSD, OCD, high blood pressure, constipation, ED, muscle wasting

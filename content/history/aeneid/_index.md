@@ -1,9 +1,9 @@
 ---
 title: "The Aeneid"
-author: "Virgil"
+authors: "Virgil"
 params:
   translator: "John Dryden"
-  dt: "1703"
-  das: "-29"
-  daf: "-19"
+  dt: 1703
+  das: -29
+  daf: -19
 ---

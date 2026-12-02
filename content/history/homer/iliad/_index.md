@@ -1,6 +1,6 @@
 ---
 title: "The Iliad"
-author: "Homer"
+authors: "Homer"
 params:
   shownums: 1
   translator: "Alexander Pope"

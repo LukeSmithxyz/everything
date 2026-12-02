@@ -1,6 +1,6 @@
 ---
 title: "Eczema"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Is he getting enough calcium? Liver and thyroid would be better than trying to use separate vitamins---vitamin A deficiency is the most likely, but some B vitamins could be involved, and a vitamin A supplement can increase the need for thyroid hormone, which is increased anyway during the winter.

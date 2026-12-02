@@ -1,6 +1,6 @@
 ---
 title: "Progesterone Summaries "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Contents

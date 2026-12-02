@@ -1,6 +1,6 @@
 ---
 title: "Itching"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Severe skin itching and other issues

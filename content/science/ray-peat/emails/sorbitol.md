@@ -1,6 +1,6 @@
 ---
 title: "Sorbitol"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 A little is o.k.

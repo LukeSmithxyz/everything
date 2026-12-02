@@ -1,6 +1,6 @@
 ---
 title: "Satiety"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Not satisfied with orange juice and milk

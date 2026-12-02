@@ -1,6 +1,6 @@
 ---
 title: "Salt, energy, metabolic rate, and longevity"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 In the 1950s, when the pharmaceutical industry was beginning to promote some

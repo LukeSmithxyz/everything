@@ -1,6 +1,6 @@
 ---
 title: "October"
-author: "St. Nikolai Velimirovich"
+authors: "St. Nikolai Velimirovich"
 params:
   order: 10
   shownums: "1"

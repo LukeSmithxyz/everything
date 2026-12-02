@@ -1,6 +1,6 @@
 ---
 title: "Lysine"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Supplementation

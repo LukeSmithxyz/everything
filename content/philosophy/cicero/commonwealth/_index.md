@@ -1,6 +1,6 @@
 ---
 title: "On the Commonwealth"
-author: "Cicero"
+authors: "Cicero"
 params:
   translator: "Charles Duke Yonge"
   dt: 1888

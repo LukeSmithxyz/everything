@@ -1,7 +1,7 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book II"
-author: "St. Gregory of Nyssa"
+authors: "St. Gregory of Nyssa"
 params:
   order: 2
   dt: 1885

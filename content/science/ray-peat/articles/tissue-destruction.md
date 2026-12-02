@@ -1,6 +1,6 @@
 ---
 title: "Blocking Tissue Destruction  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 There always seems to be a rough balance between tissue regeneration and

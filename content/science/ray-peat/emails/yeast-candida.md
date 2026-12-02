@@ -1,6 +1,6 @@
 ---
 title: "Yeast (Candida)"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Yes, yeast loves PUFA, and becomes invasive when deprived of sugar. The mania has been circulating for almost 40 years. I wrote about it in the early '80s.

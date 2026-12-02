@@ -1,6 +1,6 @@
 ---
 title: "Aspirin"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I don't know anyone who has a stomach reaction when they dissolve the aspirin in hot water, and then take it with food. There are alternatives, such as magnesium salsalate or just plain salicylic acid (which should be used dissolved and with food). People using it with cancer usually take a daily total of 6 grams or more. Vitamin K protects against bleeding and other effects of prolonged aspirin use.

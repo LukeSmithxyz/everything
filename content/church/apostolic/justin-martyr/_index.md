@@ -1,4 +1,4 @@
 ---
 title: "St. Justin Martyr"
-author: "St. Justin Martyr"
+authors: "St. Justin Martyr"
 ---

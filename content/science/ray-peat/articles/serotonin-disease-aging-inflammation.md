@@ -1,6 +1,6 @@
 ---
 title: "Serotonin: Effects in disease, aging and inflammation"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Interpreting medical publications requires some skills that aren't needed for

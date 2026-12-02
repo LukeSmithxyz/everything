@@ -1,6 +1,6 @@
 ---
 title: "Natural Estrogens"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 - The fact that an extremely large number of naturally occurring compounds, and

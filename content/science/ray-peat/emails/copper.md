@@ -1,6 +1,6 @@
 ---
 title: "Copper"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Copper Acetate

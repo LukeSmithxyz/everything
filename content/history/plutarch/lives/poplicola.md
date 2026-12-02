@@ -1,10 +1,10 @@
 ---
 title: "Poplicola"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 8
-  de: "-500"
+  de: -500
 ---
 
 

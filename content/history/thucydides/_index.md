@@ -1,4 +1,4 @@
 ---
 title: "Thucydides"
-author: "Thucydides"
+authors: "Thucydides"
 ---

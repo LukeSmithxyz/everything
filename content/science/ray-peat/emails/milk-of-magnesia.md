@@ -1,6 +1,6 @@
 ---
 title: "Milk of Magnesia"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Recommendations for taking milk of magnesia?

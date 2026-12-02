@@ -1,11 +1,11 @@
 ---
 title: "Marcellus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 22
-  des: "-268"
-  def: "-208"
+  des: -268
+  def: -208
 ---
 
 

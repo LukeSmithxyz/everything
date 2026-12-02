@@ -1,6 +1,6 @@
 ---
 title: "Conferences"
-author: "St. John Cassian"
+authors: "St. John Cassian"
 params:
   shownums: 1
   dt: 1894

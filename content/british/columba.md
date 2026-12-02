@@ -1,6 +1,6 @@
 ---
 title: "The Life of Saint Columba, Abbot, and Apostle of the Northern Picts"
-author: "Anonymous"
+authors: "Anonymous"
 params:
   humandate: "c. 697-700"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "The Cancer Matrix  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 It isn't hard to understand that in heart failure the heart is undergoing

@@ -1,6 +1,6 @@
 ---
 title: "On the Parts of Animals"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "William Ogle"
 ---

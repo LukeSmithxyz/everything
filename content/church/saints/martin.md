@@ -1,6 +1,6 @@
 ---
 title: "The Life of St. Martin of Tours"
-author: "Sulpitius Severus"
+authors: "Sulpitius Severus"
 params:
   translator: "Alexander Roberts"
   dt: 1885

@@ -1,11 +1,11 @@
 ---
 title: "C. Caesar"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 48
-  des: "-100"
-  def: "-44"
+  des: -100
+  def: -44
 ---
 
 

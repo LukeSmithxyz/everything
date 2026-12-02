@@ -1,6 +1,6 @@
 ---
 title: "Tartar"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## How to reduce this and any damage from coffee with sugar and fruit

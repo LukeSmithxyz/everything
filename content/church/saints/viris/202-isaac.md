@@ -1,12 +1,12 @@
 ---
 title: "Isaac the presbyter"
 worktitle: "On Illustrious Men"
-author: "Gennadius of Massilla"
+authors: "Gennadius of Massilla"
 params:
-  order: "202"
-  da: "495"
+  order: 202
+  da: 495
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

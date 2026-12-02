@@ -1,5 +1,5 @@
 ---
 title: "Dialogues"
-author: "Gregory the Great"
+authors: "St. Gregory the Great"
 date: 593
 ---

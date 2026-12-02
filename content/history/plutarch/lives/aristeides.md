@@ -1,11 +1,11 @@
 ---
 title: "Aristeides"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 24
-  des: "-530"
-  def: "-468"
+  des: -530
+  def: -468
 ---
 
 

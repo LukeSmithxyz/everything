@@ -1,6 +1,6 @@
 ---
 title: "Skin"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Povidone iodine for recurring skin infection? High blood pressure

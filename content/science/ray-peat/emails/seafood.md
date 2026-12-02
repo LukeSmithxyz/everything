@@ -1,6 +1,6 @@
 ---
 title: "Seafood"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## What is the best/safest way to cook seafood? I would assume boiling, steaming or frying in coconut oil.

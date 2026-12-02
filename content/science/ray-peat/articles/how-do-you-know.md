@@ -1,6 +1,6 @@
 ---
 title: "How do you know? Students, patients, and discovery"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 > 'For the real world has inexhaustible splendour, the real life is full of

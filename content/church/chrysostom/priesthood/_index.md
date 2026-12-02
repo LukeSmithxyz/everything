@@ -1,8 +1,8 @@
 ---
 title: "On the Priesthood"
-author: "St. John Chrysostom"
+authors: "St. John Chrysostom"
 params:
-  da: "391"
+  da: 391
   translator: "W. R. W. Stephens"
-  dt: "1889"
+  dt: 1889
 ---

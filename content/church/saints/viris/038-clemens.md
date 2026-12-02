@@ -1,12 +1,12 @@
 ---
 title: "Clemens the presbyter"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "38"
-  da: "492"
+  order: 38
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

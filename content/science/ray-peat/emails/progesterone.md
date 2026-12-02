@@ -1,6 +1,6 @@
 ---
 title: "Progesterone"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Progesterone and Thyroid

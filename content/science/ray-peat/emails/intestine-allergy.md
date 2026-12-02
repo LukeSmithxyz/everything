@@ -1,6 +1,6 @@
 ---
 title: "Intestine / Allergy"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Intestinal permeability

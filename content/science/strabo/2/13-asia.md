@@ -1,7 +1,7 @@
 ---
 title: "Asia (Continued)"
 worktitle: "The Geography of Strabo, Volume 2 (of 3)"
-author: "Strabo"
+authors: "Strabo"
 params:
   translator: "W. Fanconer"
   order: 13

@@ -1,6 +1,6 @@
 ---
 title: "Niacin / Niacinamide"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Can Niacinamide be taken alone, or must it be combined with other B vitamins?

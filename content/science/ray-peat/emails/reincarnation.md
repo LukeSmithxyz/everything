@@ -1,6 +1,6 @@
 ---
 title: "Reincarnation"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Any thoughts on Ian Stevenson's work? Specifically in relation to reincarnation?

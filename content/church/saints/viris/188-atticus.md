@@ -1,12 +1,12 @@
 ---
 title: "Atticus the holy bishop"
 worktitle: "On Illustrious Men"
-author: "Gennadius of Massilla"
+authors: "Gennadius of Massilla"
 params:
-  order: "188"
-  da: "495"
+  order: 188
+  da: 495
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

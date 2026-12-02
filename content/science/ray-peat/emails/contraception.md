@@ -1,6 +1,6 @@
 ---
 title: "Contraception"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Chemical free or safe enough to use?

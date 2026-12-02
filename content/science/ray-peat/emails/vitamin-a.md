@@ -1,6 +1,6 @@
 ---
 title: "Vitamin A"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Soybean oil in supplements

@@ -1,5 +1,5 @@
 ---
-author: "Hippocrates"
+authors: "Hippocrates"
 title: "Aphorisms"
 params:
   dt: 1849

@@ -1,11 +1,11 @@
 ---
 title: "The Deeds of the Divine Augustus"
-author: "Augustus"
+authors: "Augustus"
 params:
   translator: "Thomas Bushnell"
-  da: "14"
-  def: "14"
-  des: "-27"
+  da: 14
+  def: 14
+  des: -27
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 title: "Eclampsia in the Real Organism: A Paradigm of General Distress Applicable in Infants, Adults, Etc."
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 To prevent the appropriation and abuse of our language by academic and professional cliques, I like to recall my grandparents' speech. When my grandmother spoke of eclampsia, the word was still normal English, that reflected the Greek root meaning, "shining out," referring to the visual effects that are often prodromal to seizures. The word was most often used in relation to pregnancy, but it could also be applied to similar seizures in young children. The word is the sort that might have been coined by a person who had experienced the condition, but the experience of seeing hallucinatory lights is seldom mentioned in the professional discussion of "eclampsia and preeclampsia."

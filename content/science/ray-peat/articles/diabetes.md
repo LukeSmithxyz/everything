@@ -1,6 +1,6 @@
 ---
 title: "Diabetes, scleroderma, oils and hormones"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 The basic argument: Stress and aging make cells less responsive in many ways

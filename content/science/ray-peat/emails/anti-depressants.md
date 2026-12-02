@@ -1,6 +1,6 @@
 ---
 title: "Anti-Depressants"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Decreasing SSRI dose

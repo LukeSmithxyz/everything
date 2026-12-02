@@ -1,11 +1,11 @@
 ---
 title: "Magnus Barefoot's Saga"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 11
-  da: "1230"
+  da: 1230
   des: 1093
   def: 1103
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Stem cells, cell culture, and culture: Issues in regeneration  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 Cell renewal is a factor in all aspects of health and disease, not just in

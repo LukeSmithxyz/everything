@@ -1,24 +1,7 @@
 ---
 title: "Brendan's Fabulous Voyage"
-author: "Marquess of John Patrick Crichton-Stuart Bute"
+authors: "Marquess of John Patrick Crichton-Stuart Bute"
 ---
-
-Release date: December 18, 2005 [eBook #17343]
-                Most recently updated: December 13, 2020
-
-Language: English
-
-Credits: Produced by Thaadd, Graeme Mackreth and the Online
-        Distributed Proofreading Team at https://www.pgdp.net
-
-
-*** START OF THE PROJECT GUTENBERG EBOOK BRENDAN'S FABULOUS VOYAGE ***
-
-
-
-
-
-BRENDAN'S FABULOUS VOYAGE.
 
 [_A Lecture delivered on January 19, 1893, before the Scottish Society
 of Literature and Art_.]
@@ -957,5 +940,3 @@ an whole, I look upon the Fabulous Voyage as a composition which is
 really only differentiated by the elements due to the time and place of
 birth from religious novels such as those which enrich the pages of the
 _Leisure Hour_ or the _Sunday at Home_.
-
-20 AND 21, BEDFORDBURY, STRAND, LONDON, W.C.

@@ -1,11 +1,11 @@
 ---
 title: "On the Ruin of Britain"
-author: "St. Gildas"
+authors: "St. Gildas"
 params:
   translator: "J. A. Giles"
-  des: "-55"
-  def: "500"
-  dt: "1841"
+  des: -55
+  def: 500
+  dt: 1841
 ---
 
 # Preface

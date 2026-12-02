@@ -1,6 +1,6 @@
 ---
 title: "Prostate Cancer"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## NOTES

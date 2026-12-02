@@ -1,6 +1,6 @@
 ---
 title: "Gelatin, stress, longevity  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

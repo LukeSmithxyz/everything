@@ -1,7 +1,7 @@
 ---
 title: "Preface to Part II"
 worktitle: "Conferences"
-author: "St. John Cassian"
+authors: "St. John Cassian"
 params:
   order: 10.5
   dt: 1894

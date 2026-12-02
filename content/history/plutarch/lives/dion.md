@@ -1,11 +1,11 @@
 ---
 title: "Dion"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 62
-  des: "-408"
-  def: "-353"
+  des: -408
+  def: -353
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 title: "To the Smyrnaeans"
-author: "St. Ignatius of Antioch"
+authors: "St. Ignatius of Antioch"
 params:
   da: 107
   translator: "J. B. Lightfoot"

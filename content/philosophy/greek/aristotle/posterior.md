@@ -1,6 +1,6 @@
 ---
 title: "Posterior Analytics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "G. R. G. Mure"
 ---

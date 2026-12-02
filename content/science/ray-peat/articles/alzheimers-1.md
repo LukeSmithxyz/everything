@@ -1,6 +1,6 @@
 ---
 title: "The problem of Alzheimer's disease as a clue to immortality - Part 1"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## I. INTRODUCTION

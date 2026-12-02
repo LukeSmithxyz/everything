@@ -1,6 +1,6 @@
 ---
 title: "Philebus"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

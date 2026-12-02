@@ -1,6 +1,6 @@
 ---
 title: "Acne"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Have you tried anything topical, such as sulfur, or an antibiotic such as minocycline? 10% sulfur soap leaves an antiseptic residue on the skin that can prevent infection.

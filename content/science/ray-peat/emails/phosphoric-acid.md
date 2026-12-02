@@ -1,6 +1,6 @@
 ---
 title: "Phosphoric Acid"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Coke

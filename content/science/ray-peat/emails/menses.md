@@ -1,6 +1,6 @@
 ---
 title: "Menses"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Cramps

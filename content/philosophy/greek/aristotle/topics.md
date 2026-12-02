@@ -1,6 +1,6 @@
 ---
 title: "Topics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "W. A. Pickard-Cambridge"
 ---

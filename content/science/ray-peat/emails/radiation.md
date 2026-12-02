@@ -1,6 +1,6 @@
 ---
 title: "Radiation"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## AIRPLANES & RADIATION

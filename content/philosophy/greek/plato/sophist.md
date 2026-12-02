@@ -1,6 +1,6 @@
 ---
 title: "Sophist"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

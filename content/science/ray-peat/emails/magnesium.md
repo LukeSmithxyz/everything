@@ -1,6 +1,6 @@
 ---
 title: "Magnesium"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Getting enough sodium in the diet helps to retain magnesium, but both of them are lost easily when thyroid function is low; when the thyroid status is good, the requirement for magnesium is easily met by ordinary foods. The things I most often recommend for magnesium are the water from boiling greens such as beet, chard, turnip and kale, and coffee. Magnesium carbonate is a very good supplement, except that it can cause intestinal irritation. People tell me that they don't have bowel irritation from magnesium glycinate. Either Mg chloride or Mg sulfate with baking soda can be absorbed through the skin.

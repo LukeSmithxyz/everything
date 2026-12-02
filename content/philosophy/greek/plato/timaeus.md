@@ -1,6 +1,6 @@
 ---
 title: "Timaeus"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Methylfolate and methyl B12"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Bad reaction

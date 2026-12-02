@@ -1,6 +1,6 @@
 ---
 title: "Critias"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

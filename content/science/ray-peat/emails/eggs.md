@@ -1,6 +1,6 @@
 ---
 title: "Eggs"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I think soft boiling eggs is probably best. Scrambling them probably does cause some heat damage, but the difference in vitamin content is too small to matter.

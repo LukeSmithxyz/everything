@@ -1,6 +1,6 @@
 ---
 title: "Lungs"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Pneumonia returns periodically

@@ -1,6 +1,6 @@
 ---
 title: "Immunodeficiency, dioxins, stress, and the hormones "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

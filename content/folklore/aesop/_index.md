@@ -1,4 +1,4 @@
 ---
 title: "Aesop's Fables"
-author: "Aesop"
+authors: "Aesop"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Menexenus"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

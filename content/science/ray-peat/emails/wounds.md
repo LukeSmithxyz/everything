@@ -1,6 +1,6 @@
 ---
 title: "Wounds"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## TOPICAL PREGNENOLONE IN VITAMIN E COMPARED TO PROGEST-E FOR WOUND HEALING

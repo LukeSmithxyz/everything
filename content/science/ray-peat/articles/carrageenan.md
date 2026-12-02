@@ -1,6 +1,6 @@
 ---
 title: "Food-junk and some mystery ailments: Fatigue, Alzheimer's, Colitis, Immunodeficiency"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Years ago, I noticed that Oregon was one of the few states that still had real whipping cream and cottage cheese without additives, so I have been trustingly using cream in my coffee every day. Last week, I noticed that my cream listed carrageenan in its ingredients. Over the years, I have avoided carrageenan-containing foods such as apple cider, hot dogs, most ice creams and prepared sauces and jellies, because they caused me to have serious allergic symptoms. Carrageenan has been found to cause colitis and anaphylaxis in humans, but it is often present in baby “formulas” and a wide range of milk products, with the result that many people have come to believe that it was the milk-product that was responsible for their allergic symptoms. Because the regulators claim that it is a safe natural substance, it is very likely that it sometimes appears in foods that don’t list it on the label, for example when it is part of another ingredient.

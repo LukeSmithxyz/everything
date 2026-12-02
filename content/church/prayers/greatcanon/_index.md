@@ -1,4 +1,4 @@
 ---
 title: "The Great Canon"
-author: "St. Andrew of Crete"
+authors: "St. Andrew of Crete"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Heavy Metals"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Milk, orange juice, and coffee safely accelerate the removal of heavy metals from the tissues. Everyone's body accumulates PUFA's, which progressively interfere with metabolism and raise TSH. Iron, as well as other heavy metals (except for copper) tends to accumulate. Drinking coffee also helps to shift the hormone balance in the right direction.

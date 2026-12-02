@@ -1,6 +1,6 @@
 ---
 title: "Intuitive knowledge and its development"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 **Understanding consciousness is necessary for understanding life. Variations

@@ -1,6 +1,6 @@
 ---
 title: "Stutter"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Occasional stutter or mixing up the starts of words, coffee helps

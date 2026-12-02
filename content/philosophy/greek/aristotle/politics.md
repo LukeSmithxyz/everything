@@ -1,6 +1,6 @@
 ---
 title: "Politics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "Benjamin Jowett"
 ---

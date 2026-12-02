@@ -1,11 +1,11 @@
 ---
 title: "Marcus Cato"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 25
-  des: "-234"
-  def: "-149"
+  des: -234
+  def: -149
 ---
 
 

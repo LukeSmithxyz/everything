@@ -1,6 +1,6 @@
 ---
 title: "Generative Energy: Restoring the Wholeness of Life"
-author: "Ray Peat"
+authors: "Ray Peat"
 params:
   da: 1994
 ---

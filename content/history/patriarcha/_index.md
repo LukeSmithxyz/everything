@@ -1,7 +1,7 @@
 ---
 title: "Patriarcha"
 subtitle: "Or the Natural Power of Kings"
-author: "Robert Filmer"
+authors: "Robert Filmer"
 params:
-  da: "1640"
+  da: 1640
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Bleeding, clotting, cancer  "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

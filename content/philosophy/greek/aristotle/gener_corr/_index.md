@@ -1,6 +1,6 @@
 ---
 title: "On Generation and Corruption"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "H. H. Joachim"
 ---

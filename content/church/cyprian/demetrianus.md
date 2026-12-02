@@ -1,9 +1,9 @@
 ---
-author: "St. Cyprian of Carthage"
+authors: "St. Cyprian of Carthage"
 title: "An Address to Demetrianus"
 params:
   translator: "Robert Ernest Wallis"
-  dt: "1885"
+  dt: 1885
   da: 252
 ---
 

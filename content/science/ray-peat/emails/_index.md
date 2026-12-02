@@ -1,4 +1,4 @@
 ---
-author: "Ray Peat"
+authors: "Ray Peat"
 title: "Emails"
 ---

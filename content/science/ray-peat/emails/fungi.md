@@ -1,6 +1,6 @@
 ---
 title: "Reflux"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## On whether the amount of fungi related toxins (considered high in some studies on coconut oil) is of concern in coconut oil and coffee.

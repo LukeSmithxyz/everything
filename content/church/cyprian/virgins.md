@@ -1,9 +1,9 @@
 ---
-author: "St. Cyprian of Carthage"
+authors: "St. Cyprian of Carthage"
 title: "On the Dress of Virgins"
 params:
   translator: "Robert Ernest Wallis"
-  dt: "1885"
+  dt: 1885
 ---
 
 Argument.—Cyprian Celebrates the Praises of Discipline, and Proves Its

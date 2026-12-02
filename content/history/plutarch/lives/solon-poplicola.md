@@ -1,6 +1,6 @@
 ---
 title: "Solon and Poplicola"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 9

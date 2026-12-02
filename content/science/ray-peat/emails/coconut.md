@@ -1,6 +1,6 @@
 ---
 title: "Coconut"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Coconut meat

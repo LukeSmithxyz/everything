@@ -1,6 +1,6 @@
 ---
 title: "Estrogen, progesterone, and cancer: Conflicts of interest in regulation and product promotion"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 **What is Cancer? (Johns Hopkins Univ.)**

@@ -1,6 +1,6 @@
 ---
 title: "Physics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "R. P. Hardie and R. K. Gaye"
 ---

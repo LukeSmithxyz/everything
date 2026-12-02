@@ -1,12 +1,12 @@
 ---
 title: "Victorius"
 worktitle: "On Illustrious Men"
-author: "Gennadius of Massilla"
+authors: "Gennadius of Massilla"
 params:
-  order: "223"
-  da: "495"
+  order: 223
+  da: 495
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

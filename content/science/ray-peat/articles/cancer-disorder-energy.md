@@ -1,6 +1,6 @@
 ---
 title: "Cancer: Disorder and Energy "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 > 'For every thing that lives is holy, life delights in life...'

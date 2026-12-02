@@ -1,4 +1,4 @@
 ---
 title: "Proclus"
-author: "Proclus"
+authors: "Proclus"
 ---

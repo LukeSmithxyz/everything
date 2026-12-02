@@ -1,6 +1,6 @@
 ---
 title: "Apology"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

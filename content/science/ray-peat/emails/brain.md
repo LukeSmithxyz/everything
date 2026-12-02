@@ -1,6 +1,6 @@
 ---
 title: "Brain"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Large Brain

@@ -1,4 +1,4 @@
 ---
 title: "Epistles"
-author: "St. Ignatius of Antioch"
+authors: "St. Ignatius of Antioch"
 ---

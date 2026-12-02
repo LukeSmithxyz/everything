@@ -1,4 +1,4 @@
 ---
 title: "History of the Wars"
-author: "Procopius"
+authors: "Procopius"
 ---

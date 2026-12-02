@@ -1,6 +1,6 @@
 ---
 title: "Arachidonic Acid: Unessential"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## EFA deficiency symptoms in carnivore animal

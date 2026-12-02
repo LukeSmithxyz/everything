@@ -1,6 +1,6 @@
 ---
 title: "Hiatal Hernia"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Symptoms include: chest pains, chest and throat tightness, shallow breathing, occasional palpitations, constant heartburn, bloating, asthma-like symptoms

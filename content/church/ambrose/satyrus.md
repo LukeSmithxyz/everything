@@ -1,6 +1,6 @@
 ---
 title: "On the Decease of Satyrus and the Resurrection of the Dead"
-author: "St. Ambrose of Milan"
+authors: "St. Ambrose of Milan"
 params:
   translator: "Alexander Roberts and James Donaldson"
   dt: 1885

@@ -1,6 +1,6 @@
 ---
 title: "On Dreams"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "J. I. Beare"
 ---

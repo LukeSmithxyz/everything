@@ -1,12 +1,12 @@
 ---
 title: "Another Gregory, also a bishop"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "128"
-  da: "492"
+  order: 128
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

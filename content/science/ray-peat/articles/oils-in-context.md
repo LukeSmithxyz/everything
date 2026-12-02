@@ -1,6 +1,6 @@
 ---
 title: "Oils in Context"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 An oil researcher[0] spent 100 days eating what he considered to be the

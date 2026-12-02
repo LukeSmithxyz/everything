@@ -1,6 +1,6 @@
 ---
 title: "Parathyroid Hormone (PTH)"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 High parathyroid hormone will increase calcium and lower phosphate. I regularly use at least two quarts of milk per day, in the past I have averaged a gallon a day, high calcium intake helps to compensate for low vitamin D, but both vitamin D and calcium in the diet tend to lower parathyroid hormone, and the serum calcium level. Quite a few people are now recommending from 2000 to 6000 i.u. of vitamin D3 daily during the winter.

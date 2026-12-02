@@ -1,6 +1,6 @@
 ---
 title: "Athletes"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Do you think all athletes should supplement thyroid?

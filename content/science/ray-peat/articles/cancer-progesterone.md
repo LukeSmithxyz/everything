@@ -1,6 +1,6 @@
 ---
 title: "Preventing and treating cancer with progesterone."
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 > 'The energy of the mind is the essence of life.'

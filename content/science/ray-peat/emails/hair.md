@@ -1,6 +1,6 @@
 ---
 title: "Hair"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Thyroid makes the hair strong, a high metabolic rate can create a static field that helps it to stand up.

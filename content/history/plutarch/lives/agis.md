@@ -1,11 +1,11 @@
 ---
 title: "Agis"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 51
-  des: "-264"
-  def: "-241"
+  des: -264
+  def: -241
 ---
 
 

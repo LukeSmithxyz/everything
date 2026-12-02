@@ -1,11 +1,11 @@
 ---
 title: "Camillus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 11
-  des: "-445"
-  def: "-365"
+  des: -445
+  def: -365
 ---
 
 

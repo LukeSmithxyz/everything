@@ -1,6 +1,6 @@
 ---
 title: "Baking Soda"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## OK with protein meals or does it buffer stomach acid?

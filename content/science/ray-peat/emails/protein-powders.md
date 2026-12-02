@@ -1,6 +1,6 @@
 ---
 title: "Protein Powders"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Whey?

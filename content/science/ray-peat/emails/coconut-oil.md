@@ -1,6 +1,6 @@
 ---
 title: "Coconout Oil"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 If you are using coconut oil regularly, that's a possible source of allergens, if it isn't well refined and deodorized.

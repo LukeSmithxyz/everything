@@ -1,6 +1,6 @@
 ---
 title: "Glycemia, starch, and sugar in context"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## GLOSSARY

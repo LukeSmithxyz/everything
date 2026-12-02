@@ -1,12 +1,12 @@
 ---
 title: "Firmianus the rhetorician, surnamed Lactantius"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "80"
-  da: "492"
+  order: 80
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

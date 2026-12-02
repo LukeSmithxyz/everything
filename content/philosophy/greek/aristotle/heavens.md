@@ -1,6 +1,6 @@
 ---
 title: "On the Heavens"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "J. L. Stocks"
 ---

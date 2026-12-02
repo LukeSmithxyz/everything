@@ -1,6 +1,6 @@
 ---
 title: "Hypertension"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Overweight

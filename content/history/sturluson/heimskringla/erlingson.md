@@ -1,11 +1,11 @@
 ---
 title: "Magnus Erlingson's Saga"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 16
-  da: "1230"
+  da: 1230
   des: 1161
   def: 1184
 ---

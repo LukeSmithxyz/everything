@@ -1,6 +1,6 @@
 ---
 title: "Chocolate"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## ALKALIZED COCOA

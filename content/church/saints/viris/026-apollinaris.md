@@ -1,12 +1,12 @@
 ---
 title: "Apollinaris the bishop"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "26"
-  da: "492"
+  order: 26
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

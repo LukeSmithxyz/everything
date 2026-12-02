@@ -1,6 +1,6 @@
 ---
 title: "Red Light"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Does red light repair damage done by UV light, or maybe also by X-rays?

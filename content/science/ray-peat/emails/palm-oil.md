@@ -1,6 +1,6 @@
 ---
 title: "Palm Oil"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Potatoes fried in palm oil

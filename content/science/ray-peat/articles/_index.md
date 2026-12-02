@@ -1,4 +1,4 @@
 ---
 title: "Articles"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---

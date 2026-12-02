@@ -1,6 +1,6 @@
 ---
 title: "Confessions"
-author: "St. Augustine"
+authors: "St. Augustine of Hippo"
 params:
   da: 398
   translator: "Joseph Green Pilkington"

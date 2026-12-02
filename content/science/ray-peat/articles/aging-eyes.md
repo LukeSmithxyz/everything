@@ -1,6 +1,6 @@
 ---
 title: "Aging Eyes, Infant Eyes, and Excitable Tissues"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

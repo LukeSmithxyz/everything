@@ -1,6 +1,6 @@
 ---
 title: "Protein"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 For intense exercise, it's about a gram per pound of body weight.

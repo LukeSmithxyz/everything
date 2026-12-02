@@ -1,6 +1,6 @@
 ---
 title: "Categories"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "E. M. Edghill"
 ---

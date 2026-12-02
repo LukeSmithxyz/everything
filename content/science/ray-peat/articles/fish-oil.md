@@ -1,6 +1,6 @@
 ---
 title: "The Great Fish Oil Experiment"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
   
 Reading medical journals and following the mass media, it's easy to get the

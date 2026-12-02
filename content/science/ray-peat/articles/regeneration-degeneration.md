@@ -1,6 +1,6 @@
 ---
 title: "Regeneration and degeneration: Types of inflammation change with aging"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 For about 100 years it has been popular to explain the degenerative diseases

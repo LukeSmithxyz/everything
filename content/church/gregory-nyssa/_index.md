@@ -1,4 +1,4 @@
 ---
 title: "St. Gregory of Nyssa"
-author: "St. Gregory of Nyssa"
+authors: "St. Gregory of Nyssa"
 ---

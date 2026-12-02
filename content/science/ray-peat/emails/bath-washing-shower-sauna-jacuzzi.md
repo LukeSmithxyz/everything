@@ -1,6 +1,6 @@
 ---
 title: "Bath, Washing, Shower, Sauna, Jacuzzi"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Warm showers can lower stress, and if the bath isn't too warm, it's effective, too; if the bath raises the body temperature, that can cause the metabolism to increase, sometimes causing low blood sugar.

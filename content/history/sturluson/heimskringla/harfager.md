@@ -1,11 +1,11 @@
 ---
 title: "Harald Harfager's Saga"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 3
-  da: "1230"
+  da: 1230
   des: 900
   def: 932
 ---

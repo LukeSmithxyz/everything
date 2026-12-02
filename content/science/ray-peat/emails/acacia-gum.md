@@ -1,6 +1,6 @@
 ---
 title: "Acacia Gum"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## On Acacia Powder/Acacia Gum/Gum Arabic

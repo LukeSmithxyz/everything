@@ -1,6 +1,6 @@
 ---
 title: "Spices"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Concerns regarding the regular use of umami boosting ingredients such as soya sauce and fish sauce?

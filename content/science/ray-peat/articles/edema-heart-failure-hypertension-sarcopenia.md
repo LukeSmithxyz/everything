@@ -1,6 +1,6 @@
 ---
 title: "When energy fails: Edema, heart failure, hypertension, sarcopenia, etc."
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 More than 100 years ago the idea of a morphogenetic field was proposed by

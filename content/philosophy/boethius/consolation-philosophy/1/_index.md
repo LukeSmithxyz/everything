@@ -1,7 +1,7 @@
 ---
 worktitle: "The Consolation of Philosophy"
 title: "Book I: The Sorrows of Boethius"
-author: "St. Boethius"
+authors: "St. Boethius"
 params:
   order: 1
   translator: "H. R. James"

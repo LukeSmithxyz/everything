@@ -1,5 +1,5 @@
 ---
-author: "Hippocrates"
+authors: "Hippocrates"
 title: "On Injuries of the Head"
 params:
   dt: 1849

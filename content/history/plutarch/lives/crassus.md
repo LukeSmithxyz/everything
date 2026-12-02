@@ -1,11 +1,11 @@
 ---
 title: "Crassus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 39
-  des: "-115"
-  def: "-53"
+  des: -115
+  def: -53
 ---
 
 

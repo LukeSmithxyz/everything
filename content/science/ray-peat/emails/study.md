@@ -1,6 +1,6 @@
 ---
 title: "Study"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Good biology books

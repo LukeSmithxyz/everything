@@ -1,6 +1,6 @@
 ---
 title: "Caffeine: A vitamin-like nutrient, or adaptogen"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 **Questions about tea and coffee, cancer and other degenerative diseases, and

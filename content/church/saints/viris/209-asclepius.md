@@ -1,12 +1,12 @@
 ---
 title: "Asclepius the bishop"
 worktitle: "On Illustrious Men"
-author: "Gennadius of Massilla"
+authors: "Gennadius of Massilla"
 params:
-  order: "209"
-  da: "495"
+  order: 209
+  da: 495
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

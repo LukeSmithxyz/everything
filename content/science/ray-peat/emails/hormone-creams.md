@@ -1,6 +1,6 @@
 ---
 title: "Hormone Creams"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Propylene glycol, cetearyl alcohol and plain alcohol in hormone creams

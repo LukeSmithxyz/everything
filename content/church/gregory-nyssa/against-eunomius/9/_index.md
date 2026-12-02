@@ -1,7 +1,7 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book IX"
-author: "St. Gregory of Nyssa"
+authors: "St. Gregory of Nyssa"
 params:
   order: 9
   dt: 1885

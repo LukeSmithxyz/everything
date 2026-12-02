@@ -1,6 +1,6 @@
 ---
 title: "Antibiotics"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 No, I just do it occasionally.

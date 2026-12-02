@@ -1,6 +1,6 @@
 ---
 title: "Cosmetics and Perfumes"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Is there anything to worry about/look out for when using deodorant or shaving cream?

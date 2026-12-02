@@ -1,6 +1,6 @@
 ---
 title: "Gluten"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Do you think everyone should avoid gluten?

@@ -1,6 +1,6 @@
 ---
 title: "Aging, estrogen, and progesterone"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

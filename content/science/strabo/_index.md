@@ -1,6 +1,6 @@
 ---
 title: "Geography"
-author: "Strabo"
+authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
 ---

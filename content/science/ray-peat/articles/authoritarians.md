@@ -1,6 +1,6 @@
 ---
 title: "Academic authoritarians, language, metaphor, animals, and science"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 A few years ago a group of researchers in Scotland studying learning in apes

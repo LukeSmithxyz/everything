@@ -1,6 +1,6 @@
 ---
 title: "Calcium"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Unless you like cheese and milk, a calcium supplement would be the only way to balance the phosphate. Powdered eggshells are the best calcium supplement, oyster shells are the next best. Having some fruit, such as orange juice each time you eat meat will make the protein assimilation much more efficient, so less is needed. The natural sugar in fruit is mostly sucrose, equal parts of glucose and fructose, and the fruits have some of the minerals needed to use carbohydrate efficiently.

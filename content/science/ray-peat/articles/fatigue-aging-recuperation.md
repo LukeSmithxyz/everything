@@ -1,6 +1,6 @@
 ---
 title: "Fatigue, aging, and recuperation"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS  

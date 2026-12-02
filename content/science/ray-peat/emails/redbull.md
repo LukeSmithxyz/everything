@@ -1,6 +1,6 @@
 ---
 title: "Redbull"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 No, I haven't tried it.

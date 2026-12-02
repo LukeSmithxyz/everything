@@ -1,6 +1,6 @@
 ---
 title: "Fat Oxidation"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## You said that fat oxidation is best left to the muscle at rest, since this is their preferred fuel. Wouldn't taking substances like niacinamide and aspirin interfere with the muscles' ability to oxidize fat?

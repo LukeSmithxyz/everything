@@ -1,6 +1,6 @@
 ---
 title: "Meno"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

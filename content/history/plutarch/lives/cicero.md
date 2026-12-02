@@ -1,11 +1,11 @@
 ---
 title: "Cicero"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 57
-  des: "-106"
-  def: "-43"
+  des: -106
+  def: -43
 ---
 
 

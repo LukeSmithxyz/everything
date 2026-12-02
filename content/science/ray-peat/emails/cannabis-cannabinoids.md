@@ -1,6 +1,6 @@
 ---
 title: "Cannabis and Cannabinoids"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Cannabis is antiandrogenic or estrogenic, but it can be protective in some situations.

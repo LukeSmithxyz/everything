@@ -1,6 +1,6 @@
 ---
 title: "Glucose and sucrose for diabetes "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Diabetes has been known since ancient times as a wasting disease in which

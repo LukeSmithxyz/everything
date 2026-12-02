@@ -1,6 +1,6 @@
 ---
 title: "Exercise"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I think periods of intense muscular exertion should be limited to 20 or 30 seconds, followed by rest periods. Otherwise, T3 falls and the stress signals rise. If mental activity has a sense of obligation, of being pushed, it can raise the same stress mediators (serotonin, TSH, prolactin, CRH, cortisol, etc.), but if the attitude is one of opening and exploring new possibilities, it activates restorative processes throughout the body.

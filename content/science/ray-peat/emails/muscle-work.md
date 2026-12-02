@@ -1,6 +1,6 @@
 ---
 title: "Muscle Work"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Why are migratory birds able to do such long distance flights?

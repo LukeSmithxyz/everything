@@ -1,11 +1,11 @@
 ---
 title: "Saga of Sigurd the Crusader and His Brothers Eystein and Olaf"
-author: "Snorri Sturluson"
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844
   order: 12
-  da: "1230"
+  da: 1230
   des: 1103
   def: 1130
 ---

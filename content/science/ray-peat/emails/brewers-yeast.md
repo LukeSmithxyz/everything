@@ -1,6 +1,6 @@
 ---
 title: "Brewer's Yeast"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I would use about a fourth of a cup, and let it stand until it finished settling, and then just pour off the clear yellow part.

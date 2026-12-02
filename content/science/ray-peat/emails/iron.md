@@ -1,6 +1,6 @@
 ---
 title: "Iron"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 I assume that conventional medicine has misunderstood its role, I'm not sure that I can think of anything that conventional medicine doesn't misunderstand. Hypothyroidism increases inflammation and decreases kidney function; even protective antioxidants can become problems in themselves under some circumstances. Ferritin binds iron, and while it's bound it is less likely to produce random free radical damage. If there is inflammation in the liver or bone marrow, the inflammation can cause iron to be released, and ferritin apparently acts as a buffer, absorbing the released iron.

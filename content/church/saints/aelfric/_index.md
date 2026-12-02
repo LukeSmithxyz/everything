@@ -1,6 +1,6 @@
 ---
 title: "Lives of the Saints"
-author: "Aelfric"
+authors: "Aelfric"
 params:
   das: 996
   daf: 997

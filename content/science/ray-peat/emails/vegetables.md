@@ -1,6 +1,6 @@
 ---
 title: "Vegetables"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## GREEN JUICES

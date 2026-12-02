@@ -1,6 +1,6 @@
 ---
 title: "Headaches and Migraines"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Migraines

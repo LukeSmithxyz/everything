@@ -1,6 +1,6 @@
 ---
 title: "Fruit Diet"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 For best resistance to stress, more protein is desirable.

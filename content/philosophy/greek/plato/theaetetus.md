@@ -1,6 +1,6 @@
 ---
 title: "Theaetetus"
-author: "Plato"
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 ---

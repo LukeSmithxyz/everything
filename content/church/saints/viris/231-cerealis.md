@@ -1,12 +1,12 @@
 ---
 title: "Cerealis the bishop"
 worktitle: "On Illustrious Men"
-author: "Gennadius of Massilla"
+authors: "Gennadius of Massilla"
 params:
-  order: "231"
-  da: "495"
+  order: 231
+  da: 495
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

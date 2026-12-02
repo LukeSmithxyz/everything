@@ -1,6 +1,6 @@
 ---
 title: "Vitamin E: Estrogen antagonist, energy promoter, and anti-inflammatory "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## CRITICAL POINTS

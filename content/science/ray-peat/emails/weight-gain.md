@@ -1,6 +1,6 @@
 ---
 title: "Weight Gain"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Not being able to gain weight

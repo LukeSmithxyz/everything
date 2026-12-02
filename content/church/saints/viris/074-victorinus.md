@@ -1,12 +1,12 @@
 ---
 title: "Victorinus the bishop"
 worktitle: "On Illustrious Men"
-author: "St. Jerome"
+authors: "St. Jerome"
 params:
-  order: "74"
-  da: "492"
+  order: 74
+  da: 492
   translator: "Ernest Cushing Richardson"
-  dt: "1885"
+  dt: 1885
 ---
 
 

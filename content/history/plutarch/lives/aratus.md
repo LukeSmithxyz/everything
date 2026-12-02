@@ -1,11 +1,11 @@
 ---
 title: "Aratus"
-author: "Plutarch"
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 66
-  des: "-271"
-  def: "-213"
+  des: -271
+  def: -213
 ---
 
 

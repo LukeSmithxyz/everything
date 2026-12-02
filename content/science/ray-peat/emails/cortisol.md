@@ -1,6 +1,6 @@
 ---
 title: "Cortisol"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Jefferies and Safe Uses of Cortisol

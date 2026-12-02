@@ -1,6 +1,6 @@
 ---
 title: "Breast Cancer"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 Its important to know the realities of cancer in

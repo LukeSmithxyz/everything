@@ -1,6 +1,6 @@
 ---
 title: "CO2"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Bag breathing

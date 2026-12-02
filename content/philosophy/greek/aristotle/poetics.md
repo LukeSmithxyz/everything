@@ -1,6 +1,6 @@
 ---
 title: "Poetics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "S. H. Butcher"
 ---

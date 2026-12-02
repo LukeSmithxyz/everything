@@ -1,6 +1,6 @@
 ---
 title: "Res Gestae"
-author: "Ammianus Marcellinus"
+authors: "Ammianus Marcellinus"
 params:
   translator: "C. D. Yonge"
   dt: 1911

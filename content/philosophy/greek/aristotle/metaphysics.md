@@ -1,6 +1,6 @@
 ---
 title: "Metaphysics"
-author: "Aristotle"
+authors: "Aristotle"
 params:
   translator: "W. D. Ross"
 ---

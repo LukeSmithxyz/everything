@@ -1,8 +1,8 @@
 ---
 title: "The Odyssey"
-author: "Homer"
+authors: "Homer"
 params:
   shownums: 1
   translator: "Alexander Pope"
-  dt: "1725"
+  dt: 1725
 ---

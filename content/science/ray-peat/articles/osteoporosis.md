@@ -1,6 +1,6 @@
 ---
 title: "Osteoporosis, harmful calcification, and nerve/muscle malfunctions "
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 During pregnancy, a woman's ability to retain dietary calcium and iron

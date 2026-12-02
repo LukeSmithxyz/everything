@@ -1,7 +1,7 @@
 ---
 title: "Horace"
-author: "Horace"
+authors: "Horace"
 params:
-  des: -65
-  def: -8
+  das: -65
+  daf: -8
 ---

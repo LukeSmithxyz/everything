@@ -1,8 +1,8 @@
 ---
 title: "Preface"
-author: "F. A. Gasket"
+authors: "F. A. Gasket"
 params:
-  da: "1826"
+  da: 1826
   order: 0
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Ray Peat Interviews Revisited"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Ten Question Interview July 7, 2012

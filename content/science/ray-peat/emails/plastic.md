@@ -1,6 +1,6 @@
 ---
 title: "Plastic"
-author: "Ray Peat"
+authors: "Ray Peat"
 ---
 
 ## Plastic containers
