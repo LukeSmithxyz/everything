@@ -10,8 +10,9 @@
 <li>
 	{{- if .Parent.Params.shownums }}{{ .Params.order }} &ndash; {{ end -}}
 	<a href="{{ .RelPermalink }}">{{- if isset .Params "worktitle" }}{{- if ne .Params.worktitle .Parent.Params.title }}{{ .Params.worktitle }} &ndash; {{ end }}{{ end }}{{ .Title }}</a>
-	{{- if ne .Parent.Params.author .Params.author -}}
-	{{- if ne .Params.author .Params.title }}{{ with .Params.author }} by {{ . }}{{ end }}{{ end }}
+	{{ if and ( .IsPage ) ( in .Params.genres "tales" ) }}<span class="readtime">({{ .ReadingTime }} min. read)</span>{{ end }}
+	{{- if ne .Parent.Params.authors .Params.authors -}}
+	{{- if ne .Params.authors .Params.title }}{{ with .Params.authors }} by {{ . }}{{ end }}{{ end }}
 	{{ end -}}
 	{{ if or ( isset .Params "des" ) ( isset .Params "de" ) ( isset .Params "def" ) }}
 	({{ partial "eventdate.html" . -}})

@@ -76,6 +76,11 @@ h6:hover .hlink { display: inline-block ; }
 	color: gray ;
 }
 
+.readtime {
+	font-size: small ;
+	color: gray ;
+}
+
 footer {
 	clear: both ;
 	text-align: center ;

@@ -8,8 +8,8 @@
 {{- range $pages }}
 {{ if not ( in $pages .Parent ) }}
 <li>
-        <a href="{{ .RelPermalink }}">{{- if isset .Params "worktitle" }}{{- if ne .Params.worktitle .Parent.Params.title }}{{ .Params.worktitle }} &ndash; {{ end }}{{ end }}{{ .Title }}</a>
-{{ with .Params.author }} by {{ . }}{{ end }}
+	<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{- if ne .Params.authors .Params.title }}{{ with .Params.authors }} by {{ . }}{{ end }}{{ end }}
         {{ if or ( isset .Params "des" ) ( isset .Params "de" ) ( isset .Params "def" ) }}
         ({{ partial "eventdate.html" . -}})
         {{ end }}
