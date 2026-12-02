@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/zsh
 
 # run this in a new directory to copy metadata from _index to $1 number of
 # numbered markdown files.
@@ -8,8 +8,15 @@
 # And that will create 1.md all the way to 39.md, with the proper metadata,
 # including the order parameters for each file.
 
+[ ! -z "$3" ] && mkdir $(printf "%d\\n" {1..$1})
+
 for x in $(seq 1 ${1:-?}) ; do
+	if [ -z "$3" ]; then
+		dest="$x.md"
+	else
+		dest="$x/_index.md"
+	fi
 	sed "/^worktitle/d;/order:/d;s|^title:|worktitle:|
 	/params/a \  order: $x
-	/worktitle/ a title: \"${2:-Book} $(romnum $x)\"" _index.md > $x.md
+	/worktitle/ a title: \"${2:-Book} $(romnum $x)\"" _index.md > "$dest"
 done

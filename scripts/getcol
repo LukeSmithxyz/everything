@@ -1,0 +1,50 @@
+#!/bin/bash
+
+# Get a collection from Wikisource.
+# $1 is the url of a URL with linked subdocuments.
+# $2 is the name of subdocuments as on Wikisource, e.g. "Chapter" or "Book"
+# $3 is the destination, either file or directory (including .). This will determine if it outputs the text to a single file as in the former, or to different files as in the latter.
+
+# This script relies on the little mkbooks script.
+
+# This script will automatically pace downloads at one-per-second if more than 10 to avoid overloading by Wikisource and getting limited.
+
+[ -z "$2" ] && exit
+
+page="$(curl -s -L "$1")"
+
+subpages="$(echo "$page" | grep -o "$1/[^\"]\+" | uniq)"
+
+all="$(echo "$subpages" | wc -l)"
+
+name=$2
+
+nummed="$(echo "$subpages" | grep "$1/$name")"
+
+unnnummed="$(diff <(echo "$nummed") <(echo "$subpages") | sed -n "/https/ { s|^> || ; p}")"
+
+num="$(echo "$nummed" | wc -l)"
+
+
+if [ "$all" -gt 10 ] ; then
+	sleep=2
+fi
+
+curnum=1
+if [ -d "$3" ]; then
+	mkbooks $num $name
+	echo "$nummed" | while read -r line; do
+		dest="$curnum.md"
+		wks "$line" "$curnum" >> "$3/$curnum.md"
+		curnum="$((curnum+1))"
+		[ ! -z "$sleep" ] && sleep ${sleep:?}
+	done
+elif [ -f "$3" ]; then
+	echo "$nummed" | while read -r line; do
+		wks "$line" "$curnum" >> $3
+		curnum="$((curnum+1))"
+		[ ! -z "$sleep" ] && sleep ${sleep:?}
+	done
+else
+	echo "Invalid option."
+fi
