@@ -10,6 +10,9 @@ params:
   def: 1093
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 # Olaf's Personal Appearance.
 

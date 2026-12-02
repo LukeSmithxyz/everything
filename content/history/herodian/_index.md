@@ -10,4 +10,6 @@ params:
   da: 238
 genres:
   - history
+regions:
+  - rome
 ---

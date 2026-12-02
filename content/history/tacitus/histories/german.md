@@ -9,6 +9,8 @@ params:
   order: 6
 genres:
   - history
+regions:
+  - rome
 ---
 
 After the severe reverse at Trier[518] Civilis recruited his army       14

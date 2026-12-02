@@ -18,8 +18,8 @@
 {{ if .Site.Menus.main }}{{ partial "nav.html" . }}{{ end -}}
 <main>
 <header>
-	{{- if and ( isset .Params "author" ) ( not ( compare.Eq ( .Param "author" ) ( .Param "title" ) ) ) }}
-	<span class="author">{{ .Param "author" }}'s</span>
+	{{- if and ( isset .Params "authors" ) ( not ( compare.Eq ( .Param "authors" ) ( .Param "title" ) ) ) }}
+	{{ partial "author.html" . }}
 	{{- end }}
 	{{- if .Param "worktitle" }}
 	{{- if .Parent.Param "worktitle" }}<span id="upperworktitle"><a href="{{ .Page.Parent.Parent.RelPermalink }}">{{ .Parent.Param "worktitle" }}</a></span>{{- end }}
@@ -59,11 +59,17 @@
 {{ block "footer" . -}}
 <footer>
 	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
-	{{- if .Param "showrss" }}<br><br><a href="/index.xml"><img src="/rss.svg" style="max-height:1.5em" alt="RSS Feed" title="Subscribe via RSS for updates."></a>{{ end }}
-{{ with .Params.tags }}
-<ul class=taglist>
+{{ with .Params.regions }}
+<ul class="regionlist">
 {{ range . }}
-<a href="/tags/{{ . }}/">📌 {{ strings.Title . }}</a>
+<a href="/regions/{{ . }}/">🗺️ {{ strings.Title . }}</a>
+{{ end }}
+</ul>
+{{ end }}
+{{ with .Params.genres }}
+<ul class="genrelist">
+{{ range . }}
+<a href="/genres/{{ . }}/">📜 {{ strings.Title . }}</a>
 {{ end }}
 </ul>
 {{ end }}

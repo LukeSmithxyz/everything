@@ -8,4 +8,6 @@ params:
   def: -347
 genres:
   - philosophy
+regions:
+  - greece
 ---

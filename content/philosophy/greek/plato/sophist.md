@@ -5,6 +5,8 @@ params:
   translator: "Benjamin Jowett"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 PERSONS OF THE DIALOGUE: Theodorus, Theaetetus, Socrates. An Eleatic

@@ -9,6 +9,9 @@ params:
   translator: "William Wright"
 genres:
   - history
+regions:
+  - rome
+  - persia
 ---
 
 

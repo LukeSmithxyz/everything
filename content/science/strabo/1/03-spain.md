@@ -7,6 +7,8 @@ params:
   order: 3
 genres:
   - science
+regions:
+  - iberia
 ---
 
 # CHAPTER I.

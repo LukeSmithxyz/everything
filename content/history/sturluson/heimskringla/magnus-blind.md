@@ -10,6 +10,9 @@ params:
   def: 1136
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 # Magnus and Harald Proclaimed Kings.
 

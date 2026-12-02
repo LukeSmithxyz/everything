@@ -8,6 +8,9 @@ params:
   translator: "Edward Brooks, Jr."
 genres:
   - history
+regions:
+  - britain
+  - rome
 ---
 
 ¶ 1. The ancient custom of transmitting to posterity the actions and

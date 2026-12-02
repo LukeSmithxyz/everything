@@ -8,6 +8,9 @@ params:
   def: 616
 genres:
   - history
+regions:
+  - rome
+  - levant
 ---
 
 

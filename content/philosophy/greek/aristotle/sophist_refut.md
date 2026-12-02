@@ -5,6 +5,8 @@ params:
   translator: "W. A. Pickard-Cambridge"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

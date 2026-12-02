@@ -1,0 +1,10 @@
+<ul>
+{{ range $term, $tax := .Site.Taxonomies.genres }}
+{{ range $tax.Pages }}
+<li><a href="{{ .RelPermalink }}">
+		{{ .Title }}
+	</a> ({{ .ReadingTime }})
+</li>
+{{ end }}
+{{ end }}
+</ul>

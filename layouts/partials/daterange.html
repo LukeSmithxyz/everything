@@ -1,0 +1,20 @@
+{{- $start := index . "start" -}}
+{{- $end := index . "end" -}}
+{{- $before := index . "before" -}}
+{{- $after := index . "after" -}}
+{{- $exact := index . "exact" -}}
+
+{{- if not ( eq $start $end false ) -}}
+{{- if le 0 (math.Product $start $end) }}
+{{ with $before }}{{ . }}{{ end }}
+{{- with $start }}{{- math.Abs . }}{{ else }}?{{ end }}-{{ math.Abs $end }}
+{{- if gt 0 $start }} B.C.
+{{- else }} A.D.
+{{- with $after }}{{ . }}{{ end }}
+{{- end -}}
+{{ else -}}
+{{ with $before }}{{ . }}{{ end }}
+{{- math.Abs $start }} B.C.-{{ $end }} A.D.
+{{ with $after }}{{ . }}{{ end }}
+{{- end -}}
+{{- end -}}

@@ -5,6 +5,8 @@ params:
   translator: "Sir Frederic G. Kenyon"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

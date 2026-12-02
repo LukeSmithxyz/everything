@@ -15,7 +15,7 @@
 	{{- if ne .Params.authors .Params.title }}{{ with .Params.authors }} by {{ . }}{{ end }}{{ end }}
 	{{ end -}}
 	{{ if or ( isset .Params "des" ) ( isset .Params "de" ) ( isset .Params "def" ) }}
-	({{ partial "eventdate.html" . -}})
+	{{ partial "eventdate.html" . -}}
 	{{ end }}
 	{{- with .RegularPagesRecursive.Len }} <span class="docnum">({{ . }} 📁)</span>{{ end -}}
 </li>

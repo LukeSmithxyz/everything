@@ -5,6 +5,8 @@ params:
   def: 1201
 genres:
   - history
+regions:
+  - britain
 ---
 
 

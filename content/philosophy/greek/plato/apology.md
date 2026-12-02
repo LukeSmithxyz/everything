@@ -5,6 +5,8 @@ params:
   translator: "Benjamin Jowett"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 How you, O Athenians, have been affected by my accusers, I cannot tell;

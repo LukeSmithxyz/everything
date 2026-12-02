@@ -8,4 +8,6 @@ params:
   dt: 1921
 genres:
   - philosophy
+regions:
+  - greece
 ---

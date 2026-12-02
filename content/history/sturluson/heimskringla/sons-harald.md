@@ -10,6 +10,9 @@ params:
   def: 1161
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 # History of Kings Sigurd and Inge.
 

@@ -5,6 +5,8 @@ params:
   translator: "A. J. Jenkinson"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

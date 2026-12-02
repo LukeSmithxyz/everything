@@ -10,6 +10,9 @@ params:
   def: 1043
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 # Magnus Olafson's Journey from the West.
 

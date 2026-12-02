@@ -6,4 +6,6 @@ params:
   translator: "Henry Reeve"
 genres:
   - history
+regions:
+  - america
 ---

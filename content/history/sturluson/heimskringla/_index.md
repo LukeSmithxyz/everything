@@ -6,4 +6,6 @@ params:
   shownums: 1
 genres:
   - history
+regions:
+  - scandinavia
 ---

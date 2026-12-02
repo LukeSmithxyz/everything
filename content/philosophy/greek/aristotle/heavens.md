@@ -5,6 +5,8 @@ params:
   translator: "J. L. Stocks"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

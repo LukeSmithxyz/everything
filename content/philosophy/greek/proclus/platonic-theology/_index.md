@@ -6,4 +6,6 @@ params:
   dt: 1816
 genres:
   - philosophy
+regions:
+  - greece
 ---

@@ -5,4 +5,6 @@ params:
   translator: "H. H. Joachim"
 genres:
   - philosophy
+regions:
+  - greece
 ---

@@ -9,4 +9,6 @@ params:
 genres:
   - history
   - poetry
+regions:
+  - rome
 ---

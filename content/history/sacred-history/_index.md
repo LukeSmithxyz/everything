@@ -10,4 +10,8 @@ params:
   daf: 425
 genres:
   - history
+regions:
+  - rome
+  - mesopotamia
+  - levant
 ---

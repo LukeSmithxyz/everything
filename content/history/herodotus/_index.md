@@ -6,4 +6,7 @@ params:
   shownums: 1
 genres:
   - history
+regions:
+  - greece
+  - persia
 ---

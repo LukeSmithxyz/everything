@@ -5,4 +5,6 @@ params:
   da: 545
 genres:
   - history
+regions:
+  - rome
 ---

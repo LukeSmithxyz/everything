@@ -9,4 +9,6 @@ params:
   dt: 1912
 genres:
   - history
+regions:
+  - rome
 ---

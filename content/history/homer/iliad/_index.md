@@ -8,4 +8,7 @@ params:
 genres:
   - history
   - poetry
+regions:
+  - greece
+  - asia-minor
 ---

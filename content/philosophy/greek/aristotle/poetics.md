@@ -5,6 +5,8 @@ params:
   translator: "S. H. Butcher"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

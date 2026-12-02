@@ -5,6 +5,8 @@ params:
   translator: "J. A. Smith"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

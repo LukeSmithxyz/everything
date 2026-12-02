@@ -6,6 +6,8 @@ params:
   translator: "Francis Adams"
 genres:
   - science
+regions:
+  - greece
 ---
 
 1\. Those who composed what are called "The Cnidian Sentences" have described

@@ -10,6 +10,9 @@ params:
   def: 932
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 
 

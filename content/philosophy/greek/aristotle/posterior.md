@@ -5,6 +5,8 @@ params:
   translator: "G. R. G. Mure"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

@@ -7,6 +7,8 @@ params:
   order: 4
 genres:
   - science
+regions:
+  - france
 ---
 
 # BOOK IV. GAUL.

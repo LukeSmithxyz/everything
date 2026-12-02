@@ -5,6 +5,8 @@ params:
   translator: "D'Arcy Wentworth Thompson"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

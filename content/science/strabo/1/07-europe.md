@@ -7,6 +7,9 @@ params:
   order: 7
 genres:
   - science
+regions:
+  - germany
+  - eastern-europe
 ---
 
 # BOOK VII. GERMANY.—THE CIMBRI, GETÆ, DACI.—MOUTHS OF THE DANUBE.—THE TAURICA CHERSONESUS, ILLYRICUM, HUNGARY, EPIRUS, DODONA, MACEDONIA, THRACE.—THE HELLESPONT.

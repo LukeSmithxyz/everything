@@ -1,0 +1,9 @@
+{{ $allauthors := index .Site.Data.authors }}
+{{ range .Param "authors" }}
+{{ $authordata := index $allauthors ( . | default "default" ) }}
+<span class="author">
+	{{ if index $authordata "saint" }}St. {{ end }}
+	{{ index $authordata "name" }}
+	{{ partial "daterange.html" (dict "start" ( index $authordata "birth" ) "end" ( index $authordata "death" ) "before" "(" "after" ")" ) }}
+</span>
+{{ end }}

@@ -6,6 +6,8 @@ params:
   translator: "Francis Adams"
 genres:
   - science
+regions:
+  - greece
 ---
 
 MEDICINE is of all the Arts the most noble; but, owing to the ignorance of

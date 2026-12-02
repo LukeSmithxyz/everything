@@ -8,6 +8,8 @@ params:
   des: -27
 genres:
   - history
+regions:
+  - rome
 ---
 
 

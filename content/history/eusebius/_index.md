@@ -5,4 +5,6 @@ params:
   translator: "Arthur Cushman McGiffert"
 genres:
   - history
+regions:
+  - rome
 ---

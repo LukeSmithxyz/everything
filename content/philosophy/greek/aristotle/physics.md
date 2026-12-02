@@ -5,6 +5,8 @@ params:
   translator: "R. P. Hardie and R. K. Gaye"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

@@ -5,6 +5,8 @@ params:
   translator: "G. R. T. Ross"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

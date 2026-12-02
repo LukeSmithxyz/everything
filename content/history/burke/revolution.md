@@ -5,6 +5,8 @@ params:
   da: 1790
 genres:
   - history
+regions:
+  - france
 ---
 
 IT MAY NOT BE UNNECESSARY to inform the reader that the following Reflections

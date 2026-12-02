@@ -5,6 +5,8 @@ params:
   translator: "Benjamin Jowett"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 PERSONS OF THE DIALOGUE: Socrates, who is the narrator of the Dialogue.

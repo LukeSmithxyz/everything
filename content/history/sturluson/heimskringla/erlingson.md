@@ -10,6 +10,9 @@ params:
   def: 1184
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 # Of Magnus Erlingson's Beginning.
 

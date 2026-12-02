@@ -10,4 +10,6 @@ params:
   def: 1067
 genres:
   - history
+regions:
+  - scandinavia
 ---

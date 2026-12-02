@@ -5,6 +5,8 @@ params:
   translator: "A. S. L. Farquharson"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

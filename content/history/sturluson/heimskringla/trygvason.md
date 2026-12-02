@@ -10,6 +10,9 @@ params:
   def: 963
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 
 # Chapter I. Olaf Trygvesson's birth.

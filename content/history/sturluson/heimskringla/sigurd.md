@@ -10,6 +10,9 @@ params:
   def: 1130
 genres:
   - history
+regions:
+  - scandinavia
+  - britain
 ---
 # Beginning of the Reign of King Magnus's Sons.
 

@@ -10,6 +10,8 @@ params:
   def: 1162
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 # Beginning of Hakon Herdebreid.

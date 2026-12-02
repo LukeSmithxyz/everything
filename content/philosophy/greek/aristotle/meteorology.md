@@ -5,6 +5,8 @@ params:
   translator: "E. W. Webster"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

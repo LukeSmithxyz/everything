@@ -8,4 +8,6 @@ params:
   dt: 1926
 genres:
   - philosophy
+regions:
+  - greece
 ---

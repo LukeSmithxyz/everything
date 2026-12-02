@@ -7,6 +7,8 @@ params:
   order: 5
 genres:
   - science
+regions:
+  - rome
 ---
 
 # BOOK V. ITALY.

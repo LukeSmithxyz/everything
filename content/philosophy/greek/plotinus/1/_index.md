@@ -8,4 +8,6 @@ params:
   dt: 1917
 genres:
   - philosophy
+regions:
+  - greece
 ---

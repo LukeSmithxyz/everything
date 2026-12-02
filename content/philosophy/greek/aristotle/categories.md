@@ -5,6 +5,8 @@ params:
   translator: "E. M. Edghill"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

@@ -5,6 +5,8 @@ params:
   translator: "J. I. Beare"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

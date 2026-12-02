@@ -7,4 +7,6 @@ params:
   def: -411
 genres:
   - history
+regions:
+  - greece
 ---

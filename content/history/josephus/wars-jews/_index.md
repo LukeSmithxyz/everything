@@ -5,4 +5,7 @@ params:
   translator: "William Whiston"
 genres:
   - history
+regions:
+  - rome
+  - levant
 ---

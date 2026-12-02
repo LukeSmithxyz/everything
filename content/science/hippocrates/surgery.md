@@ -6,6 +6,8 @@ params:
   translator: "Francis Adams"
 genres:
   - science
+regions:
+  - greece
 ---
 
 It is the business of the physician to know, in the first place, things similar

@@ -7,6 +7,8 @@ params:
   order: 6
 genres:
   - science
+regions:
+  - rome
 ---
 
 # SUMMARY.

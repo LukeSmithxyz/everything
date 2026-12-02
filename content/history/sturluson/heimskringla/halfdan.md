@@ -8,6 +8,8 @@ params:
   da: 1230
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 

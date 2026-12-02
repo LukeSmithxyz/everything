@@ -6,6 +6,8 @@ params:
   translator: "Francis Adams"
 genres:
   - science
+regions:
+  - greece
 ---
 # Part I
 

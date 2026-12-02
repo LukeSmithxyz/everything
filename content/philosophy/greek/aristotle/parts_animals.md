@@ -5,6 +5,8 @@ params:
   translator: "William Ogle"
 genres:
   - philosophy
+regions:
+  - greece
 ---
 
 

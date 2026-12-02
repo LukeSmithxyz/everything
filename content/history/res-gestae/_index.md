@@ -8,6 +8,10 @@ params:
   def: 378
 genres:
   - history
+regions:
+  - rome
+  - persia
+  - armenia
 ---
 
 
