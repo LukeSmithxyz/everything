@@ -1,7 +1,6 @@
 ---
 title: "On the Unity of the Church"
-authors:
- - cyprian-of-carthage
+authors: "St. Cyprian of Carthage"
 params:
   da: 251
   translator: "The Tractarian Movement"

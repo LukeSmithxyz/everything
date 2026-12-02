@@ -1,8 +1,7 @@
 ---
 title: "Ynglinga Saga"
 subtitle: "The YngLing Family from Odin to Halfdan the Black"
-authors:
- - snorri-sturluson
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

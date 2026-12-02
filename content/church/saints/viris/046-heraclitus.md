@@ -1,8 +1,7 @@
 ---
 title: "Heraclitus"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 46
   da: 492

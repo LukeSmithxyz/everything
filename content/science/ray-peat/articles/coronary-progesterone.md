@@ -1,7 +1,6 @@
 ---
 title: "Progesterone, not estrogen, is the coronary protection factor of women.  "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

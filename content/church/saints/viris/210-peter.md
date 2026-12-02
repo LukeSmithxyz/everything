@@ -1,8 +1,7 @@
 ---
 title: "Peter the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 210
   da: 495

@@ -3,8 +3,6 @@ title: "The Canons of the Second Ecumenical Council of Nicea"
 params:
   order: 7
   de: 783
-regions:
-  - asia-minor
 ---
 
 # Canon 1

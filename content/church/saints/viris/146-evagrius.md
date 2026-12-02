@@ -1,8 +1,7 @@
 ---
 title: "Evagrius the monk"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 146
   da: 495

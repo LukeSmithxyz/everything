@@ -1,7 +1,6 @@
 ---
 title: "Stem cells, cell culture, and culture: Issues in regeneration  "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

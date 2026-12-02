@@ -1,7 +1,6 @@
 ---
 title: "The Classical Shape of the Liturgy: The Syntaxis"
-authors:
- - gregory-dix
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 3

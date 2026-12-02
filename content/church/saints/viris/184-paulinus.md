@@ -1,8 +1,7 @@
 ---
 title: "Paulinus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 184
   da: 495

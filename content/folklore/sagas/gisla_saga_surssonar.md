@@ -8,8 +8,6 @@ params:
   def: 980
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

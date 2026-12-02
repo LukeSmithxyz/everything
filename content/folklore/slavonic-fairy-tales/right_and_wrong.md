@@ -3,8 +3,6 @@ title: "Right and Wrong"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

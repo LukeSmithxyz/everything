@@ -1,8 +1,7 @@
 ---
 title: "Address and Proposal"
 worktitle: "Ecclesiastical History"
-authors:
- - sozomen
+authors: "Sozomen"
 params:
   order: 0
 genres:

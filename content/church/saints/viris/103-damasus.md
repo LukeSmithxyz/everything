@@ -1,8 +1,7 @@
 ---
 title: "Damasus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 103
   da: 492

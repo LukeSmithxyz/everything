@@ -1,8 +1,7 @@
 ---
 worktitle: "Against the Heathen"
 title: "Book III"
-authors:
- - athanasius-of-alexandria
+authors: "St. Athanasius of Alexandria"
 daf: 319
 das: 300
 ---

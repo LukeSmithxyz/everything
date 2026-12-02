@@ -1,8 +1,7 @@
 ---
 title: "Audentius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 149
   da: 495

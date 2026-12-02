@@ -1,8 +1,7 @@
 ---
 title: "Theodulus the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 226
   da: 495

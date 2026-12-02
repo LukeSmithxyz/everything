@@ -1,7 +1,6 @@
 ---
 title: "Blocking Tissue Destruction  "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

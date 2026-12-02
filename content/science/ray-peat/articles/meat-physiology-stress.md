@@ -1,7 +1,6 @@
 ---
 title: "Meat physiology, stress, and degenerative physiology"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

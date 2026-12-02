@@ -1,7 +1,6 @@
 ---
 title: "Fatigue, aging, and recuperation"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

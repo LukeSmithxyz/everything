@@ -1,8 +1,7 @@
 ---
 title: "Eustathius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 85
   da: 492

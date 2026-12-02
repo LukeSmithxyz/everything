@@ -1,8 +1,7 @@
 ---
 title: "Photinus the heresiarch"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 107
   da: 492

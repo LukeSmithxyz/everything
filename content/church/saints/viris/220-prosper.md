@@ -1,8 +1,7 @@
 ---
 title: "Prosper"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 220
   da: 495

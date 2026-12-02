@@ -1,7 +1,6 @@
 ---
 title: "Way of the Ascetics"
-authors:
- - tito-colliander
+authors: "Tito Colliander"
 ---
 
 # Note from Author

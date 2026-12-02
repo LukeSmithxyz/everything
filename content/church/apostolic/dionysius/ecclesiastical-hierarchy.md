@@ -1,7 +1,6 @@
 ---
 title: "Ecclesiastical Hierarchy"
-authors:
- - dionysius-the-areopagite
+authors: "St. Dionysius the Areopagite"
 toc: true
 params:
   translator: "John Parker"

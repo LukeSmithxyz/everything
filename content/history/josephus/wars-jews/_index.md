@@ -1,7 +1,6 @@
 ---
 title: "The Wars of the Jews"
-authors:
- - flavius-josephus
+authors: "Flavius Josephus"
 params:
   translator: "William Whiston"
 genres:

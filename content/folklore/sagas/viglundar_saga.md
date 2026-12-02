@@ -6,8 +6,6 @@ params:
   oriname: "Víglundar saga"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

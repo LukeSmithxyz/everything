@@ -1,7 +1,6 @@
 ---
 title: "Eucharist and Lord's Supper"
-authors:
- - gregory-dix
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 4

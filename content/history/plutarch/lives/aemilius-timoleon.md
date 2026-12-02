@@ -1,7 +1,6 @@
 ---
 title: "Paulus Aemilius and Timoleon"
-authors:
- - plutarch
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 20

@@ -1,7 +1,6 @@
 ---
 title: "On Old Age"
-authors:
- - cicero
+authors: "Cicero"
 params:
   translator: "Andrew Preston Peabody"
   dt: 1884

@@ -1,7 +1,6 @@
 ---
 title: "On Sense and the Sensible"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "J. I. Beare"
 genres:

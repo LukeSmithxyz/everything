@@ -1,7 +1,6 @@
 ---
 title: "The dark side of stress (learned helplessness)"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

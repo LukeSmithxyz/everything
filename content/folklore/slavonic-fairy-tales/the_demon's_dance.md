@@ -3,8 +3,6 @@ title: "The Demon's Dance"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

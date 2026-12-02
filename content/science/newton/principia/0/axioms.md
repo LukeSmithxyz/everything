@@ -1,6 +1,5 @@
 ---
-authors:
- - isaac-newton
+authors: "Isaac Newton"
 worktitle: "Opening"
 title: "Axioms, or Laws of Motion"
 params:

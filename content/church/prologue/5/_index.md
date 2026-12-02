@@ -1,7 +1,6 @@
 ---
 title: "May"
-authors:
- - nikolai-velimirovich
+authors: "St. Nikolai Velimirovich"
 params:
   order: 5
   shownums: "1"

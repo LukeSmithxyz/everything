@@ -1,7 +1,6 @@
 ---
 title: "Aging, estrogen, and progesterone"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

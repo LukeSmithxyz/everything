@@ -1,6 +1,5 @@
 ---
-authors:
- - horace
+authors: "Horace"
 title: "Second Book of Satires"
 params:
   shownums: 1
@@ -10,6 +9,4 @@ params:
   poem: 1
 genres:
   - poetry
-regions:
-  - rome
 ---

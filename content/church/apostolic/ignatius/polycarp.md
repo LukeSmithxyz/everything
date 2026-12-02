@@ -1,7 +1,6 @@
 ---
 title: "To Polycarp"
-authors:
- - ignatius-of-antioch
+authors: "St. Ignatius of Antioch"
 params:
   da: 107
   translator: "J. B. Lightfoot"

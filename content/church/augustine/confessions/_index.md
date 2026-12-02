@@ -1,11 +1,8 @@
 ---
 title: "Confessions"
-authors:
- - augustine-of-hippo
+authors: "St. Augustine of Hippo"
 params:
   da: 398
   translator: "Joseph Green Pilkington"
   dt: 1885
-regions:
-  - asia-minor
 ---

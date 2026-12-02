@@ -1,7 +1,6 @@
 ---
 title: "Gout / High Uric Acid"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

@@ -1,8 +1,7 @@
 ---
 title: "Pachomius the presbyter-monk"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 142
   da: 495

@@ -1,7 +1,6 @@
 ---
 title: "Tryptophan, serotonin, and aging"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

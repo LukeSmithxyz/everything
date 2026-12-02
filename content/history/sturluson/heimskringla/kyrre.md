@@ -1,7 +1,6 @@
 ---
 title: "Saga of Olaf Kyrre"
-authors:
- - snorri-sturluson
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

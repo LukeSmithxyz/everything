@@ -1,8 +1,7 @@
 ---
 title: "Leporius the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 195
   da: 495

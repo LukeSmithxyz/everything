@@ -1,7 +1,6 @@
 ---
 title: "The Longer Catechism of the Orthodox, Catholic, Eastern Church"
-authors:
- - philaret-of-moscow
+authors: "St. Philaret of Moscow"
 params:
   translator: "R. W. Blackmore"
   humandate: "1823"

@@ -1,8 +1,7 @@
 ---
 title: "Philo Judaeus"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 11
   da: 492

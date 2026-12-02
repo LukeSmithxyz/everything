@@ -1,8 +1,7 @@
 ---
 title: "Gaius"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 59
   da: 492

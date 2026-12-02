@@ -1,8 +1,7 @@
 ---
 title: "Nestorius the heresiarch"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 189
   da: 495

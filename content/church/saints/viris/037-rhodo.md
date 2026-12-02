@@ -1,8 +1,7 @@
 ---
 title: "Rhodo, the disciple of Tatian"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 37
   da: 492

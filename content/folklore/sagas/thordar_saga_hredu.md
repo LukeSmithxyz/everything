@@ -6,8 +6,6 @@ params:
   oriname: "Þórðar saga hreðu"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

@@ -1,7 +1,6 @@
 ---
 title: "Cosmetics and Perfumes"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

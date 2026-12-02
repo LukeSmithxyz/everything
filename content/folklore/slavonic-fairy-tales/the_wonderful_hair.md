@@ -3,8 +3,6 @@ title: "The Wonderful Hair"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

@@ -3,8 +3,6 @@ title: "The Canons of the Council of Gangra"
 params:
   humandate: 340
   de: 340
-regions:
-  - asia-minor
 ---
 
 # Synodal Letter

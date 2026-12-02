@@ -6,8 +6,6 @@ params:
   oriname: "Gunnlaugs saga ormstungu"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

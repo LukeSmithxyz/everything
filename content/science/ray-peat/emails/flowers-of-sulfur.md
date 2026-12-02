@@ -1,7 +1,6 @@
 ---
 title: "Flowers of Sulfur"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

@@ -1,8 +1,7 @@
 ---
 title: "Fastidius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 192
   da: 495

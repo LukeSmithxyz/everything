@@ -1,8 +1,7 @@
 ---
 title: "Gelasius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 229
   da: 495

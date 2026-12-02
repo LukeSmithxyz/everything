@@ -3,8 +3,6 @@ title: "The Hare's Heart"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

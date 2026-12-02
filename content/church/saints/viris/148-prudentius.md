@@ -1,8 +1,7 @@
 ---
 title: "Prudentius"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 148
   da: 495

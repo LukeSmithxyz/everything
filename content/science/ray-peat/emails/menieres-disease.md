@@ -1,7 +1,6 @@
 ---
 title: "Ménière's disease"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

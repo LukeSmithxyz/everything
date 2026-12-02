@@ -1,7 +1,6 @@
 ---
 title: "The Shape of the Liturgy"
-authors:
- - gregory-dix
+authors: "Gregory Dix"
 params:
   shownums: 1
   da: 1946

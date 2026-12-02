@@ -1,7 +1,6 @@
 ---
 title: "Theseus and Romulus"
-authors:
- - plutarch
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 3

@@ -1,7 +1,6 @@
 ---
 title: "Aesop's Fables"
-authors:
- - aesop
+authors: "Aesop"
 genres:
   - tales
 ---

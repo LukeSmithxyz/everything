@@ -1,8 +1,7 @@
 ---
 title: "Lucius Annaeus Seneca"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 12
   da: 492

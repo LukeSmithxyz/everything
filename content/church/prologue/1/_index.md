@@ -1,7 +1,6 @@
 ---
 title: "January"
-authors:
- - nikolai-velimirovich
+authors: "St. Nikolai Velimirovich"
 params:
   order: 1
   shownums: "1"

@@ -1,8 +1,7 @@
 ---
 title: "Aristides the philosopher"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 20
   da: 492

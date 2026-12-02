@@ -1,7 +1,6 @@
 ---
 title: "Ecclesiastical History"
-authors:
- - sozomen
+authors: "Sozomen"
 params:
   des: 312
   def: 425

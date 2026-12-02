@@ -1,7 +1,6 @@
 ---
 title: "The Life of the Holy Confessor Saint Felix"
-authors:
- - bede-the-venerable
+authors: "St. Bede the Venerable"
 params:
   translator: "J. A. Giles"
   das: 673
@@ -9,8 +8,6 @@ params:
   des: 200
   def: 260
   dt: 1843
-regions:
-  - rome
 ---
 
 

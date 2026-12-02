@@ -1,7 +1,6 @@
 ---
 title: "Conferences"
-authors:
- - john-cassian
+authors: "St. John Cassian"
 params:
   shownums: 1
   dt: 1894

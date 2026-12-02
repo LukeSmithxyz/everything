@@ -1,8 +1,7 @@
 ---
 worktitle: "Geography"
 title: "Volume 3"
-authors:
- - strabo
+authors: "Strabo"
 params:
   translator: "W. Fanconer"
 genres:

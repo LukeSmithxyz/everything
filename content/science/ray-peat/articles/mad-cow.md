@@ -1,7 +1,6 @@
 ---
 title: "BSE - mad cow - scrapie, etc.: Stimulated amyloid degeneration and the toxic fats  "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

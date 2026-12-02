@@ -1,7 +1,6 @@
 ---
 title: "Alcohol (or Cannabis)"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

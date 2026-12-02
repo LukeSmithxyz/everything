@@ -1,7 +1,6 @@
 ---
 title: "The Eucharistic Prayer"
-authors:
- - gregory-dix
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 7

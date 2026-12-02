@@ -3,8 +3,6 @@ title: "Story of Gol Voyansky"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

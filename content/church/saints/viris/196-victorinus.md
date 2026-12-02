@@ -1,8 +1,7 @@
 ---
 title: "Victorinus the rhetorician"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 196
   da: 495

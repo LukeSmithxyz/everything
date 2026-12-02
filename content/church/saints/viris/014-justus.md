@@ -1,8 +1,7 @@
 ---
 title: "Justus of Tiberias"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 14
   da: 492

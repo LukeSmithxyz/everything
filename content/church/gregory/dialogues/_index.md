@@ -1,6 +1,5 @@
 ---
 title: "Dialogues"
-authors:
- - gregory-the-great
+authors: "St. Gregory the Great"
 date: 593
 ---

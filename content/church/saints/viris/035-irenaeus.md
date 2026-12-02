@@ -1,8 +1,7 @@
 ---
 title: "Irenaeus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 35
   da: 492

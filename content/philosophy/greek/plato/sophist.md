@@ -1,7 +1,6 @@
 ---
 title: "Sophist"
-authors:
- - plato
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 genres:

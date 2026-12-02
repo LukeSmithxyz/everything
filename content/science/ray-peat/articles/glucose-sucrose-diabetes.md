@@ -1,7 +1,6 @@
 ---
 title: "Glucose and sucrose for diabetes "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

@@ -1,8 +1,7 @@
 ---
 title: "Musaeus the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 215
   da: 495

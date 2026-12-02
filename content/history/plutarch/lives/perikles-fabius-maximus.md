@@ -1,7 +1,6 @@
 ---
 title: "Perikles and Fabius Maximus"
-authors:
- - plutarch
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 14

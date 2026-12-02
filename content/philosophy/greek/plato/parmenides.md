@@ -1,7 +1,6 @@
 ---
 title: "Parmenides"
-authors:
- - plato
+authors: "Plato"
 params:
   translator: "Benjamin Jowett"
 genres:

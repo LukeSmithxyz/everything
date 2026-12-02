@@ -1,7 +1,6 @@
 ---
 title: "CoQ10"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Unsaturated fatty acids: Nutritionally essential, or toxic? "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

@@ -1,8 +1,7 @@
 ---
 title: "Macrobius the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 140
   da: 495

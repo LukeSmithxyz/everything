@@ -1,7 +1,6 @@
 ---
 title: "Sourdough Bread"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

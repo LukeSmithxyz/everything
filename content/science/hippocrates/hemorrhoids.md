@@ -1,6 +1,5 @@
 ---
-authors:
- - hippocrates
+authors: "Hippocrates"
 title: "On Hemorrhoids"
 params:
   dt: 1849

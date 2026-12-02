@@ -1,7 +1,6 @@
 ---
 title: "Saga of King Harald Grafeld and of Earl Hakon Son of Sigurd"
-authors:
- - snorri-sturluson
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

@@ -1,7 +1,6 @@
 ---
 title: "How do you know? Students, patients, and discovery"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

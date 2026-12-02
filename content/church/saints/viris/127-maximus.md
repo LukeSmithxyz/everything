@@ -1,8 +1,7 @@
 ---
 title: "Maximus, first philosopher, then bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 127
   da: 492

@@ -1,8 +1,7 @@
 ---
 title: "Vigilius the deacon"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 187
   da: 495

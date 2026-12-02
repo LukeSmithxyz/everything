@@ -6,8 +6,6 @@ params:
   oriname: "Heiðarvíga saga"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

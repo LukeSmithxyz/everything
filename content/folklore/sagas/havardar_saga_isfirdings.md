@@ -6,8 +6,6 @@ params:
   oriname: "Hávarðar saga Ísfirðings"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

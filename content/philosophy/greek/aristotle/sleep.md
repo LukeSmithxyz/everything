@@ -1,7 +1,6 @@
 ---
 title: "On Sleep and Sleeplessness"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "J. I. Beare"
 genres:

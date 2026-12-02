@@ -1,7 +1,6 @@
 ---
 title: "St. Gregory the Great"
-authors:
- - gregory-the-great
+authors: "St. Gregory the Great"
 ---
 
 ## Troparion (Tone 4)

@@ -1,7 +1,6 @@
 ---
 title: "Genes, Carbon Dioxide and Adaptation"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Teenagers & Puberty"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

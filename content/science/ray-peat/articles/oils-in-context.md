@@ -1,7 +1,6 @@
 ---
 title: "Oils in Context"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

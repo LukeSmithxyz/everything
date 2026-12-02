@@ -1,7 +1,6 @@
 ---
 title: "Fats, functions & malfunctions"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

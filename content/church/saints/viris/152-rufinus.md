@@ -1,8 +1,7 @@
 ---
 title: "Rufinus the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 152
   da: 495

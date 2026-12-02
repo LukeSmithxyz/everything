@@ -1,7 +1,6 @@
 ---
 title: "Aspirin, brain, and cancer"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

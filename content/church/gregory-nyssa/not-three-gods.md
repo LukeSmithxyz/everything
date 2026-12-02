@@ -1,8 +1,7 @@
 ---
 title: "On \"Not Three Gods\""
 subtitle: "To Ablabius"
-authors:
- - gregory-of-nyssa
+authors: "St. Gregory of Nyssa"
 params:
   dt: 1885
   translator: "William Moore and Henry Austin Wilson"

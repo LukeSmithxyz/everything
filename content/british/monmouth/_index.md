@@ -1,7 +1,6 @@
 ---
 title: "The History of the Kings of Britain"
-authors:
- - geoffrey-of-monmouth
+authors: "Geoffrey of Monmouth"
 genres:
   - history
 regions:

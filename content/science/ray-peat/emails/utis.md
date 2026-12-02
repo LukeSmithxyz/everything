@@ -1,7 +1,6 @@
 ---
 title: "Urinary Tract Infections (UTIs)"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

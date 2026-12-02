@@ -1,8 +1,7 @@
 ---
 title: "Paulonas the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 138
   da: 495

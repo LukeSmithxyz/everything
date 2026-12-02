@@ -1,8 +1,7 @@
 ---
 title: "Africa"
 worktitle: "The Geography of Strabo, Volume 3 (of 3)"
-authors:
- - strabo
+authors: "Strabo"
 params:
   translator: "W. Fanconer"
   order: 17

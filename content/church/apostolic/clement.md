@@ -1,7 +1,6 @@
 ---
 title: "Epistle to the Corinthians"
-authors:
- - clement-of-rome
+authors: "St. Clement of Rome"
 params:
   translator: "J. B. Lightfoot"
   dt: 1889

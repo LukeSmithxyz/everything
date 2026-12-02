@@ -1,7 +1,6 @@
 ---
 title: "The Reformation and the Anglican Liturgy"
-authors:
- - gregory-dix
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 16

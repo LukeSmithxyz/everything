@@ -1,7 +1,6 @@
 ---
 title: "Menopause and its causes"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

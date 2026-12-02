@@ -1,8 +1,7 @@
 ---
 title: "Maximus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 176
   da: 495

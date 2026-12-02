@@ -1,7 +1,6 @@
 ---
 title: "Organizing the Panic | An Interview with Dr. Ray Peat"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

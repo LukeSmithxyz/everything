@@ -1,8 +1,7 @@
 ---
 title: "Origen, surnamed Adamantius"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 54
   da: 492

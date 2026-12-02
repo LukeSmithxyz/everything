@@ -1,7 +1,6 @@
 ---
 title: "Prior Analytics"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "A. J. Jenkinson"
 genres:

@@ -1,8 +1,7 @@
 ---
 title: "Caelestinus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 190
   da: 495

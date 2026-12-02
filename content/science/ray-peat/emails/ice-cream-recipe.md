@@ -1,7 +1,6 @@
 ---
 title: "Ice Cream (Recipe)"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

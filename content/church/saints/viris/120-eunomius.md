@@ -1,8 +1,7 @@
 ---
 title: "Eunomius the heresiarch"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 120
   da: 492

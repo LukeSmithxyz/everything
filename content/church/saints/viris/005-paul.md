@@ -1,8 +1,7 @@
 ---
 title: "Paul, formerly called Saul"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 5
   da: 492

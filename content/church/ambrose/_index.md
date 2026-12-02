@@ -1,6 +1,5 @@
 ---
-authors:
- - ambrose-of-milan
+authors: "St. Ambrose of Milan"
 title: "St. Ambrose of Milan"
 params:
   des: 339

@@ -1,8 +1,7 @@
 ---
 title: "Modestus"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 32
   da: 492

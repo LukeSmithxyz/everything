@@ -1,8 +1,7 @@
 ---
 title: "Victorinus the rhetorician"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 101
   da: 492

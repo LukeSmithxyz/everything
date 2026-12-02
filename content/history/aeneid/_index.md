@@ -1,7 +1,6 @@
 ---
 title: "The Aeneid"
-authors:
- - virgil
+authors: "Virgil"
 params:
   translator: "John Dryden"
   dt: 1703

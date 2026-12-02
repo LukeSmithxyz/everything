@@ -1,6 +1,5 @@
 ---
-authors:
- - cicero
+authors: "Cicero"
 title: "Cicero"
 params:
   das: -106

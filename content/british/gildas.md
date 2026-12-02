@@ -1,8 +1,6 @@
 ---
 title: "On the Ruin of Britain"
-authors:
- - gildas
- - sadf
+authors: "St. Gildas"
 params:
   translator: "J. A. Giles"
   des: -55

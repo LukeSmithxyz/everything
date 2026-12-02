@@ -1,5 +1,4 @@
 ---
 title: "St. Dionysius the Areopagite"
-authors:
- - dionysius-the-areopagite
+authors: "St. Dionysius the Areopagite"
 ---

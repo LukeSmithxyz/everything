@@ -1,7 +1,6 @@
 ---
 title: "September"
-authors:
- - nikolai-velimirovich
+authors: "St. Nikolai Velimirovich"
 params:
   order: 9
   shownums: "1"

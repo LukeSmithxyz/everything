@@ -1,8 +1,7 @@
 ---
 worktitle: "Geography"
 title: "Volume 1"
-authors:
- - strabo
+authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
 genres:

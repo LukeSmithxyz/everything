@@ -1,8 +1,7 @@
 ---
 title: "Sextus"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 50
   da: 492

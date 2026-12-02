@@ -1,7 +1,6 @@
 ---
 title: "Meteorology"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "E. W. Webster"
 genres:

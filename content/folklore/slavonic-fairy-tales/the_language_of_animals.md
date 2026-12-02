@@ -3,8 +3,6 @@ title: "The Language of Animals"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

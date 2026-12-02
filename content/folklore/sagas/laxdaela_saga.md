@@ -8,8 +8,6 @@ params:
   des: 850
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

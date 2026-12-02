@@ -1,5 +1,4 @@
 ---
 title: "St. John Cassian"
-authors:
- - john-cassian
+authors: "St. John Cassian"
 ---

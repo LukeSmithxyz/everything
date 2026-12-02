@@ -1,8 +1,7 @@
 ---
 title: "Latronianus"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 122
   da: 492

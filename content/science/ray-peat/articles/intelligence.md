@@ -1,7 +1,6 @@
 ---
 title: "Intelligence and metabolism"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

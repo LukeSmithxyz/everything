@@ -1,7 +1,6 @@
 ---
 title: "Anemia of Chronic Disease and Leukemia "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

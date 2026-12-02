@@ -1,8 +1,7 @@
 ---
 title: "Simon Peter"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 1
   da: 492

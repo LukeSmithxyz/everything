@@ -1,7 +1,6 @@
 ---
 title: "Lives and Opinions of Eminent Philosophers"
-authors:
- - diogenes-laertius
+authors: "Diogenes Laërtius"
 params:
   translator: "Robert Drew Hicks"
   dt: 1925

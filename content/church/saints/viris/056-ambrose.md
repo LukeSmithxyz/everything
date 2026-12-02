@@ -1,8 +1,7 @@
 ---
 title: "Ambrose the deacon"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 56
   da: 492

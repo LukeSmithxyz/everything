@@ -1,7 +1,6 @@
 ---
 title: "Politics"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "Benjamin Jowett"
 genres:

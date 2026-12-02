@@ -1,7 +1,6 @@
 ---
 title: "The Progesterone Deceptions "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

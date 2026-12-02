@@ -1,7 +1,6 @@
 ---
 title: "Articles"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

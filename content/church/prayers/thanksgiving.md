@@ -1,7 +1,6 @@
 ---
 title: "Glory to God for All Things"
-authors:
- - metropolitan-tryphon-of-turkestan
+authors: "Metropolitan Tryphon of Turkestan"
 params:
   da: 1929
 ---

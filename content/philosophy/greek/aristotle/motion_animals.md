@@ -1,7 +1,6 @@
 ---
 title: "On the Motion of Animals"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "A. S. L. Farquharson"
 genres:

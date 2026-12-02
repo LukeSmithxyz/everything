@@ -1,8 +1,7 @@
 ---
 worktitle: "The Geography of Strabo, Volume 1 (of 3)"
 title: "Europe"
-authors:
- - strabo
+authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
   order: 7

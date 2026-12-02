@@ -1,7 +1,6 @@
 ---
 title: "The Cancer Matrix  "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

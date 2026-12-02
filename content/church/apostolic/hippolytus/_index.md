@@ -1,5 +1,4 @@
 ---
 title: "St. Hippolytus of Rome"
-authors:
- - hippolytus-of-rome
+authors: "St. Hippolytus of Rome"
 ---

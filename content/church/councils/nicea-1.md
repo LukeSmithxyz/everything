@@ -3,8 +3,6 @@ title: "The Canons of the Ecumenical Council of Nicea"
 params:
   order: 1
   de: 325
-regions:
-  - asia-minor
 ---
 
 # Canon 1

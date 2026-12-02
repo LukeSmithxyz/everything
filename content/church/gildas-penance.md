@@ -1,11 +1,8 @@
 ---
 title: "On Penance"
-authors:
- - gildas
+authors: "St. Gildas"
 params:
   dt: 1899
-regions:
-  - britain
 ---
 
 Beginning of Gildas' preface respecting penance.[^1]

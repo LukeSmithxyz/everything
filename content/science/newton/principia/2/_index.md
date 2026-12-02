@@ -1,6 +1,5 @@
 ---
-authors:
- - isaac-newton
+authors: "Isaac Newton"
 worktitle: "The Mathematical Principles of Natural Philosophy"
 title: "Book II: Of the Motion of Bodies"
 params:

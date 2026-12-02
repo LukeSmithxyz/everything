@@ -1,7 +1,6 @@
 ---
 title: "Salt, energy, metabolic rate, and longevity"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

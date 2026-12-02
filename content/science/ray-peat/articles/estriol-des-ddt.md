@@ -1,7 +1,6 @@
 ---
 title: "Estriol, DES, DDT, etc. "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

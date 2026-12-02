@@ -1,7 +1,6 @@
 ---
 title: "Age Pigment (Lipofuscin), Freckles"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

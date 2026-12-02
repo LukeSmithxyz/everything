@@ -1,7 +1,6 @@
 ---
 title: "Epistle to Coroticus"
-authors:
- - patrick
+authors: "St. Patrick"
 params:
   translator: "James O'Leary"
 regions:

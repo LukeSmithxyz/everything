@@ -3,8 +3,6 @@ title: "All about Twopence"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

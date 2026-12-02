@@ -1,7 +1,6 @@
 ---
 title: "The Odyssey"
-authors:
- - homer
+authors: "Homer"
 params:
   shownums: 1
   translator: "Alexander Pope"

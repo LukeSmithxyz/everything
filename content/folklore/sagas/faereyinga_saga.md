@@ -6,8 +6,6 @@ params:
   oriname: "Færeyinga saga"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

@@ -1,7 +1,6 @@
 ---
 title: "Teeth and Gums"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---
@@ -56,8 +55,7 @@ I don't think anesthesia should be combined with cyproheptadine, but I think den
 
 ---
 title: "Dental X-Rays"
-authors:
- - ray-peat
+authors: "Ray Peat"
 ---
 
 ## How to navigate a situation where a dentist feels x-rays are pretty much "necessary"

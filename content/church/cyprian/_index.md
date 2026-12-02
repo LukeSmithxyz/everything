@@ -1,5 +1,4 @@
 ---
 title: "St. Cyprian of Carthage"
-authors:
- - cyprian-of-carthage
+authors: "St. Cyprian of Carthage"
 ---

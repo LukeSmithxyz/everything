@@ -1,8 +1,7 @@
 ---
 title: "Isaac"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 161
   da: 495

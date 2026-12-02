@@ -1,5 +1,4 @@
 ---
 title: "St. John Damascene"
-authors:
- - john-damascene
+authors: "St. John Damascene"
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Body Odor"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

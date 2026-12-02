@@ -1,7 +1,6 @@
 ---
 title: "The Dao De Jing"
-authors:
- - laozi
+authors: "Laozi"
 genres:
   - philosophy
 regions:

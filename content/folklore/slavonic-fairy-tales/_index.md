@@ -1,10 +1,7 @@
 ---
 title: "Slavonic Fairy Tales"
-authors:
- - john-t-naake
+authors: "John T. Naaké"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---

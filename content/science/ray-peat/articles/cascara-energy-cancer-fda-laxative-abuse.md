@@ -1,7 +1,6 @@
 ---
 title: "Cascara, energy, cancer and the FDA's laxative abuse "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

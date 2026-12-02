@@ -1,7 +1,6 @@
 ---
 title: "The Life of Saint Columba"
-authors:
- - adamnan-of-iona
+authors: "St. Adamnán of Iona"
 params:
   des: 521
   def: 597

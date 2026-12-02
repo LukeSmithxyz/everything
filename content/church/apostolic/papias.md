@@ -1,7 +1,6 @@
 ---
 title: "Fragments"
-authors:
- - papias
+authors: "Papias"
 params:
   dt: 1885
   translator: "Philip Schaff"

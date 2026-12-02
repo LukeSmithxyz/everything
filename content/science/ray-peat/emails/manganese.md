@@ -1,7 +1,6 @@
 ---
 title: "Manganese"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

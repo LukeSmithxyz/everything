@@ -1,8 +1,7 @@
 ---
 title: "Firmianus the rhetorician, surnamed Lactantius"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 80
   da: 492

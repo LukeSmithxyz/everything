@@ -1,8 +1,7 @@
 ---
 title: "Theodorus, surnamed Gregory the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 65
   da: 492

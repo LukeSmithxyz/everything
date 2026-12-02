@@ -1,7 +1,6 @@
 ---
 title: "The Story of the Irish"
-authors:
- - seumas-macmanus
+authors: "Seumas MacManus"
 params:
   da: 1921
   shownums: 1

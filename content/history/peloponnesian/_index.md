@@ -1,6 +1,5 @@
 ---
-authors:
- - thucydides
+authors: "Thucydides"
 title: "History of the Peloponnesian War"
 params:
   translator: "Richard Crawley"

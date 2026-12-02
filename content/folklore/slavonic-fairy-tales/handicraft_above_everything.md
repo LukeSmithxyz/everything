@@ -3,8 +3,6 @@ title: "Handicraft above Everything"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

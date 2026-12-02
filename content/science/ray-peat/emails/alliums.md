@@ -1,7 +1,6 @@
 ---
 title: "Alliums (garlic & onions)"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

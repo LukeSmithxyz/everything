@@ -1,7 +1,6 @@
 ---
 title: "On the Resurrection (Fragments)"
-authors:
- - justin-martyr
+authors: "St. Justin Martyr"
 params:
   da: 155
   translator: "Alexander Roberts and James Donaldson"

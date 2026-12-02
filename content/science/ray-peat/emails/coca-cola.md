@@ -1,7 +1,6 @@
 ---
 title: "Coca Cola / Coke"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

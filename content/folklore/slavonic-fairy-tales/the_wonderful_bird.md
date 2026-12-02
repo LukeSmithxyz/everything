@@ -3,8 +3,6 @@ title: "The Wonderful Bird"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

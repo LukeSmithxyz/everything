@@ -1,6 +1,5 @@
 ---
-authors:
- - theophilus-of-antioch
+authors: "St. Theophilus of Antioch"
 title: "Apology to Autolycus"
 params:
   translator: "Marcus Dods"

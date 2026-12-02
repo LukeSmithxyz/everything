@@ -1,8 +1,7 @@
 ---
 title: "Another Gregory, also a bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 128
   da: 492

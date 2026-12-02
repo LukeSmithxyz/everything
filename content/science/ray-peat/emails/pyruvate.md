@@ -1,7 +1,6 @@
 ---
 title: "Pyruvate"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

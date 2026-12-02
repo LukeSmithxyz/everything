@@ -1,8 +1,7 @@
 ---
 title: "Maximus"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 47
   da: 492

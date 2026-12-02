@@ -1,7 +1,6 @@
 ---
 title: "Mind and Tissue"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

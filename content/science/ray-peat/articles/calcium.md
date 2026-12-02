@@ -1,7 +1,6 @@
 ---
 title: "Calcium and Disease: Hypertension, organ calcification, & shock, vs. respiratory energy"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

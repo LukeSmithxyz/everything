@@ -4,8 +4,7 @@ params:
   da: 731
   des: -55
   def: 731
-authors:
- - the-venerable-bede
+authors: "The Venerable Bede"
 genres:
   - history
 regions:

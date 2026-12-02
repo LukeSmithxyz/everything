@@ -1,8 +1,7 @@
 ---
 title: "Epiphanius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 114
   da: 492

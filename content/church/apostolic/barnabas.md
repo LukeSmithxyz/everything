@@ -1,7 +1,6 @@
 ---
 title: "The Epistle of Barnabas"
-authors:
- - pseudobarnabas
+authors: "Pseudo-Barnabas"
 params:
   translator: "Philip Schaff"
   dt: 1885

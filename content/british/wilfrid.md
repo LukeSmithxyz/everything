@@ -1,7 +1,6 @@
 ---
 title: "The Life of Bishop Wilfrid"
-authors:
- - eddius-stephanus
+authors: "Eddius Stephanus"
 params:
   translator: "Bertram Colgrave"
   dt: 1927

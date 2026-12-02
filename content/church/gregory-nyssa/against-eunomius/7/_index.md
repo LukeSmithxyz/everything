@@ -1,8 +1,7 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book VII"
-authors:
- - gregory-of-nyssa
+authors: "St. Gregory of Nyssa"
 params:
   order: 7
   dt: 1885

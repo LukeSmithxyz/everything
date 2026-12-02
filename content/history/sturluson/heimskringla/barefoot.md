@@ -1,7 +1,6 @@
 ---
 title: "Magnus Barefoot's Saga"
-authors:
- - snorri-sturluson
+authors: "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

@@ -1,7 +1,6 @@
 ---
 title: "Book of Pastoral Rule"
-authors:
- - gregory-the-great
+authors: "St. Gregory the Great"
 params:
   da: 590
   translator: "James Barmby"

@@ -1,6 +1,5 @@
 ---
-authors:
- - joshua-the-stylite
+authors: "Joshua the Stylite"
 title: "Chronicle of the War between the Romans and Persians"
 subtitle: "A history of the time of affliction at Edessa and Amida and throughout all Mesopotamia."
 params:

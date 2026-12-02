@@ -1,7 +1,6 @@
 ---
 title: "Inclined Bed Therapy"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

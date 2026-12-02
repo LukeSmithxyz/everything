@@ -1,7 +1,6 @@
 ---
 title: "The Martyrs of Palestine"
-authors:
- - eusebius-of-caesarea
+authors: "Eusebius of Caesarea"
 params:
   translator: "Arthur Cushman McGiffert"
   order: 8.5

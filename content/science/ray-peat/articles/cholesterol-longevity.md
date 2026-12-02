@@ -1,7 +1,6 @@
 ---
 title: "Cholesterol, longevity, intelligence, and health."
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

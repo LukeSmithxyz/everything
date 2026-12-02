@@ -1,7 +1,6 @@
 ---
 title: "Demetrius and antonius"
-authors:
- - plutarch
+authors: "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 61

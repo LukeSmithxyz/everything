@@ -1,8 +1,7 @@
 ---
 title: "Malchion the presbyter"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 71
   da: 492

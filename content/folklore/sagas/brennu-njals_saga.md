@@ -8,8 +8,6 @@ params:
   def: 1020
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 # Chapter 1 - Of Fiddle Mord

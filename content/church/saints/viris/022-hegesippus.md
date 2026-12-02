@@ -1,8 +1,7 @@
 ---
 title: "Hegesippus the historian"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 22
   da: 492

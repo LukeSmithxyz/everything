@@ -1,7 +1,6 @@
 ---
 title: "Thyroid: Therapies, Confusion, and Fraud  "
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

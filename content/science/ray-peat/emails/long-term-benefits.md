@@ -1,7 +1,6 @@
 ---
 title: "Long-term Benefits"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

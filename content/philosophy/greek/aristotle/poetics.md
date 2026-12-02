@@ -1,7 +1,6 @@
 ---
 title: "Poetics"
-authors:
- - aristotle
+authors: "Aristotle"
 params:
   translator: "S. H. Butcher"
 genres:

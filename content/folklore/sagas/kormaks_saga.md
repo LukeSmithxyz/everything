@@ -6,8 +6,6 @@ params:
   oriname: "Kormáks saga"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

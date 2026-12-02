@@ -1,8 +1,7 @@
 ---
 title: "Cornelius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 66
   da: 492

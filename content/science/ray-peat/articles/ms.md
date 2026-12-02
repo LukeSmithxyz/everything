@@ -1,7 +1,6 @@
 ---
 title: "Multiple sclerosis, protein, fats, and progesterone"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

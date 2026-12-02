@@ -1,7 +1,6 @@
 ---
 title: "Estrogen, memory and heredity: Imprinting and the stress response"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

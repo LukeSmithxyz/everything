@@ -1,7 +1,6 @@
 ---
 title: "Meat and Organ Meat"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

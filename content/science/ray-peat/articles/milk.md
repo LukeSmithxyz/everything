@@ -1,7 +1,6 @@
 ---
 title: "Milk in context: allergies, ecology, and some myths"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

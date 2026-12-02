@@ -1,7 +1,6 @@
 ---
 title: "The Sanctification of Time"
-authors:
- - gregory-dix
+authors: "Gregory Dix"
 params:
   da: 1945
   order: 11

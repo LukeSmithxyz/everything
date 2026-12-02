@@ -1,8 +1,7 @@
 ---
 title: "Alexander the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 62
   da: 492

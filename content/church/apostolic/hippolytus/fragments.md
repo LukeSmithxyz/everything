@@ -1,7 +1,6 @@
 ---
 title: "Fragments of Discourses or Homilies"
-authors:
- - hippolytus-of-rome
+authors: "St. Hippolytus of Rome"
 params:
   translator: "S. D. F. Salmond"
   td: 1885

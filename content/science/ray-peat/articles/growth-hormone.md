@@ -1,7 +1,6 @@
 ---
 title: "Growth hormone: Hormone of Stress, Aging, & Death?"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

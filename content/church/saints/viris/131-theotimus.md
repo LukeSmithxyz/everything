@@ -1,8 +1,7 @@
 ---
 title: "Theotimus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 131
   da: 492

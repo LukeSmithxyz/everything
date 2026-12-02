@@ -1,7 +1,6 @@
 ---
 title: "Diabetes, scleroderma, oils and hormones"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

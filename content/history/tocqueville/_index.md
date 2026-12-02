@@ -1,7 +1,6 @@
 ---
 title: "Democracy in America"
-authors:
- - alexis-de-tocqueville
+authors: "Alexis de Tocqueville"
 params:
   da: 1840
   translator: "Henry Reeve"

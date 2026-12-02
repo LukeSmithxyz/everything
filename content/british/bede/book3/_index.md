@@ -6,8 +6,7 @@ params:
   da: 731
   des: 633
   def: 665
-authors:
- - the-venerable-bede
+authors: "The Venerable Bede"
 shownums: true
 genres:
   - history

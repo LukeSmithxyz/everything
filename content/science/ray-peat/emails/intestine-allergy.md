@@ -1,7 +1,6 @@
 ---
 title: "Intestine / Allergy"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

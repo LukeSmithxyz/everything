@@ -1,8 +1,7 @@
 ---
 title: "Polycrates the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 45
   da: 492

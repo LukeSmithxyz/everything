@@ -3,8 +3,6 @@ title: "The Wicked Wood-Fays"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

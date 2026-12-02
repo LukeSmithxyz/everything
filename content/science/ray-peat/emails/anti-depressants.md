@@ -1,7 +1,6 @@
 ---
 title: "Anti-Depressants"
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

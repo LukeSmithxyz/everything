@@ -6,8 +6,6 @@ params:
   oriname: "Grettis saga"
 genres:
   - history
-regions:
-  - scandinavia
 ---
 
 

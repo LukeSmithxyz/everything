@@ -1,8 +1,7 @@
 ---
 title: "Dionysius the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 69
   da: 492

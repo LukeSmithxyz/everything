@@ -1,8 +1,7 @@
 ---
 title: "Caelestius, follower of Pelagius"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 180
   da: 495

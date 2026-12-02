@@ -1,7 +1,6 @@
 ---
 title: "Natural History"
-authors:
- - pliny-the-elder
+authors: "Pliny the Elder"
 params:
   shownums: 1
   dt: 1938

@@ -1,8 +1,7 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book XII"
-authors:
- - gregory-of-nyssa
+authors: "St. Gregory of Nyssa"
 params:
   order: 12
   dt: 1885

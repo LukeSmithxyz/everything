@@ -1,8 +1,7 @@
 ---
 title: "Quadratus the bishop"
 worktitle: "On Illustrious Men"
-authors:
- - jerome
+authors: "St. Jerome"
 params:
   order: 19
   da: 492

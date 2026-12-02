@@ -1,8 +1,7 @@
 ---
 title: "Vitellius the African"
 worktitle: "On Illustrious Men"
-authors:
- - gennadius-of-massilla
+authors: "Gennadius of Massilla"
 params:
   order: 139
   da: 495

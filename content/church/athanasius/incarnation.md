@@ -1,6 +1,5 @@
 ---
-authors:
- - athanasius-of-alexandria
+authors: "St. Athanasius of Alexandria"
 title: "On the Incarnation of the Word"
 params:
   translator: "Archibald Robertson"

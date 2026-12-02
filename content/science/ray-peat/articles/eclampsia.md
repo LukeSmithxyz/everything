@@ -1,7 +1,6 @@
 ---
 title: "Eclampsia in the Real Organism: A Paradigm of General Distress Applicable in Infants, Adults, Etc."
-authors:
- - ray-peat
+authors: "Ray Peat"
 genres:
   - science
 ---

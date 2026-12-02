@@ -3,8 +3,6 @@ title: "Twardowski"
 genres:
   - tales
   - tales
-regions:
-  - eastern-europe
 ---
  
 

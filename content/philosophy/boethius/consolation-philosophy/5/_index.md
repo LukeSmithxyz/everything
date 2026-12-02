@@ -1,8 +1,7 @@
 ---
 worktitle: "The Consolation of Philosophy"
 title: "Book V: Free Will and God's Foreknowledge"
-authors:
- - boethius
+authors: "St. Boethius"
 params:
   order: 5
   translator: "H. R. James"

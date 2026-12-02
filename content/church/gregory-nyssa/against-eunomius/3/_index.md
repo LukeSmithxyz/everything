@@ -1,8 +1,7 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book III"
-authors:
- - gregory-of-nyssa
+authors: "St. Gregory of Nyssa"
 params:
   order: 3
   dt: 1885
