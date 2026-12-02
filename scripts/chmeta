@@ -16,10 +16,10 @@ if [ -d "$3" ]; then
 
 else
 	case "$1" in
-		tags)
+		tags|regions)
 
 			tags="\"$(echo $2 | sed "s|,|\",\"|g")\""
-			yq-go -i -f process ".tags += [$tags]" "$3"
+			yq-go -i -f process ".$1 += [$tags]" "$3"
 			;;
 		*)
 			yq-go -i -f process ".$1 = \"$2\"" "$3"

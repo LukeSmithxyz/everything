@@ -7,6 +7,11 @@ pluralizelisttitles = "false"
 [security]
   allowContent = [ '.*' ]
 
+[taxonomies]
+  author = "authors"
+  region = "regions"
+  genre = "genres"
+
 [markup]
  [markup.goldmark]
   [markup.goldmark.parser]
