@@ -30,7 +30,7 @@ header h1 {
 	margin: 0 ;
 }
 
-.articlelist {
+#articlelist {
 	font-size: large ;
 	max-width: 600px ;
 	margin: auto ;
@@ -178,10 +178,6 @@ a {
 
 a:hover {
 	color: goldenrod ;
-}
-
-@media not print {
-	p { font-family: Verdana, Helvetica, sans-serif ; }
 }
 
 @media print {
