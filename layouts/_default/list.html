@@ -3,8 +3,10 @@
 {{- end }}
 {{ define "main" -}}
 {{ .Content }}
-<ul class=articlelist>
-{{- range .Pages.ByParam "order" }}
+<ul id=articlelist>
+{{ $sort := .Params.sort }}
+{{ if not .Params.sort }}{{ $sort = "order" }}{{ end }}
+{{- range .Pages.ByParam $sort }}
 <li>
 	{{- if .Parent.Params.shownums }}{{ .Params.order }} &ndash; {{ end -}}
 	<a href="{{ .RelPermalink }}">{{- if isset .Params "worktitle" }}{{- if ne .Params.worktitle .Parent.Params.title }}{{ .Params.worktitle }} &ndash; {{ end }}{{ end }}{{ .Title }}</a>
