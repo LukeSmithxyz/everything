@@ -1,6 +1,8 @@
 ---
 title: "Cancer: Disorder and Energy "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 > 'For every thing that lives is holy, life delights in life...'

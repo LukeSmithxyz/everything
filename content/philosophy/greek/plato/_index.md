@@ -6,4 +6,6 @@ params:
   daf: -347
   des: -429
   def: -347
+genres:
+  - philosophy
 ---

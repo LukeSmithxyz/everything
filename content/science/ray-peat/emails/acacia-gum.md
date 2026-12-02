@@ -1,6 +1,8 @@
 ---
 title: "Acacia Gum"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## On Acacia Powder/Acacia Gum/Gum Arabic

@@ -4,6 +4,8 @@ title: "Of the Epidemics"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 
 # Book One

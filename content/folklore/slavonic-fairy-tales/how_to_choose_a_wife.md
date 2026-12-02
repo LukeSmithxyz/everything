@@ -1,5 +1,8 @@
 ---
 title: "How to Choose a Wife"
+genres:
+  - tales
+  - tales
 ---
  
 

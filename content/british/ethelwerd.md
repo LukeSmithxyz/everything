@@ -4,6 +4,9 @@ params:
   translator: "J. A. Giles"
   des: 410
   def: 973
+regions: britain
+genres:
+  - history
 ---
 
 # Prologue

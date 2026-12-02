@@ -1,5 +1,8 @@
 ---
 title: "Jonek"
+genres:
+  - tales
+  - tales
 ---
  
 

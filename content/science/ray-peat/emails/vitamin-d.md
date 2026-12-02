@@ -1,6 +1,8 @@
 ---
 title: "Vitamin D"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I use Carlson's, and I think most of the informed people are recommending about 2,000 units per day. John Cannell's site, 'the vitamin D council,' has a newsletter, and is a good way to keep up with the vitamin D research.

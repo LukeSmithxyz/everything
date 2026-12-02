@@ -6,6 +6,8 @@ params:
   oriname: "Egils saga Skallagrímssonar"
   des: 850
   def: 1000
+genres:
+  - history
 ---
 
 # Chapter 1 - Of Kveldulf and his sons.

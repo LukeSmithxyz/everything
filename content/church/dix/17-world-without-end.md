@@ -5,6 +5,9 @@ params:
   da: 1945
   order: 17
 worktitle: The Shape of the Liturgy
+genres:
+  - history
+  - poetry
 ---
 
 There are hopeful symptoms at the present time of a renewal of interest

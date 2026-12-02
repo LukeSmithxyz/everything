@@ -1,5 +1,8 @@
 ---
 title: "The Maiden who was Wiser than the King"
+genres:
+  - tales
+  - tales
 ---
  
 

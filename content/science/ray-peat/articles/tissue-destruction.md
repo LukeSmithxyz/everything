@@ -1,6 +1,8 @@
 ---
 title: "Blocking Tissue Destruction  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 There always seems to be a rough balance between tissue regeneration and

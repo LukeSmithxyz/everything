@@ -1,6 +1,8 @@
 ---
 title: "Vegetables, etc.-Who Defines Food? "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

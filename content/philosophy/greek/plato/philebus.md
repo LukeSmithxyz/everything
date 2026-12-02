@@ -3,6 +3,8 @@ title: "Philebus"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Socrates, Protarchus, Philebus.

@@ -6,4 +6,6 @@ params:
   poem: "1"
   das: 700
   daf: 1000
+genres:
+  - poetry
 ---

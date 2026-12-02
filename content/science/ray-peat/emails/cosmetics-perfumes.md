@@ -1,6 +1,8 @@
 ---
 title: "Cosmetics and Perfumes"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Is there anything to worry about/look out for when using deodorant or shaving cream?

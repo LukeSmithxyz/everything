@@ -1,6 +1,8 @@
 ---
 title: "Kidney"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 When there's existing kidney disease, supplementing thyroid and progesterone speeds recovery.

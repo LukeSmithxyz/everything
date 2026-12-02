@@ -1,6 +1,8 @@
 ---
 title: "Gelatin"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 For most people it's o.k. to eat it undissolved, but it causes gas for some people.

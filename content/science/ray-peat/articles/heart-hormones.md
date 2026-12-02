@@ -1,6 +1,8 @@
 ---
 title: "Heart and hormones"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 The heart's unique behavior has given cardiologists a particularly mechanical

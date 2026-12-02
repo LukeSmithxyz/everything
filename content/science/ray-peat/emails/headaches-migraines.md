@@ -1,6 +1,8 @@
 ---
 title: "Headaches and Migraines"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Migraines

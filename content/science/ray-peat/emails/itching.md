@@ -1,6 +1,8 @@
 ---
 title: "Itching"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Severe skin itching and other issues

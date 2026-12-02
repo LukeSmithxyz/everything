@@ -1,6 +1,8 @@
 ---
 title: "Teeth and Gums"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Bleeding gums

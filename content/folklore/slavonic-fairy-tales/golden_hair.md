@@ -1,5 +1,8 @@
 ---
 title: "Golden Hair"
+genres:
+  - tales
+  - tales
 ---
  
 

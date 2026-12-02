@@ -1,5 +1,8 @@
 ---
 title: "Men-Wolves"
+genres:
+  - tales
+  - tales
 ---
  
 

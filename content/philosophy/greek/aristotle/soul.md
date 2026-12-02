@@ -3,6 +3,8 @@ title: "On the Soul"
 authors: "Aristotle"
 params:
   translator: "J. A. Smith"
+genres:
+  - philosophy
 ---
 
 

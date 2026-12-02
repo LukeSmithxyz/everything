@@ -1,6 +1,8 @@
 ---
 title: "Aging, estrogen, and progesterone"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

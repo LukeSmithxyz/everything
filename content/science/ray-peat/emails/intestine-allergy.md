@@ -1,6 +1,8 @@
 ---
 title: "Intestine / Allergy"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Intestinal permeability

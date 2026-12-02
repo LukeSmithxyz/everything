@@ -3,6 +3,8 @@ title: "Apology"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 How you, O Athenians, have been affected by my accusers, I cannot tell;

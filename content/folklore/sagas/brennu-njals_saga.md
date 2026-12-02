@@ -6,6 +6,8 @@ params:
   oriname: "Brennu-Njáls saga"
   des: 960
   def: 1020
+genres:
+  - history
 ---
 
 # Chapter 1 - Of Fiddle Mord

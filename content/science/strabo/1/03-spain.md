@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
   order: 3
+genres:
+  - science
 ---
 
 # CHAPTER I.

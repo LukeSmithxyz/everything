@@ -1,6 +1,8 @@
 ---
 title: "Anti-Depressants"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Decreasing SSRI dose

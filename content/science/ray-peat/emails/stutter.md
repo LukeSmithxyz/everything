@@ -1,6 +1,8 @@
 ---
 title: "Stutter"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Occasional stutter or mixing up the starts of words, coffee helps

@@ -4,6 +4,8 @@ params:
   transdate: "1896"
   translator: "F. York Powell"
   oriname: "Færeyinga saga"
+genres:
+  - history
 ---
 
 

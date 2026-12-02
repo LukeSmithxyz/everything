@@ -1,6 +1,8 @@
 ---
 title: "Thyroid, insomnia, and the insanities: Commonalities in disease  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## SOME FACTORS IN STRESS, INSOMNIA AND THE BRAIN SYNDROMES:

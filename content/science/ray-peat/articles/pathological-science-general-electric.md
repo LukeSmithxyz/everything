@@ -1,6 +1,8 @@
 ---
 title: "Pathological Science & General Electric: Threatening the paradigm"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Everything in biology depends on the internal order of cells, and on the

@@ -1,6 +1,8 @@
 ---
 title: "Phosphoric Acid"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Coke

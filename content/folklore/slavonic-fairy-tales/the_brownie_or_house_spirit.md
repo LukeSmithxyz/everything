@@ -1,5 +1,8 @@
 ---
 title: "The Brownie, or House Spirit"
+genres:
+  - tales
+  - tales
 ---
  
 

@@ -3,6 +3,8 @@ title: "Mind and Tissue: Russian Research Perspectives on the Human Brain  "
 authors: "Ray Peat"
 params:
   da: 1976
+genres:
+  - science
 ---
 
 With introductions by Stanley Kipper and Peter Marin

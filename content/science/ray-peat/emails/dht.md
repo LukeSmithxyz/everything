@@ -1,6 +1,8 @@
 ---
 title: "DHT"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 The special difference between testosterone and DHT is that testosterone is easily aromatized into estrogen, and DHT isn't. There are several ways that the body can dispose of estrogen, but I haven't heard of that way of inactivating it; I don't think it happens in the body.

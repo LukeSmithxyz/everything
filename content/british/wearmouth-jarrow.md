@@ -7,6 +7,9 @@ params:
   daf: 731
   des: 674
   def: 715
+regions: britain
+genres:
+  - history
 ---
 
 # Introduction

@@ -1,6 +1,8 @@
 ---
 title: "Diabetes"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Diabetics typically have elevated lactate, which shows that glucose doesn't have a problem getting into their cells, just getting oxidized. Sugars, if they are consumed in quantities beyond the ability to metabolize them (and that easily happens in the presence of PUFA) are converted into saturated fatty acids, which have antistress, antiinflammatory effects. Many propaganda experiments are set up, feeding a grossly excessive amount of polyunsaturated fat, causing sugar to form fat, specifically so they can publish their silly diet recommendations, which supposedly explain the obesity epidemic, but the government figures I cited show that vegetable fat consumption has increased, sugar hasn't. My articles have a lot of information on the mechanisms, such as the so-called 'Randle cycle,' in which fatty acids shut down the ability to oxidize sugar. Polyunsaturated fats do many things that increase blood sugar inappropriately, and my articles review several of the major mechanisms.Several years ago, medical people started talking about the harmful effects of insulin, such as stimulating fat production, so 'insulin resistance' which keeps a high level of insulin from producing obesity would seem to be a good thing, but the medical obesity culture really isn't thinking very straight. One factor in the 'insulin resistance' created by PUFA involves estrogen---chronic accumulation of PUFA in the tissues increases the production of estrogen, and the polyunsaturated free fatty acids intensify the actions of estrogen, which acts in several ways to interfere with glucose oxidation.

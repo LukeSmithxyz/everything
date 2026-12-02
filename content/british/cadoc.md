@@ -4,6 +4,9 @@ params:
   humandate: "12th C."
   des: 497
   def: 580
+regions: britain
+genres:
+  - history
 ---
 
 # Here begins the Preface to the Life of the most blessed Cadog, who also is Sophias, bishop and martyr of the Beneventan monastery.

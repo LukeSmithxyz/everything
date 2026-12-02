@@ -1,6 +1,8 @@
 ---
 title: "Milk"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I think it's a matter of watching for any effects associated with a particular product; if nothing is obvious, the fresher milk is preferable.

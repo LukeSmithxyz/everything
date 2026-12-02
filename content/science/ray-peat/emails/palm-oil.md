@@ -1,6 +1,8 @@
 ---
 title: "Palm Oil"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Potatoes fried in palm oil

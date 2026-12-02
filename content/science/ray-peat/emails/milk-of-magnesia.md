@@ -1,6 +1,8 @@
 ---
 title: "Milk of Magnesia"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Recommendations for taking milk of magnesia?

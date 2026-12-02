@@ -1,6 +1,8 @@
 ---
 title: "Hypothyroidism"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Why do people have such different problems due to hypothyroidism?

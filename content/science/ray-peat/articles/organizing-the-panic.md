@@ -1,6 +1,8 @@
 ---
 title: "Organizing the Panic | An Interview with Dr. Ray Peat"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 March 7, 2013

@@ -1,6 +1,8 @@
 ---
 title: "Vegetables"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## GREEN JUICES

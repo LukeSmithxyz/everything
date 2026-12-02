@@ -4,6 +4,8 @@ params:
   transdate: "1914"
   translator: "G. H. Hight"
   oriname: "Grettis saga"
+genres:
+  - history
 ---
 
 

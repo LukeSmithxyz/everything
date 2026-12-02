@@ -1,6 +1,8 @@
 ---
 title: "Weight Gain"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Not being able to gain weight

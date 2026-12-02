@@ -1,6 +1,8 @@
 ---
 title: "Leakiness, aging, and cancer"
 authors: "Ray Peat"
+genres:
+  - science
 ---
   
 A thin layer of fibrin lining blood vessels provides a filtering barrier that

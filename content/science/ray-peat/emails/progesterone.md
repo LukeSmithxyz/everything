@@ -1,6 +1,8 @@
 ---
 title: "Progesterone"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Progesterone and Thyroid

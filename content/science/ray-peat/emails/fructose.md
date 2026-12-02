@@ -1,6 +1,8 @@
 ---
 title: "Fructose"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## LIVER, MUSCLE, BRAIN GLYCOGEN

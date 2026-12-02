@@ -1,5 +1,8 @@
 ---
 title: "Madey"
+genres:
+  - tales
+  - tales
 ---
  
 

@@ -4,6 +4,8 @@ params:
   transdate: "1882"
   translator: "John Coles"
   oriname: "Hrafnkels saga freysgoða"
+genres:
+  - history
 ---
 
 

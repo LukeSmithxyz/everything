@@ -1,6 +1,8 @@
 ---
 title: "Mastitis"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Rapid onset of mastitis in a middle-aged, non-lactating woman with a history of prolactinoma, substances used for relief were aspirin, bromocriptine and topical lidocaine gel

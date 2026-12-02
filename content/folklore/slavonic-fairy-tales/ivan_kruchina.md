@@ -1,5 +1,8 @@
 ---
 title: "Ivan Kruchina"
+genres:
+  - tales
+  - tales
 ---
  
 

@@ -1,6 +1,8 @@
 ---
 title: "Methylfolate and methyl B12"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Bad reaction

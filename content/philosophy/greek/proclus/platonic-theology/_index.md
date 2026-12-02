@@ -4,4 +4,6 @@ authors: "Proclus"
 params:
   translator: "Thomas Taylor"
   dt: 1816
+genres:
+  - philosophy
 ---

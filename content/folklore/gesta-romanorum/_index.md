@@ -6,4 +6,6 @@ params:
   translator: "Charles Swan"
   dt: 1871
   da: 1275
+genres:
+  - tales
 ---

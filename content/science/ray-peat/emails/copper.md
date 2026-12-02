@@ -1,6 +1,8 @@
 ---
 title: "Copper"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Copper Acetate

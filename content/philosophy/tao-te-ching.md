@@ -1,6 +1,8 @@
 ---
 title: "The Dao De Jing"
 authors: "Laozi"
+genres:
+  - philosophy
 ---
 Shang Pian (上篇)
 

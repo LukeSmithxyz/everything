@@ -1,6 +1,8 @@
 ---
 title: "Lysine"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Supplementation

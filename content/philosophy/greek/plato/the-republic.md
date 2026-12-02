@@ -3,6 +3,8 @@ title: "The Republic"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 # BOOK I.

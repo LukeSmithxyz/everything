@@ -1,6 +1,8 @@
 ---
 title: "Cholesterol, longevity, intelligence, and health."
 authors: "Ray Peat"
+genres:
+  - science
 ---
   
 **The biological meaning of cholesterol is just starting to be explored.  

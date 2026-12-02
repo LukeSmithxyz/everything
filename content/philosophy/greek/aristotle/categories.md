@@ -3,6 +3,8 @@ title: "Categories"
 authors: "Aristotle"
 params:
   translator: "E. M. Edghill"
+genres:
+  - philosophy
 ---
 
 

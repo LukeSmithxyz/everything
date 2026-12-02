@@ -1,6 +1,8 @@
 ---
 title: "Gluten"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Do you think everyone should avoid gluten?

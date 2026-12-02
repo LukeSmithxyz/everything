@@ -1,6 +1,8 @@
 ---
 title: "Tissue-bound estrogen in aging  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

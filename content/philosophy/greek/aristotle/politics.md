@@ -3,6 +3,8 @@ title: "Politics"
 authors: "Aristotle"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 

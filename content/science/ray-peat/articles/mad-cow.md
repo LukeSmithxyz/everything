@@ -1,6 +1,8 @@
 ---
 title: "BSE - mad cow - scrapie, etc.: Stimulated amyloid degeneration and the toxic fats  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I have written before about the protective effects of carbon dioxide and progesterone,

@@ -1,6 +1,8 @@
 ---
 title: "Satiety"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Not satisfied with orange juice and milk

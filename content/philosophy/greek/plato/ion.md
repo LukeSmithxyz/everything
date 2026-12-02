@@ -3,6 +3,8 @@ title: "Ion"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Socrates, Ion.

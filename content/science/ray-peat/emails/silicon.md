@@ -1,6 +1,8 @@
 ---
 title: "Silicon"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Value for connective tissue health

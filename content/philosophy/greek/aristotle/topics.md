@@ -3,6 +3,8 @@ title: "Topics"
 authors: "Aristotle"
 params:
   translator: "W. A. Pickard-Cambridge"
+genres:
+  - philosophy
 ---
 
 

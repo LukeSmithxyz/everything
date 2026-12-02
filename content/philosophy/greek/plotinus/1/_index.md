@@ -6,4 +6,6 @@ params:
   translator: "Stephen MacKenna"
   order: 1
   dt: 1917
+genres:
+  - philosophy
 ---

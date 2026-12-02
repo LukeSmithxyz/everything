@@ -1,6 +1,8 @@
 ---
 title: "Serotonin"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## SSRIs causing gut problems

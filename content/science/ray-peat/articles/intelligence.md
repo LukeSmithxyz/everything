@@ -1,6 +1,8 @@
 ---
 title: "Intelligence and metabolism"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

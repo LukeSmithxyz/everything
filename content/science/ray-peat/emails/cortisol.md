@@ -1,6 +1,8 @@
 ---
 title: "Cortisol"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Jefferies and Safe Uses of Cortisol

@@ -4,6 +4,8 @@ params:
   transdate: "1891"
   translator: "William Morris and Eiríkr Magnússon"
   oriname: "Hávarðar saga Ísfirðings"
+genres:
+  - history
 ---
 
 

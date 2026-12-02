@@ -1,6 +1,8 @@
 ---
 title: "Plastic"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Plastic containers

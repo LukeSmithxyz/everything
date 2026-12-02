@@ -3,6 +3,8 @@ title: "Sophist"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Theodorus, Theaetetus, Socrates. An Eleatic

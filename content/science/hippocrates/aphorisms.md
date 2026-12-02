@@ -4,6 +4,8 @@ title: "Aphorisms"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 Section 1
 

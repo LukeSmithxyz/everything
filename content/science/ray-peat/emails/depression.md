@@ -1,6 +1,8 @@
 ---
 title: "Depression"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Childhood cancer, PTSD, OCD, high blood pressure, constipation, ED, muscle wasting

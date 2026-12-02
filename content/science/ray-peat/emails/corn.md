@@ -1,6 +1,8 @@
 ---
 title: "Corn"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## GE corn

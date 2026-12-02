@@ -1,5 +1,8 @@
 ---
 title: "Twardowski"
+genres:
+  - tales
+  - tales
 ---
  
 

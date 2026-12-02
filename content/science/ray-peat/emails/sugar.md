@@ -1,6 +1,8 @@
 ---
 title: "Sugar"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## SUGAR HIGH

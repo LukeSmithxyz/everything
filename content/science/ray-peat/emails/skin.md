@@ -1,6 +1,8 @@
 ---
 title: "Skin"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Povidone iodine for recurring skin infection? High blood pressure

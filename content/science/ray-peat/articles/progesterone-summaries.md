@@ -1,6 +1,8 @@
 ---
 title: "Progesterone Summaries "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Contents

@@ -1,6 +1,8 @@
 ---
 title: "Molasses"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Blackstrap molasses?

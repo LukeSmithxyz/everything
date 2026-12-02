@@ -4,6 +4,8 @@ title: "On Regimen in Acute Diseases"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 
 1\. Those who composed what are called "The Cnidian Sentences" have described

@@ -1,6 +1,8 @@
 ---
 title: "Natural Estrogens"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 - The fact that an extremely large number of naturally occurring compounds, and

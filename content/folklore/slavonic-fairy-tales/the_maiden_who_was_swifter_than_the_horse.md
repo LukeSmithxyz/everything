@@ -1,5 +1,8 @@
 ---
 title: "The Maiden who was Swifter than the Horse"
+genres:
+  - tales
+  - tales
 ---
  
 

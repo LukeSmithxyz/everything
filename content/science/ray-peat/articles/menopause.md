@@ -1,6 +1,8 @@
 ---
 title: "Menopause and its causes"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 When I was in graduate school at the University of Oregon, everyone in our lab

@@ -3,6 +3,9 @@ title: "The Life of Saint Columba, Abbot, and Apostle of the Northern Picts"
 authors: "Anonymous"
 params:
   humandate: "c. 697-700"
+regions: britain
+genres:
+  - history
 ---
 
 "Iste est qui ante Deum magnos virtutes operatus est, et de

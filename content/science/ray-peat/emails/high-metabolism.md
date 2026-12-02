@@ -1,6 +1,8 @@
 ---
 title: "High Metabolism"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## On high metabolic rate - very high temps and pulse - which is a result of low thyroid

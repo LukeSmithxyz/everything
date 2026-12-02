@@ -1,6 +1,8 @@
 ---
 title: "Sex and Masturbation"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 High estrogen does sometimes cause insatiable sexual interest, partly because it increases adrenal androgens, and partly by inhibiting satisfying orgasms. Too much progesterone can suppress or neutralize the androgens. Thyroid is the best way to regulate the system, keeping libido up, making orgasms satisfying.

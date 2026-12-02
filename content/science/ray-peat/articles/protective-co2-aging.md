@@ -1,6 +1,8 @@
 ---
 title: "Protective CO2 and aging"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 The therapeutic effects of increasing carbon dioxide are being more widely

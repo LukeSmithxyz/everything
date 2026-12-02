@@ -1,6 +1,8 @@
 ---
 title: "Ray Peat Interviews Revisited"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Ten Question Interview July 7, 2012

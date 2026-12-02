@@ -3,6 +3,8 @@ title: "Euthydemus"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Socrates, who is the narrator of the Dialogue.

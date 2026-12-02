@@ -1,5 +1,8 @@
 ---
 title: "The Evil Eye"
+genres:
+  - tales
+  - tales
 ---
  
 

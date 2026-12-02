@@ -1,6 +1,8 @@
 ---
 title: "Reincarnation"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Any thoughts on Ian Stevenson's work? Specifically in relation to reincarnation?

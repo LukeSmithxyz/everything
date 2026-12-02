@@ -3,6 +3,8 @@ title: "On the Gait of Animals"
 authors: "Aristotle"
 params:
   translator: "A. S. L. Farquharson"
+genres:
+  - philosophy
 ---
 
 

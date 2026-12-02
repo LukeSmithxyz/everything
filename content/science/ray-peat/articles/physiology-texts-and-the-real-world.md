@@ -1,6 +1,8 @@
 ---
 title: "Physiology texts and the real world"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

@@ -1,6 +1,8 @@
 ---
 title: "Altitude and Mortality"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

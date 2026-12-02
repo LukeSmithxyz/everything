@@ -1,6 +1,8 @@
 ---
 title: "Hypertension"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Overweight

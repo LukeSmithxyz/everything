@@ -4,6 +4,8 @@ params:
   transdate: "1901"
   translator: "W.G. Collingwood and J. Stefansson"
   oriname: "Kormáks saga"
+genres:
+  - history
 ---
 
 

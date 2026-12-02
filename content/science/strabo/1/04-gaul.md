@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
   order: 4
+genres:
+  - science
 ---
 
 # BOOK IV. GAUL.

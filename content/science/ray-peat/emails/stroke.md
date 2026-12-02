@@ -1,6 +1,8 @@
 ---
 title: "Stroke"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Constipation might have been responsible for the stroke. Progesterone is already being used medically, 'experimentally,' for brain protection and repair, pregnenolone has some of the similar effects, probably not as powerfully, but it's safe in any quantity. Carbon dioxide increase can often restore circulaton to areas that have a vascular spasm; a little baking soda in water sometimes helps that. Sugar sometimes helps with constipation. They should be doing something for the constipation; inflammation is often involved, and aspirin and cascara (emodin) are helpful if the main blockage can be overcome with enemas. Inflamed tissues are hyperosmotic, so enemas with the standard 0.9% saline cause tissue swelling; double or triple osmolar saline is usually helpful.

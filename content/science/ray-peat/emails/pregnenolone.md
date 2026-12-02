@@ -1,6 +1,8 @@
 ---
 title: "Pregnenolone"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Does pregnenolone have to be micronized for it to dissolve in vitamin e?

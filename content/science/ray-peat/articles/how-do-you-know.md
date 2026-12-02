@@ -1,6 +1,8 @@
 ---
 title: "How do you know? Students, patients, and discovery"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 > 'For the real world has inexhaustible splendour, the real life is full of

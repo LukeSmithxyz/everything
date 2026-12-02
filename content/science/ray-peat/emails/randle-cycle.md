@@ -1,6 +1,8 @@
 ---
 title: "Randle Cycle"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Coconut oil protected animals from poison-induced diabetes, yet Randle described the inhibition of glucose oxidation by free fatty acids. I'm trying to reconcile the above two facts; is coconut oil exempt from becoming free fatty acids and competing with glucose in the randle cycle?

@@ -3,6 +3,8 @@ title: "Lesser Hippias"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Eudicus, Socrates, Hippias.

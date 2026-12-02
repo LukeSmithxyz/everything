@@ -1,6 +1,8 @@
 ---
 title: "Resonance"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## LUCA TURINS' TED TALK ON RESONANCE

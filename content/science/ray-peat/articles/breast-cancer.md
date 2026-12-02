@@ -1,6 +1,8 @@
 ---
 title: "Breast Cancer"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Its important to know the realities of cancer in

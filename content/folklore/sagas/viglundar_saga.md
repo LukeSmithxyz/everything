@@ -4,6 +4,8 @@ params:
   transdate: "1901"
   translator: "William Morris and Eiríkr Magnússon"
   oriname: "Víglundar saga"
+genres:
+  - history
 ---
 
 

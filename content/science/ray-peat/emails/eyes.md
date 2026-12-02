@@ -1,6 +1,8 @@
 ---
 title: "Eyes"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Liquid used in eye-exam to dilate the pupils, is that best be avoided?

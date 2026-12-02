@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
   order: 7
+genres:
+  - science
 ---
 
 # BOOK VII. GERMANY.—THE CIMBRI, GETÆ, DACI.—MOUTHS OF THE DANUBE.—THE TAURICA CHERSONESUS, ILLYRICUM, HUNGARY, EPIRUS, DODONA, MACEDONIA, THRACE.—THE HELLESPONT.

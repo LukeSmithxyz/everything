@@ -1,6 +1,8 @@
 ---
 title: "The Great Fish Oil Experiment"
 authors: "Ray Peat"
+genres:
+  - science
 ---
   
 Reading medical journals and following the mass media, it's easy to get the

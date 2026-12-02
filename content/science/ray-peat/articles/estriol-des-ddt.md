@@ -1,6 +1,8 @@
 ---
 title: "Estriol, DES, DDT, etc. "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 A review of the use of estrogens reported in J.A.M.A. (only up to 1987) found nearly 200 different "indications" for its use. (Palmlund, 1996.) Using the conservative language of that journal, such use could be said to constitute wildly irresponsible "empirical" medical practice. More appropriate language could be used.

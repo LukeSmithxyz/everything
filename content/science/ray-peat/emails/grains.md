@@ -1,6 +1,8 @@
 ---
 title: "Grains"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Masa harina (best), white rice or oats, and brown rice. The phytic acid in the oats block absorption of much of the calcium; cooking the oats much longer than usual might improve its nutritional value.

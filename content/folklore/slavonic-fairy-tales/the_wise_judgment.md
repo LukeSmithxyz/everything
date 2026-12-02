@@ -1,5 +1,8 @@
 ---
 title: "The Wise Judgment"
+genres:
+  - tales
+  - tales
 ---
  
 

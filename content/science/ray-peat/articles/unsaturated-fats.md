@@ -1,6 +1,8 @@
 ---
 title: "Unsaturated fatty acids: Nutritionally essential, or toxic? "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 In 1929 George and Mildred Burr published a paper claiming that unsaturated

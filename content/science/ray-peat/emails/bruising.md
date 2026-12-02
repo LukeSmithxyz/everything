@@ -1,6 +1,8 @@
 ---
 title: "Bruising"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Type 1 diabetic

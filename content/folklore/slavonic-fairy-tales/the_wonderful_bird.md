@@ -1,5 +1,8 @@
 ---
 title: "The Wonderful Bird"
+genres:
+  - tales
+  - tales
 ---
  
 

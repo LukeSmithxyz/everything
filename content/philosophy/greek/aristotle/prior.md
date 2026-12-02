@@ -3,6 +3,8 @@ title: "Prior Analytics"
 authors: "Aristotle"
 params:
   translator: "A. J. Jenkinson"
+genres:
+  - philosophy
 ---
 
 

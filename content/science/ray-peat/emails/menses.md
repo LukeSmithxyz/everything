@@ -1,6 +1,8 @@
 ---
 title: "Menses"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Cramps

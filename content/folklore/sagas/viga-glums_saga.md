@@ -4,6 +4,8 @@ params:
   transdate: "1866"
   translator: "Edmund Head"
   oriname: "Víga-Glúms saga"
+genres:
+  - history
 ---
 
 

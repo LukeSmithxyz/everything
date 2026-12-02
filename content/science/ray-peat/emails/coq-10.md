@@ -1,6 +1,8 @@
 ---
 title: "CoQ10"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I think it's safe.

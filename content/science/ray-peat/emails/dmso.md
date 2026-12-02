@@ -1,6 +1,8 @@
 ---
 title: "DMSO"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I got interested in it in 1965, after reading about Stanley Jacob's ideas, and experimented with it occasionally over the next several years. I was interested in its effects on cell water, stabilizing it in a way that reduces some kinds of inflammation. It seems to accelerate some enzyme reactions. I later started to think about its own chemical properties, rather than thinking of it as just a solvent. It isn't stable in the presence of water, and the odor seems to indicate the degree of its decomposition. It occasionally helps slightly with joint pain, but it can cause intense skin reactions, rashes; I think some of its effects depend on the breakdown products. People often forget that it has an intrinsic oxidative effect when they are thinking of it as just a solvent, to transport drugs. I saw a product sold as eye drops, consisting of vitamin C and glutathione in DMSO. Each of those reductants, in the presence of DMSO, immediately breaks down into other substances, and the composition changes continually over a long period. There has been very little investigation of the actual composition of solutions of DMSO with other substances. At least some of the mixtures will produce sulfite and metabisulfite, which are very allergenic for some people. 

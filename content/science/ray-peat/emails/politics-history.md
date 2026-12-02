@@ -1,6 +1,8 @@
 ---
 title: "Politics, History"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Polititcal power and deception

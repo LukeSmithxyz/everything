@@ -1,6 +1,8 @@
 ---
 title: "Receptors"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Alternative to 'receptors'

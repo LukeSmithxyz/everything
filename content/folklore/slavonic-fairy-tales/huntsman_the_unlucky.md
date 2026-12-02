@@ -1,5 +1,8 @@
 ---
 title: "Huntsman the Unlucky"
+genres:
+  - tales
+  - tales
 ---
  
 

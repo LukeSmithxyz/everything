@@ -1,6 +1,8 @@
 ---
 title: "Chocolate"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## ALKALIZED COCOA

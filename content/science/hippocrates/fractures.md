@@ -4,6 +4,8 @@ title: "On Fractures"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 
 1\. In treating fractures and dislocations, the physician must make the

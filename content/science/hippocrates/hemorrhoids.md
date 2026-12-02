@@ -4,6 +4,8 @@ title: "On Hemorrhoids"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 
 # Part I

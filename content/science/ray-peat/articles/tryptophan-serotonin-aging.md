@@ -1,6 +1,8 @@
 ---
 title: "Tryptophan, serotonin, and aging"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Beginning with the industrial production of glutamic acid (sold as MSG,

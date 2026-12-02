@@ -1,6 +1,8 @@
 ---
 title: "Contraception"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Chemical free or safe enough to use?

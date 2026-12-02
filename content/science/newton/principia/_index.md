@@ -6,4 +6,6 @@ params:
   dt: 1729
   da: 1687
 regions: britain
+genres:
+  - science
 ---

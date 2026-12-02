@@ -1,5 +1,8 @@
 ---
 title: "Lidushka and the Water Demon's Wife"
+genres:
+  - tales
+  - tales
 ---
  
 

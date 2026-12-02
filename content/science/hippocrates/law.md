@@ -4,6 +4,8 @@ title: "The Law"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 
 MEDICINE is of all the Arts the most noble; but, owing to the ignorance of

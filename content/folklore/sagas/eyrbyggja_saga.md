@@ -4,6 +4,8 @@ params:
   transdate: "1892"
   translator: "William Morris &amp; Eirikr Magnusson"
   oriname: "Eyrbyggja saga"
+genres:
+  - history
 ---
 
 # Chapter 1 - Herein Is Told How Ketil Flatneb Fares To West-Over-Sea.

@@ -1,6 +1,8 @@
 ---
 title: "Genes, Carbon Dioxide and Adaptation"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 > 'Over the oxygen supply of the body carbon dioxide spreads its protecting wings.'

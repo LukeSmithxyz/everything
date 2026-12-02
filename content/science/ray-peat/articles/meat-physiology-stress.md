@@ -1,6 +1,8 @@
 ---
 title: "Meat physiology, stress, and degenerative physiology"
 authors: "Ray Peat"
+genres:
+  - science
 ---
   
 The US Department of Agriculture claims that the Pure Food and Drugs Act of

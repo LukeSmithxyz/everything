@@ -1,6 +1,8 @@
 ---
 title: "CO2"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Bag breathing

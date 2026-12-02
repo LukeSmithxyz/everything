@@ -1,6 +1,8 @@
 ---
 title: "Can art instruct science? William Blake as biological visionary"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

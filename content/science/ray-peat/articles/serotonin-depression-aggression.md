@@ -1,6 +1,8 @@
 ---
 title: "Serotonin, depression, and aggression: The problem of brain energy"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Extremely serious mistakes about the nature of the solar system didn't matter

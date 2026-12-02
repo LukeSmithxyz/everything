@@ -1,6 +1,8 @@
 ---
 title: "LSD"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 The small doses, like coffee, help to optimize normal processes. Giant doses of either will deplete energy stores. Sugar, salt, milk, gelatin, juice, etc., help to restore the reserves.

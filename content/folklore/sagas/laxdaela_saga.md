@@ -6,6 +6,8 @@ params:
   oriname: "Laxdæla saga"
   def: 1031
   des: 850
+genres:
+  - history
 ---
 
 

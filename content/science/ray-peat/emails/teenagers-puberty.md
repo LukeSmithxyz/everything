@@ -1,6 +1,8 @@
 ---
 title: "Teenagers & Puberty"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Around puberty the changing hormones, especially momentarily high estrogen in boys, can cause some obsessive episodes, and I suppose stress could be involved with early high testosterone production. A few small supplementations with thyroid or pregnenolone might reduce the stress and extend his growing years, but he could judge by whether it made him feel better. Lots of milk and fruit are appropriate in the teens, with eggs, seafoods, and meats according to appetite.

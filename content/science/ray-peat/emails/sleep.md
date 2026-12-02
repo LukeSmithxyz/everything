@@ -1,6 +1,8 @@
 ---
 title: "Sleep"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## SLEEP APNEA

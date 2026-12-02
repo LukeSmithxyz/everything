@@ -1,6 +1,8 @@
 ---
 title: "Strontium"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## EGGSHELL HIGH IN STRONTIUM

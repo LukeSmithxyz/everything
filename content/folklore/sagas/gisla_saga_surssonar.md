@@ -6,6 +6,8 @@ params:
   oriname: "Gísla saga Súrssonar"
   des: 860
   def: 980
+genres:
+  - history
 ---
 
 

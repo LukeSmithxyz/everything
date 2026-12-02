@@ -3,6 +3,8 @@ title: "On Dreams"
 authors: "Aristotle"
 params:
   translator: "J. I. Beare"
+genres:
+  - philosophy
 ---
 
 

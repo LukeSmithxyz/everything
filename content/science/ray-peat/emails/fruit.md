@@ -1,6 +1,8 @@
 ---
 title: "Fruit"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Bananas and jack-fruit are strong allergens, possibly because of their cultivation methods. Mangos, apples, and pears are allergenic to some people. Poorly ripened fruits of all sorts should be avoided.

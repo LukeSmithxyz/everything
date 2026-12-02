@@ -3,6 +3,8 @@ title: "Laws"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: An Athenian Stranger, Cleinias (a Cretan),

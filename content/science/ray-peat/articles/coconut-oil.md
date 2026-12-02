@@ -1,6 +1,8 @@
 ---
 title: "Coconut Oil"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I have already discussed the many toxic effects of the unsaturated oils, and I

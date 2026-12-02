@@ -1,6 +1,8 @@
 ---
 title: "Diet"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Orange juice and other sweet fruits (with very little starch) would be best. The muscle meats and starches don't provide a good balance of minerals and amino acids (high in phosphate, tryptophan, and cysteine, for example). Shellfish provide trace minerals that are often lacking from other foods. Mercury content is high in the big (old) fish, but not in the small shellfish or small fish such as cod and sole. You are probably deficient in calcium, so gradually adding cheese, eggs, and milk could be helpful.

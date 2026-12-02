@@ -1,5 +1,8 @@
 ---
 title: "The Plague and the Peasant"
+genres:
+  - tales
+  - tales
 ---
  
 

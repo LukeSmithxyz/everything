@@ -1,6 +1,8 @@
 ---
 title: "Adaptive substance, creative regeneration: Mainstream science, repression, and creativity"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## NOTES

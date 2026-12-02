@@ -1,6 +1,8 @@
 ---
 title: "Kidney and Gallblader Stones"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Nanobacteria and mycoplasma: what do you think of these as causes of disease such as stones?

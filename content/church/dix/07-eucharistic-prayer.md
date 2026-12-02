@@ -5,6 +5,9 @@ params:
   da: 1945
   order: 7
 worktitle: The Shape of the Liturgy
+genres:
+  - history
+  - poetry
 ---
 
 

@@ -1,5 +1,8 @@
 ---
 title: "The Plague"
+genres:
+  - tales
+  - tales
 ---
  
 

@@ -1,6 +1,8 @@
 ---
 title: "Multiple Sclerosis"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Why does the Swank diet work so well for MS sufferers?

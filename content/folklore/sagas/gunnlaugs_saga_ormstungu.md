@@ -4,6 +4,8 @@ params:
   transdate: "1901"
   translator: "William Morris &amp; Eirikr Magnusson"
   oriname: "Gunnlaugs saga ormstungu"
+genres:
+  - history
 ---
 
 

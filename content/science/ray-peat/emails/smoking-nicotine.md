@@ -1,6 +1,8 @@
 ---
 title: "Smoking / Nicotine"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Snus

@@ -1,6 +1,8 @@
 ---
 title: "Radiation"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## AIRPLANES & RADIATION

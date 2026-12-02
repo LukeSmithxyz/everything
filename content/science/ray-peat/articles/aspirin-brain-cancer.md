@@ -1,6 +1,8 @@
 ---
 title: "Aspirin, brain, and cancer"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

@@ -1,6 +1,8 @@
 ---
 title: "Prolactin"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 What would your doctors think about letting you try an antiserotonin drug, like lisuride or ondansetron or bromocriptine, now that your prolactin was measured so high? I think the prolactin should be around 9 to 12.

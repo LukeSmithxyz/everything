@@ -1,6 +1,8 @@
 ---
 title: "Altitude"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 High altitudes are usually sunny.

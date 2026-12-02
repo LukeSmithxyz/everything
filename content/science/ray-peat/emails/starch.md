@@ -1,6 +1,8 @@
 ---
 title: "Starch"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Potatoes

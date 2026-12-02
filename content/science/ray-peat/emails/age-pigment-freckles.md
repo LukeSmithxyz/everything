@@ -1,6 +1,8 @@
 ---
 title: "Age Pigment (Lipofuscin), Freckles"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Opinion on Centrophenoxine/Meclofenoxate, piracetam or DMAE, for lipofuscin removal? The former particularly seems to have interesting effects on neurotransmitters in the brain.

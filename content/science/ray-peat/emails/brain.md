@@ -1,6 +1,8 @@
 ---
 title: "Brain"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Large Brain

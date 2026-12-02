@@ -1,6 +1,8 @@
 ---
 title: "Sugar issues"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Since the first doctor noticed, hundreds of years ago, that the urine of a

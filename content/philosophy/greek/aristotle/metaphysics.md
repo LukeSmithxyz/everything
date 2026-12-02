@@ -3,6 +3,8 @@ title: "Metaphysics"
 authors: "Aristotle"
 params:
   translator: "W. D. Ross"
+genres:
+  - philosophy
 ---
 
 

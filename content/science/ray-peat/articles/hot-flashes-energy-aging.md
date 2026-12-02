@@ -1,6 +1,8 @@
 ---
 title: "Hot flashes, energy, and aging"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Around the time that menstruation and fertility are ending, certain

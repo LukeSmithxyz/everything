@@ -1,6 +1,8 @@
 ---
 title: "Light"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Incandescent bulbs have a continuous spectrum, luminous gases have intermittently distributed wavelengths. Orange and red are the metabolically most important wavelengths. I don't think the far infrared does anything special, besides heat. Ordinary incandescent bulbs have a slightly orange color compared to sunlight, and the bulbs I have mentioned are just slightly warmer in color, with very little blue, and more red. Ordinary incandescent bulbs are good, if there are enough of them, directed toward your skin.

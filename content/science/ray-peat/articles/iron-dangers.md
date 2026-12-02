@@ -1,6 +1,8 @@
 ---
 title: "Iron's Dangers"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 **Q: You believe iron is a deadly substance. Why?**  

@@ -1,6 +1,8 @@
 ---
 title: "Inflammation"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Isn't inflammation some kind of homeostatic defensive reaction? What would be the meaning of trying to inhibit this process?

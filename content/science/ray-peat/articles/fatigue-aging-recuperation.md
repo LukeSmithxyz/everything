@@ -1,6 +1,8 @@
 ---
 title: "Fatigue, aging, and recuperation"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS  

@@ -4,6 +4,8 @@ title: "On the Surgery"
 params:
   dt: 1849
   translator: "Francis Adams"
+genres:
+  - science
 ---
 
 It is the business of the physician to know, in the first place, things similar

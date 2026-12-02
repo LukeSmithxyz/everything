@@ -1,6 +1,8 @@
 ---
 title: "Phosphate, activation, and aging"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Recent publications are showing that excess phosphate can increase

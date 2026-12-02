@@ -1,6 +1,8 @@
 ---
 title: "Lungs"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Pneumonia returns periodically

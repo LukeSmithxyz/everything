@@ -1,6 +1,8 @@
 ---
 title: "The problem of Alzheimer's disease as a clue to immortality - Part 2"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## V. HORMONE IMBALANCE, LEADING TO FAILURE OF PROTECTIVE INHIBITION AND ALZHEIMER'S DISEASE

@@ -4,6 +4,8 @@ params:
   translator: "William Morris and Eiríkr Magnússon"
   transdate: "1891"
   oriname: "Bandamanna saga"
+genres:
+  - history
 ---
 
 

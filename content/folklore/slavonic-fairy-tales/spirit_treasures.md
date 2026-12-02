@@ -1,5 +1,8 @@
 ---
 title: "Spirit Treasures"
+genres:
+  - tales
+  - tales
 ---
  
 

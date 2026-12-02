@@ -1,6 +1,8 @@
 ---
 title: "Prostate Cancer"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## NOTES

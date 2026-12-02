@@ -1,6 +1,8 @@
 ---
 title: "Bowel Movements"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Number of bowel movements increased since chewing gum

@@ -1,5 +1,8 @@
 ---
 title: "The Plague-Omen"
+genres:
+  - tales
+  - tales
 ---
  
 

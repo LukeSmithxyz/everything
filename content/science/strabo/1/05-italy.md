@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "H. C. Hamilton"
   order: 5
+genres:
+  - science
 ---
 
 # BOOK V. ITALY.

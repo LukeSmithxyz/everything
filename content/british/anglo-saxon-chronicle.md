@@ -3,6 +3,9 @@ title: "The Anglo-Saxon Chronicle"
 params:
   des: -55
   def: 1154
+regions: britain
+genres:
+  - history
 ---
 
 

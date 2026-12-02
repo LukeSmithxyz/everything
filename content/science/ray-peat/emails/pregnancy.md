@@ -1,6 +1,8 @@
 ---
 title: "Pregnancy"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Should any of these be avoided during pregnancy: Cynoplus, pregnenolone, vitamin K, topical vitamin D and A, niacinamide, vitamin B1 and B5, Progest E, coffee with milk and sugar?

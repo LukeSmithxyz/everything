@@ -1,6 +1,8 @@
 ---
 title: "Antibiotics"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 No, I just do it occasionally.

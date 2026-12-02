@@ -1,6 +1,8 @@
 ---
 title: "Autonomic systems "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 _Historically, functions such as reason, emotion, and instinct were associated

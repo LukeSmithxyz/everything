@@ -1,6 +1,8 @@
 ---
 title: "Cataracts: water, energy, light, and aging"
 authors: "Ray Peat"
+genres:
+  - science
 ---
   
 Because of the baby boom population bulge, the market for cataract surgery and

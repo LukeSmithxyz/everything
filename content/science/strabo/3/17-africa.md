@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "W. Fanconer"
   order: 17
+genres:
+  - science
 ---
 
 # SUMMARY.

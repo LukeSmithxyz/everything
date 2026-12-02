@@ -8,4 +8,7 @@ params:
   order: 5
 authors: "The Venerable Bede"
 shownums: true
+regions: britain
+genres:
+  - history
 ---

@@ -1,5 +1,8 @@
 ---
 title: "Carried Away by the Wind"
+genres:
+  - tales
+  - tales
 ---
  
 

@@ -1,6 +1,8 @@
 ---
 title: "Antiserotonin Drugs"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Cyproheptadine

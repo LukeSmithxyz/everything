@@ -1,6 +1,8 @@
 ---
 title: "MULTIPLE SCLEROSIS AND OTHER HORMONE-RELATED BRAIN SYNDROMES (1993)"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Since I am trying to discuss a complex matter in a single article, I have

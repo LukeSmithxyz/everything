@@ -3,6 +3,8 @@ title: "On the Parts of Animals"
 authors: "Aristotle"
 params:
   translator: "William Ogle"
+genres:
+  - philosophy
 ---
 
 

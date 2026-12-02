@@ -4,6 +4,8 @@ params:
   translator: "J. Sephton"
   transdate: 1880
   oriname: "Eiríks saga rauða"
+genres:
+  - history
 ---
 
 

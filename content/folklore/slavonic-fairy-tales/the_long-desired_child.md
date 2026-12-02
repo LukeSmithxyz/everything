@@ -1,5 +1,8 @@
 ---
 title: "The Long-desired Child"
+genres:
+  - tales
+  - tales
 ---
  
 

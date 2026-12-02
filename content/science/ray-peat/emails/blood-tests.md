@@ -1,6 +1,8 @@
 ---
 title: "Blood Tests"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 I don't think saliva hormone tests are reliable. They are a convenient way to see whether the changes of cortisol during the day follow the normal pattern, but for judging its adequacy in an absolute sense I wouldn't pay any attention to them, since the saliva is subject to many influences that don't have much to do with the blood and other fluids. The hormones in the urine are mostly glucuronidated or sulfated, and so represent liver metabolism more than hormonal effects. Total cortisol is good. Some articles below discuss the problems with the 'free hormone' hypothesis.

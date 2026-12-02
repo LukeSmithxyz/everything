@@ -1,6 +1,8 @@
 ---
 title: "Mitonchondria and mortality: Diet, exercise, and medicine, damaging or repairing respiratory metabolism"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## MAIN IDEAS AND CONTEXTS

@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "W. Fanconer"
   order: 13
+genres:
+  - science
 ---
 
 # BOOK XIII. ASIA.

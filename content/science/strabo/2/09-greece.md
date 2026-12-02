@@ -5,6 +5,8 @@ authors: "Strabo"
 params:
   translator: "W. Fanconer"
   order: 9
+genres:
+  - science
 ---
 
 # BOOK IX.[^CAS. 390]

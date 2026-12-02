@@ -1,6 +1,8 @@
 ---
 title: "Testosterone"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## TESTOSTERONE SUPPLEMENTATION

@@ -1,6 +1,8 @@
 ---
 title: "Cancer"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Genetic Dogma

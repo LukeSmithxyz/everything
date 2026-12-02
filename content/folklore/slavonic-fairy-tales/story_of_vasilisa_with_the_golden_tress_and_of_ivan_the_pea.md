@@ -1,5 +1,8 @@
 ---
 title: "Story of Vasilisa with the Golden Tress, and of Ivan the Pea"
+genres:
+  - tales
+  - tales
 ---
  
 

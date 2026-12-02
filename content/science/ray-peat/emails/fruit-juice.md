@@ -1,6 +1,8 @@
 ---
 title: "Fruit Juice"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 A few other juices [other than orange juice] are good, for example watermelon. Some fruits contain things that affect the hormones.

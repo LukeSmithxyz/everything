@@ -1,6 +1,8 @@
 ---
 title: "Autoimmune Diseases"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Do high level of Thyroglobulin Antibodies and Thyroid Peroxidase (TPO) Antibodies show autoimmune thyroditis?

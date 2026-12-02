@@ -3,6 +3,8 @@ title: "Physics"
 authors: "Aristotle"
 params:
   translator: "R. P. Hardie and R. K. Gaye"
+genres:
+  - philosophy
 ---
 
 

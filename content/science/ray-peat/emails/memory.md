@@ -1,6 +1,8 @@
 ---
 title: "Memory"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## PHYSIOLOGY

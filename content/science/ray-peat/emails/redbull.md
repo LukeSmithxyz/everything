@@ -1,6 +1,8 @@
 ---
 title: "Redbull"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 No, I haven't tried it.

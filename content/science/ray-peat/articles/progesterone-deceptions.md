@@ -1,6 +1,8 @@
 ---
 title: "The Progesterone Deceptions "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 In the 1930s, it was demonstrated that estrogen, even in small doses, produced

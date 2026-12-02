@@ -1,6 +1,8 @@
 ---
 title: "Forskolin"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## For increase in cAMP levels and weight loss

@@ -1,6 +1,8 @@
 ---
 title: "Cooking"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Plant enzymes aren't much help after they are eaten. Slow cooking is the worst for oxidizing cholesterol, quick cooking is safer.

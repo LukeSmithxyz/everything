@@ -7,4 +7,6 @@ params:
   daf: -34
   translator: "John Conington"
   dt: 1874
+genres:
+  - poetry
 ---

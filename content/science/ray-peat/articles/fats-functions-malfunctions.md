@@ -1,6 +1,8 @@
 ---
 title: "Fats, functions & malfunctions"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

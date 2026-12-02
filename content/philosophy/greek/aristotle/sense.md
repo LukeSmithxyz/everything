@@ -3,6 +3,8 @@ title: "On Sense and the Sensible"
 authors: "Aristotle"
 params:
   translator: "J. I. Beare"
+genres:
+  - philosophy
 ---
 
 

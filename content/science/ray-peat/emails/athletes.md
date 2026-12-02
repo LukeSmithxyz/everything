@@ -1,6 +1,8 @@
 ---
 title: "Athletes"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Do you think all athletes should supplement thyroid?

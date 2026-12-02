@@ -3,6 +3,8 @@ title: "Gorgias"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Callicles, Socrates, Chaerephon, Gorgias,

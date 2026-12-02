@@ -1,6 +1,8 @@
 ---
 title: "Hair"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Thyroid makes the hair strong, a high metabolic rate can create a static field that helps it to stand up.

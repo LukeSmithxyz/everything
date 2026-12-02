@@ -1,6 +1,8 @@
 ---
 title: "Protein Powders"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Whey?

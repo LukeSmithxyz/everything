@@ -1,6 +1,8 @@
 ---
 title: "Iodine"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 Lugol's solution is sometimes helpful for an inflammation, but it's risky when there might be a thyroid problem.

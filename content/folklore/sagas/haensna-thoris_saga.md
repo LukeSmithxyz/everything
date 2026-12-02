@@ -4,6 +4,8 @@ params:
   transdate: "2002"
   translator: "Eric V. Youngquist"
   oriname: "Hænsna-Þóris saga"
+genres:
+  - history
 ---
 
 

@@ -1,6 +1,8 @@
 ---
 title: "Food Additives"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Citric Acid

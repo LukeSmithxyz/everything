@@ -7,4 +7,6 @@ params:
   translator: "John Conington"
   dt: 1874
   poem: 1
+genres:
+  - poetry
 ---

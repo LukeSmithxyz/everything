@@ -1,6 +1,8 @@
 ---
 title: "Coconut"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Coconut meat

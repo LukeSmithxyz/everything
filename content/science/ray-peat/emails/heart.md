@@ -1,6 +1,8 @@
 ---
 title: "Heart"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Atrial fibrillation

@@ -1,6 +1,8 @@
 ---
 title: "Gelatin, stress, longevity  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

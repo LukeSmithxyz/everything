@@ -3,6 +3,8 @@ title: "Statesman"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Theodorus, Socrates, The Eleatic Stranger, The

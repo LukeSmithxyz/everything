@@ -1,6 +1,8 @@
 ---
 title: "Fats and degeneration  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

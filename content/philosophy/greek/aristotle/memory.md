@@ -3,6 +3,8 @@ title: "On Memory and Reminiscence"
 authors: "Aristotle"
 params:
   translator: "J. I. Beare"
+genres:
+  - philosophy
 ---
 
 

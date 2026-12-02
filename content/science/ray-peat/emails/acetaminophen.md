@@ -1,6 +1,8 @@
 ---
 title: "Acetaminophen"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Reaction to Excedrin

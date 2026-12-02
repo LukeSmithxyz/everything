@@ -4,6 +4,8 @@ params:
   transdate: "1892"
   translator: "William Morris and Eiríkr Magnússon"
   oriname: "Heiðarvíga saga"
+genres:
+  - history
 ---
 
 

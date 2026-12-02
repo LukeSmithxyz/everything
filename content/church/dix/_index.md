@@ -6,4 +6,7 @@ params:
   da: 1946
 shownums: true
 regions: britain
+genres:
+  - history
+  - poetry
 ---

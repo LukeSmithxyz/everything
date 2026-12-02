@@ -3,6 +3,8 @@ title: "Symposium"
 authors: "Plato"
 params:
   translator: "Benjamin Jowett"
+genres:
+  - philosophy
 ---
 
 PERSONS OF THE DIALOGUE: Apollodorus, who repeats to his companion

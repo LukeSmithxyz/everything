@@ -3,6 +3,8 @@ title: "On Sophistical Refutations"
 authors: "Aristotle"
 params:
   translator: "W. A. Pickard-Cambridge"
+genres:
+  - philosophy
 ---
 
 

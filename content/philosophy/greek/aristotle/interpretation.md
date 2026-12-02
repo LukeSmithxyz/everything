@@ -3,6 +3,8 @@ title: "On Interpretation"
 authors: "Aristotle"
 params:
   translator: "E. M. Edghill"
+genres:
+  - philosophy
 ---
 
 

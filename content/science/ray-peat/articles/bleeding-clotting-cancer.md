@@ -1,6 +1,8 @@
 ---
 title: "Bleeding, clotting, cancer  "
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## CRITICAL POINTS

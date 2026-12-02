@@ -1,6 +1,8 @@
 ---
 title: "Pets"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Giving aspirin (10 mg/day) to cat for motility problems

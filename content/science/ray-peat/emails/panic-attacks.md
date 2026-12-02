@@ -1,6 +1,8 @@
 ---
 title: "Panic Attacks"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Are panic attacks mainly a manifestation of hormonal imbalance, excessive stress hormones?

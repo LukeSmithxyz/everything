@@ -6,4 +6,6 @@ params:
   translator: "Stephen MacKenna"
   order: 4
   dt: 1924
+genres:
+  - philosophy
 ---

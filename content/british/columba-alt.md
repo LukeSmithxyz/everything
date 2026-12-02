@@ -4,6 +4,9 @@ authors: "F. A. Forbes"
 params:
   des: 521
   def: 597
+regions: britain
+genres:
+  - history
 ---
 
 "The Kingdom of Heaven, O man, requireth no other price than thyself:

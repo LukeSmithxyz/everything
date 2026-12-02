@@ -1,6 +1,8 @@
 ---
 title: "Epilepsy and Progesterone"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 The length of the life-span, and of the period of youth or immaturity, is

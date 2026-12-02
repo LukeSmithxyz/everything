@@ -1,6 +1,8 @@
 ---
 title: "Study"
 authors: "Ray Peat"
+genres:
+  - science
 ---
 
 ## Good biology books

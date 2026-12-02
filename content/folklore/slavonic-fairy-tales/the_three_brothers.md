@@ -1,5 +1,8 @@
 ---
 title: "The Three Brothers"
+genres:
+  - tales
+  - tales
 ---
  
 
