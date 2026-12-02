@@ -50,7 +50,7 @@ h3 {
 	font-size: normal ;
 }
 
-.author,.authorshipdate {
+header .author,.authorshipdate {
 	display: block ;
 }
 

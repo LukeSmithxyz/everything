@@ -4,10 +4,10 @@
 
 if [ -d "$3" ]; then
 	case "$1" in
-		tags)
+		tags|regions|genres)
 
 			tags="\"$(echo $2 | sed "s|,|\",\"|g")\""
-			find "$3" -type f -iname '*.md' -exec yq-go -i -f process ".tags += [$tags]" {} \;
+			find "$3" -type f -iname '*.md' -exec yq-go -i -f process ".$1 += [$tags]" {} \;
 			;;
 		*)
 			find "$3" -type f -iname '*.md' -exec yq-go -i -f process ".$1 = \"$2\"" {} \;
@@ -16,7 +16,7 @@ if [ -d "$3" ]; then
 
 else
 	case "$1" in
-		tags|regions)
+		tags|regions|genres)
 
 			tags="\"$(echo $2 | sed "s|,|\",\"|g")\""
 			yq-go -i -f process ".$1 += [$tags]" "$3"

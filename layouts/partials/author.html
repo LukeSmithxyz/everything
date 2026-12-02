@@ -1,9 +1,24 @@
-{{ $allauthors := index .Site.Data.authors }}
-{{ range .Param "authors" }}
+<!-- This partial can take two dict arguments "data" for the Page data and "includedate" if you  desire to include the author's years of life. -->
+{{ $allauthors := index .data.Site.Data.authors }}
+
+{{ $includedate := index .includedate }}
+
+{{ $gen := index .gen }}
+
+{{ $by := index .by }}
+
+{{ range .data.Param "authors" }}
+
+<!-- TODO fix this, and add AND -->
+{{ with $by }} by {{ end }}
+
 {{ $authordata := index $allauthors ( . | default "default" ) }}
 <span class="author">
+<a href="/authors/{{ . | default "default" }}">
 	{{ if index $authordata "saint" }}St. {{ end }}
-	{{ index $authordata "name" }}
-	{{ partial "daterange.html" (dict "start" ( index $authordata "birth" ) "end" ( index $authordata "death" ) "before" "(" "after" ")" ) }}
+	{{ index $authordata "name" }}</a>
+	{{ if $includedate }}
+	{{ partial "daterange.html" (dict "start" ( index $authordata "birth" ) "end" ( index $authordata "death" ) "parens" true ) }}
+	{{ end }}
 </span>
 {{ end }}

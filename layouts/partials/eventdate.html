@@ -1,5 +1,5 @@
-{{- with .Param "de" }}<span class="eventdate">{{ if lt . 0 }}{{ math.Abs . }} B.C.{{else}}{{ . }} A.D.{{ end }}</span>{{- end -}}
+{{ with .Param "de" }}<span class="eventdate">{{ if lt . 0 }}{{ math.Abs . }} B.C.{{else}}{{ . }} A.D.{{ end }}</span>{{- end -}}
 {{- if not ( eq .Params.des .Params.def false ) -}}
-<span class="eventdate">{{- partial "daterange.html" (dict "start" .Params.des "end" .Params.def ) -}}
+<span class="eventdate">{{- partial "daterange.html" (dict "start" .Params.des "end" .Params.def "parens" true ) -}}
 </span>
 {{- end -}}
