@@ -1,0 +1,16 @@
+{{ define "title" -}}
+{{ .Title | title }}
+{{- end }}
+{{ define "main" -}}
+{{ .Content }}
+<ul>
+{{ range $x, $y := site.Taxonomies.regions }}
+<li>
+<a href="/regions/{{ $x }}">
+	{{ replace ( title $x ) "-" " " }}
+</a>
+<span class=docnum>(📁 {{ $y.Len }})</span>
+</li>
+{{ end }}
+</ul>
+{{ end }}

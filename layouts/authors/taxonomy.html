@@ -3,7 +3,7 @@
 {{- end }}
 {{ define "main" -}}
 {{ .Content }}
-{{ $authorlist := hugo.Data.authors }}
+{{ $data := hugo.Data.authors }}
 <ul id=articlelist>
 {{ $sort := .Params.sort }}
 {{ if not .Params.sort }}{{ $sort = "order" }}{{ end }}
@@ -16,7 +16,6 @@
 		{{ .Title }}
 		</a>
 
-		{{ $data := hugo.Data.authors }}
 		{{ $birth := index $data .Title "birth" }}
 		{{ $death := index $data .Title "death" }}
 

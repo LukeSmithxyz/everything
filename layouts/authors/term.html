@@ -8,6 +8,7 @@
 {{ if not .Params.sort }}{{ $sort = "order" }}{{ end }}
 {{ $pages := .Pages }}
 {{- range $pages.ByParam $sort }}
+
 {{ if not ( in $pages .Parent ) }}
 <li>
 	{{- if .Parent.Params.shownums }}{{ .Params.order }} &ndash; {{ end -}}
@@ -15,9 +16,11 @@
 		{{ .Title }}
 		</a>
 	{{ partial "eventdate.html" . -}}
+	{{ with .RegularPagesRecursive.Len }} <span class="docnum">({{ . }} 📁)</span>{{ end }}
 
 	{{ if and ( .IsPage ) ( in .Params.genres "tales" ) }}<span class="readtime">({{ .ReadingTime }} min. read)</span>{{ end }}
 	{{ if or ( isset .Params "des" ) ( isset .Params "de" ) ( isset .Params "def" ) }}
+
 	{{ end }}
 </li>
 {{- end }}

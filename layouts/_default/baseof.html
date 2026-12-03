@@ -79,10 +79,52 @@
 </ul>
 </nav>
 {{- end }}
-<article>
+<article{{- if not .IsPage }} class="article-on-a-list-page"{{ end -}}>
+	{{ if .Param "img" }}
+
+
+	<figure class="mainimg">
+	<a href="
+	{{- if .Param "imglink" -}}
+	{{ .Param "imglink" }}
+	{{ else }}
+	{{ .Param "img" }}
+	{{- end -}}
+
+		">
+		<img src="{{ .Params.img }}"></a>
+	{{ with .Param "imgdesc" }}
+	<figcaption>
+	{{ . }}
+	</figcaption>
+	{{ end }}
+	</figure>
+
+	{{ end }}
 {{ block "main" . -}}
 {{- .Content -}}
 {{ end -}}
+{{ if .IsHome }}
+
+<h1>Browse by Author</h1>
+
+<span class="authorfront"><a href="/authors/">All Authors.</a></span>
+
+<h1>Browse by Region</h1>
+
+
+<ul>
+{{ range $x, $y := site.Taxonomies.regions }}
+<li>
+<a href="/regions/{{ $x }}">
+	{{ replace ( title $x ) "-" " " }}
+</a>
+<span class="docnum">(📁 {{ $y.Len }})</span>
+</li>
+{{ end }}
+</ul>
+
+{{ end }}
 </article>
 </main>
 {{ block "footer" . -}}

@@ -30,7 +30,7 @@ header h1 {
 	margin: 0 ;
 }
 
-#articlelist {
+.article-on-a-list-page {
 	font-size: large ;
 	max-width: 600px ;
 	margin: auto ;
@@ -198,4 +198,23 @@ aside {
 }
 .eventdate {
 	color: gray ;
+}
+
+.mainimg {
+	max-width: 500px ;
+	margin: auto ;
+}
+
+figcaption {
+	color: gray ;
+	font-style: italic ;
+	text-align: center ;
+}
+
+.authorfront {
+	padding: .5em ;
+	font-size: xx-large ;
+	font-weight: bold ;
+	display: block ;
+	text-align: center ;
 }
