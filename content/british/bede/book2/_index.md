@@ -7,7 +7,7 @@ params:
   des: 604
   def: 633
 authors:
-  - "The Venerable Bede"
+  - "St. Bede the Venerable"
 shownums: true
 genres:
   - history

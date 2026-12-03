@@ -7,7 +7,7 @@ params:
   def: 731
   order: 5
 authors:
-  - "The Venerable Bede"
+  - "St. Bede the Venerable"
 shownums: true
 genres:
   - history

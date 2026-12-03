@@ -5,7 +5,7 @@ params:
   des: -55
   def: 731
 authors:
-  - "The Venerable Bede"
+  - "St. Bede the Venerable"
 genres:
   - history
 regions:
