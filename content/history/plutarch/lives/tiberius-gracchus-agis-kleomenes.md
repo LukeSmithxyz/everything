@@ -1,6 +1,7 @@
 ---
 title: "Tiberius and Caius Gracchus with Agis and Kleomenes"
-authors: "Plutarch"
+authors:
+  - "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 55

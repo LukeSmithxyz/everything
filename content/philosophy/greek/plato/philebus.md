@@ -1,6 +1,7 @@
 ---
 title: "Philebus"
-authors: "Plato"
+authors:
+  - "Plato"
 params:
   translator: "Benjamin Jowett"
 genres:

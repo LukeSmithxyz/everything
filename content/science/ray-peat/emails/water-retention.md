@@ -1,6 +1,7 @@
 ---
 title: "Water Retention"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

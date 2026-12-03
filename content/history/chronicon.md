@@ -1,6 +1,7 @@
 ---
 title: "Chronicon"
-authors: "St. Isidore of Seville"
+authors:
+  - "St. Isidore of Seville"
 params:
   translator: "Kenneth B. Wolf"
   da: 616

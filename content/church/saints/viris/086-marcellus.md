@@ -1,7 +1,8 @@
 ---
 title: "Marcellus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 86
   da: 492

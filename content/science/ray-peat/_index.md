@@ -1,5 +1,6 @@
 ---
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 title: "Ray Peat"
 genres:
   - science

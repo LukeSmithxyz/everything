@@ -1,5 +1,6 @@
 ---
-authors: "Herodotus"
+authors:
+  - "Herodotus"
 title: "Histories"
 params:
   da: -440

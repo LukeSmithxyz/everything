@@ -1,7 +1,8 @@
 ---
 title: "Geminus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 64
   da: 492

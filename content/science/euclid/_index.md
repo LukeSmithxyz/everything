@@ -1,5 +1,6 @@
 ---
-authors: "Euclid"
+authors:
+  - "Euclid"
 title: "Elements"
 params:
   da: -300

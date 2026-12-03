@@ -1,6 +1,7 @@
 ---
 title: "Food Additives"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

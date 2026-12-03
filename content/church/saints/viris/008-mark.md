@@ -1,7 +1,8 @@
 ---
 title: "Mark, the evangelist"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 8
   da: 492

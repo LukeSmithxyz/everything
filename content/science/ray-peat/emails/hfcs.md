@@ -1,6 +1,7 @@
 ---
 title: "High Fructose Corn Syrup"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

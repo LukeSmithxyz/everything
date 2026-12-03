@@ -1,7 +1,8 @@
 ---
 title: "John, bishop of Constantinople"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 165
   da: 495

@@ -1,6 +1,7 @@
 ---
 title: "Metamorphoses"
-authors: "Ovid"
+authors:
+  - "Ovid"
 params:
   translator: "Samuel Garth, John Dryden, Alexander Pope, Joseph Addison, William Congreve, etc."
   dt: 1727

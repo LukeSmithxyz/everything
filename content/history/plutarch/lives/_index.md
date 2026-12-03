@@ -1,6 +1,7 @@
 ---
 title: "Parallel Lives"
-authors: "Plutarch"
+authors:
+  - "Plutarch"
 genres:
   - history
 ---

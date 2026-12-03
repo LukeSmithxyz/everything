@@ -1,6 +1,7 @@
 ---
 title: "Autoimmune Diseases"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

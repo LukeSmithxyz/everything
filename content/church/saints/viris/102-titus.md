@@ -1,7 +1,8 @@
 ---
 title: "Titus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 102
   da: 492

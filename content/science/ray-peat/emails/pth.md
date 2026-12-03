@@ -1,6 +1,7 @@
 ---
 title: "Parathyroid Hormone (PTH)"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

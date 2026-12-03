@@ -1,7 +1,8 @@
 ---
 title: "Barnabas, surnamed Joseph"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 6
   da: 492

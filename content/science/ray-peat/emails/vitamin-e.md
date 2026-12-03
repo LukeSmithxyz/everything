@@ -1,6 +1,7 @@
 ---
 title: "Vitamin E"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

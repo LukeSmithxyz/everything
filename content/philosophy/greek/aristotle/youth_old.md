@@ -1,6 +1,7 @@
 ---
 title: "On Youth and Old Age, On Life and Death, On Breathing"
-authors: "Aristotle"
+authors:
+  - "Aristotle"
 params:
   translator: "G. R. T. Ross"
 genres:

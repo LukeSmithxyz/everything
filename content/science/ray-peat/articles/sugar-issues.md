@@ -1,6 +1,7 @@
 ---
 title: "Sugar issues"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

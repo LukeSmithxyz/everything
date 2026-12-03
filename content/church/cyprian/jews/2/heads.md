@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+  - "St. Cyprian of Carthage"
 worktitle: "Three Books of Testimonies Against the Jews"
 title: "Headers of Book II"
 params:

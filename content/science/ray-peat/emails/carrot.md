@@ -1,6 +1,7 @@
 ---
 title: "Carrot"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

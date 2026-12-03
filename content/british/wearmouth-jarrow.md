@@ -1,6 +1,7 @@
 ---
 title: "Lives of the holy abbots of Wearmouth and Jarrow"
-authors: "St. Bede the Venerable"
+authors:
+  - "St. Bede the Venerable"
 params:
   translator: "J. A. Giles"
   das: 725

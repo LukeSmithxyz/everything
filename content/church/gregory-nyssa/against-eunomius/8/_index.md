@@ -1,7 +1,8 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book VIII"
-authors: "St. Gregory of Nyssa"
+authors:
+  - "St. Gregory of Nyssa"
 params:
   order: 8
   dt: 1885

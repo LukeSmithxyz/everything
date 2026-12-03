@@ -1,7 +1,8 @@
 ---
 title: "Isaac the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 202
   da: 495

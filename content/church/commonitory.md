@@ -1,7 +1,8 @@
 ---
 title: "Commonitory"
 subtitle: "For the Antiquity and Universality of the Catholic Faith Against the Profane Novelties of All Heresies."
-authors: "St. Vincent of Lérins"
+authors:
+  - "St. Vincent of Lérins"
 params:
   das: 431
   daf: 445

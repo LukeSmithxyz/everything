@@ -1,6 +1,7 @@
 ---
 title: "Geography"
-authors: "Strabo"
+authors:
+  - "Strabo"
 params:
   translator: "H. C. Hamilton"
 genres:

@@ -1,6 +1,7 @@
 ---
 title: "Chocolate"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

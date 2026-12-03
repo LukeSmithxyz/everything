@@ -1,6 +1,7 @@
 ---
 title: "Phaedo"
-authors: "Plato"
+authors:
+  - "Plato"
 params:
   translator: "Benjamin Jowett"
 genres:

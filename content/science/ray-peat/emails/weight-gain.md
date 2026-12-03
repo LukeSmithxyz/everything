@@ -1,6 +1,7 @@
 ---
 title: "Weight Gain"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

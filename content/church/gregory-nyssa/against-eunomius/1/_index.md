@@ -1,7 +1,8 @@
 ---
 worktitle: "Against Eunomius"
 title: "Book I"
-authors: "St. Gregory of Nyssa"
+authors:
+  - "St. Gregory of Nyssa"
 params:
   order: 1
   dt: 1885

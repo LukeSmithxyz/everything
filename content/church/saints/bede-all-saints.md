@@ -1,6 +1,7 @@
 ---
 title: "Sermon on All Saints"
-authors: "St. Bede the Venerable"
+authors:
+  - "St. Bede the Venerable"
 params:
   da: 710
   translator: "John Mason Neale"

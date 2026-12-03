@@ -1,7 +1,8 @@
 ---
 title: "Appion"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 49
   da: 492

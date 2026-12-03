@@ -1,6 +1,7 @@
 ---
 title: "Estrogen and brain aging in men and women: Depression, energy, stress"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

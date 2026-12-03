@@ -1,7 +1,8 @@
 ---
 title: "Bachiarius"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 159
   da: 495

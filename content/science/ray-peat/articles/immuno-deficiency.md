@@ -1,6 +1,7 @@
 ---
 title: "Immunodeficiency, dioxins, stress, and the hormones "
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

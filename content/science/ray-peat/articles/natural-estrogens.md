@@ -1,6 +1,7 @@
 ---
 title: "Natural Estrogens"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

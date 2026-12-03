@@ -1,7 +1,8 @@
 ---
 title: "Judas"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 52
   da: 492

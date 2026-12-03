@@ -1,6 +1,7 @@
 ---
 title: "Cancer: Disorder and Energy "
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

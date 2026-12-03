@@ -1,6 +1,7 @@
 ---
 title: "Fragments"
-authors: "St. Irenaeus of Lyons"
+authors:
+  - "St. Irenaeus of Lyons"
 params:
   translator: "Philip Schaff"
   dt: 1885

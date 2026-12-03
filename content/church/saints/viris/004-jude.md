@@ -1,7 +1,8 @@
 ---
 title: "Jude, the brother of James"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 4
   da: 492

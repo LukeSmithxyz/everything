@@ -1,6 +1,7 @@
 ---
 title: "Thyroid Storm"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

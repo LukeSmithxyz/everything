@@ -1,6 +1,7 @@
 ---
 title: "Hyperthyroidism"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

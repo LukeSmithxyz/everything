@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+  - "Hippocrates"
 title: "On the Surgery"
 params:
   dt: 1849

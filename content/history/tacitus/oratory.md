@@ -1,7 +1,8 @@
 ---
 title: "A Dialogue Concerning Oratory"
 subtitle: "Or the Causes of Corrupt Eloquence"
-authors: "Cornelius Tacitus"
+authors:
+  - "Cornelius Tacitus"
 params:
   da: 102
   translator: "Arthur Murphy, Esq."

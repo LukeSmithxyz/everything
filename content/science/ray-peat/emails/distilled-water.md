@@ -1,6 +1,7 @@
 ---
 title: "Distilled Water"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Weight Set Point"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

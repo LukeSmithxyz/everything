@@ -1,7 +1,8 @@
 ---
 title: "Vincentius the Gaul"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 200
   da: 495

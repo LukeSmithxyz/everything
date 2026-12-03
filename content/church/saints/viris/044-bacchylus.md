@@ -1,7 +1,8 @@
 ---
 title: "Bacchylus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 44
   da: 492

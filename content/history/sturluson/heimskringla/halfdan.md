@@ -1,6 +1,7 @@
 ---
 title: "Halfdan the Black Saga"
-authors: "Snorri Sturluson"
+authors:
+  - "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

@@ -1,7 +1,8 @@
 ---
 title: "Theodorus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 147
   da: 495

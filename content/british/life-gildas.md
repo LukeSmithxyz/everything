@@ -1,6 +1,7 @@
 ---
 title: "The Life of Gildas"
-authors: "The Monk of Ruys"
+authors:
+  - "The Monk of Ruys"
 params:
   translator: "Hugh Williams"
   def: 570

@@ -1,6 +1,7 @@
 ---
 title: "Theology of Plato"
-authors: "Proclus"
+authors:
+  - "Proclus"
 params:
   translator: "Thomas Taylor"
   dt: 1816

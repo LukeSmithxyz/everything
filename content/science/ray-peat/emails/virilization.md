@@ -1,6 +1,7 @@
 ---
 title: "Virilization"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

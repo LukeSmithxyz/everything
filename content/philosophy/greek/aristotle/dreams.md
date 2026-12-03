@@ -1,6 +1,7 @@
 ---
 title: "On Dreams"
-authors: "Aristotle"
+authors:
+  - "Aristotle"
 params:
   translator: "J. I. Beare"
 genres:

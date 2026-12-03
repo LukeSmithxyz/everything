@@ -1,6 +1,7 @@
 ---
 title: "Reincarnation"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

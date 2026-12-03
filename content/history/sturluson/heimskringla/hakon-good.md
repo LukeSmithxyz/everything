@@ -1,6 +1,7 @@
 ---
 title: "Hakon the Good's Saga"
-authors: "Snorri Sturluson"
+authors:
+  - "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

@@ -1,6 +1,7 @@
 ---
 title: "Hippocrates"
-authors: "Hippocrates"
+authors:
+  - "Hippocrates"
 genres:
   - science
 regions:

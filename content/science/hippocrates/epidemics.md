@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+  - "Hippocrates"
 title: "Of the Epidemics"
 params:
   dt: 1849

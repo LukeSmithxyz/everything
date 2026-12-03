@@ -1,6 +1,7 @@
 ---
 title: "August"
-authors: "St. Nikolai Velimirovich"
+authors:
+  - "St. Nikolai Velimirovich"
 params:
   order: 8
   shownums: "1"

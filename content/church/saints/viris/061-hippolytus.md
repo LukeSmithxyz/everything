@@ -1,7 +1,8 @@
 ---
 title: "Hippolytus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 61
   da: 492

@@ -1,6 +1,7 @@
 ---
 title: "Naloxone & Naltrexone"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

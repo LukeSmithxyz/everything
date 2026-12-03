@@ -1,7 +1,8 @@
 ---
 title: "Berillus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 60
   da: 492

@@ -1,7 +1,8 @@
 ---
 title: "Philippus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 198
   da: 495

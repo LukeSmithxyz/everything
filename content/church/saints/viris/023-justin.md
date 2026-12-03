@@ -1,7 +1,8 @@
 ---
 title: "Justin the philosopher"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 23
   da: 492

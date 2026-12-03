@@ -1,6 +1,7 @@
 ---
 title: "On Interpretation"
-authors: "Aristotle"
+authors:
+  - "Aristotle"
 params:
   translator: "E. M. Edghill"
 genres:

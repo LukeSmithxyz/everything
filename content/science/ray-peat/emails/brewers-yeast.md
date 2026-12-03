@@ -1,6 +1,7 @@
 ---
 title: "Brewer's Yeast"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

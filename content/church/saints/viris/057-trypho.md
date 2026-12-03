@@ -1,7 +1,8 @@
 ---
 title: "Trypho the pupil of Origen"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 57
   da: 492

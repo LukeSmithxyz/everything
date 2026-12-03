@@ -1,6 +1,7 @@
 ---
 title: "Caffeine: A vitamin-like nutrient, or adaptogen"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

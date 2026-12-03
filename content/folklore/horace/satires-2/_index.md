@@ -1,5 +1,6 @@
 ---
-authors: "Horace"
+authors:
+  - "Horace"
 title: "Second Book of Satires"
 params:
   shownums: 1

@@ -1,7 +1,8 @@
 ---
 title: "Antiochus the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 155
   da: 495

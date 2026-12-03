@@ -1,6 +1,7 @@
 ---
 title: "Statesman"
-authors: "Plato"
+authors:
+  - "Plato"
 params:
   translator: "Benjamin Jowett"
 genres:

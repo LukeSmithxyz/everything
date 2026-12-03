@@ -1,6 +1,7 @@
 ---
 title: "Principal Doctrines"
-authors: "Epicurus"
+authors:
+  - "Epicurus"
 params:
   translator: "Robert Drew Hicks"
 genres:

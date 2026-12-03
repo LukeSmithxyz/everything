@@ -1,6 +1,7 @@
 ---
 title: "Breast Cancer"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

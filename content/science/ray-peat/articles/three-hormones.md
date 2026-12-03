@@ -1,6 +1,7 @@
 ---
 title: "Progesterone Pregnenolone & DHEA - Three Youth-Associated Hormones "
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

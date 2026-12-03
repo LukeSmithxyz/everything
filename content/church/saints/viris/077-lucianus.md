@@ -1,7 +1,8 @@
 ---
 title: "Lucianus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 77
   da: 492

@@ -1,7 +1,8 @@
 ---
 title: "Theodorus the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 191
   da: 495

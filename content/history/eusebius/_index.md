@@ -1,6 +1,7 @@
 ---
 title: "Church History"
-authors: "Eusebius of Caesarea"
+authors:
+  - "Eusebius of Caesarea"
 params:
   translator: "Arthur Cushman McGiffert"
 genres:

@@ -1,7 +1,8 @@
 ---
 title: "Lucianus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 182
   da: 495

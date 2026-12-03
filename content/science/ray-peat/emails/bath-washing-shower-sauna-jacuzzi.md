@@ -1,6 +1,7 @@
 ---
 title: "Bath, Washing, Shower, Sauna, Jacuzzi"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

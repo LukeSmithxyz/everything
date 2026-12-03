@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+  - "St. Cyprian of Carthage"
 title: "On the Vanity of Idols"
 params:
   translator: "Robert Ernest Wallis"

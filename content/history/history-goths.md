@@ -1,6 +1,7 @@
 ---
 title: "History of the Kings of the Goths, Vandals and Suevi"
-authors: "St. Isidore of Seville"
+authors:
+  - "St. Isidore of Seville"
 params:
   translator: "Aymenn Jawad Al-Tamimi"
   des: 265

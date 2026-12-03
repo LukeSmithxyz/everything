@@ -1,6 +1,7 @@
 ---
 title: "Receptors"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

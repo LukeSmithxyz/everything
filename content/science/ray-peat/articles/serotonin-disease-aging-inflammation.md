@@ -1,6 +1,7 @@
 ---
 title: "Serotonin: Effects in disease, aging and inflammation"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

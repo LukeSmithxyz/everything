@@ -1,6 +1,7 @@
 ---
 title: "Electrotherapy to Treat Injuries"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

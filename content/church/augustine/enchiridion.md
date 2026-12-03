@@ -1,6 +1,7 @@
 ---
 title: "The Enchiridion"
-authors: "St. Augustine of Hippo"
+authors:
+  - "St. Augustine of Hippo"
 params:
   da: 420
   translator: "J. F. Shaw"

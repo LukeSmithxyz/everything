@@ -1,7 +1,8 @@
 ---
 title: "Oresiesis the monk"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 144
   da: 495

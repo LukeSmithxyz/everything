@@ -1,7 +1,8 @@
 ---
 title: "Pamphilus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 75
   da: 492

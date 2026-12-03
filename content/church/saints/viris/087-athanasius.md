@@ -1,7 +1,8 @@
 ---
 title: "Athanasius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 87
   da: 492

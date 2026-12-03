@@ -1,6 +1,7 @@
 ---
 title: "Osteoporosis, harmful calcification, and nerve/muscle malfunctions "
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

@@ -1,6 +1,7 @@
 ---
 title: "The Meaning of the Eucharist"
-authors: "Gregory Dix"
+authors:
+  - "Gregory Dix"
 params:
   da: 1945
   order: 9

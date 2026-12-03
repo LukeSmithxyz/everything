@@ -1,6 +1,7 @@
 ---
 title: "Mind and Tissue: Russian Research Perspectives on the Human Brain  "
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 params:
   da: 1976
 genres:

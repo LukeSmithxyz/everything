@@ -1,5 +1,6 @@
 ---
-authors: "Isaac Newton"
+authors:
+  - "Isaac Newton"
 worktitle: "The Mathematical Principles of Natural Philosophy"
 title: "Book III"
 params:

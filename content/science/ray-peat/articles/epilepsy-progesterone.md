@@ -1,6 +1,7 @@
 ---
 title: "Epilepsy and Progesterone"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

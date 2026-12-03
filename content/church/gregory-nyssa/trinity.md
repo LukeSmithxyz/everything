@@ -1,7 +1,8 @@
 ---
 title: "On the Holy Trinity, and of the Godhead of the Holy Spirit"
 subtitle: "To Eustathius"
-authors: "St. Gregory of Nyssa"
+authors:
+  - "St. Gregory of Nyssa"
 params:
   dt: 1885
   translator: "William Moore and Henry Austin Wilson"

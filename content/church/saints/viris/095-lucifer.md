@@ -1,7 +1,8 @@
 ---
 title: "Lucifer the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 95
   da: 492

@@ -1,7 +1,8 @@
 ---
 worktitle: "The Consolation of Philosophy"
 title: "Book II: The Vanity of Fortune's Gifts"
-authors: "St. Boethius"
+authors:
+  - "St. Boethius"
 params:
   order: 2
   translator: "H. R. James"

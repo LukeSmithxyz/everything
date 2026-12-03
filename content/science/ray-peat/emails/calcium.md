@@ -1,6 +1,7 @@
 ---
 title: "Calcium"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

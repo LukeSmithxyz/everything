@@ -1,7 +1,8 @@
 ---
 title: "Theophilus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 25
   da: 492

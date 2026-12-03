@@ -1,6 +1,7 @@
 ---
 title: "Fructose"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

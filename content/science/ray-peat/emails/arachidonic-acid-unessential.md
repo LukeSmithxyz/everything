@@ -1,6 +1,7 @@
 ---
 title: "Arachidonic Acid: Unessential"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

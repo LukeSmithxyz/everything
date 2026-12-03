@@ -1,6 +1,7 @@
 ---
 title: "Vitamin C"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

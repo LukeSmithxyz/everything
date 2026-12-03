@@ -1,7 +1,8 @@
 ---
 title: "Sophronius"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 134
   da: 492

@@ -1,6 +1,7 @@
 ---
 title: "Hiatal Hernia"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

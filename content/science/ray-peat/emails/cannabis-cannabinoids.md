@@ -1,6 +1,7 @@
 ---
 title: "Cannabis and Cannabinoids"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

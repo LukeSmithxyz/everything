@@ -1,6 +1,7 @@
 ---
 title: "Numa with Lykurgus"
-authors: "Plutarch"
+authors:
+  - "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 6

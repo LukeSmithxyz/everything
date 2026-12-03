@@ -1,6 +1,7 @@
 ---
 title: "Suitable Fats, Unsuitable Fats: Issues in Nutrition "
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

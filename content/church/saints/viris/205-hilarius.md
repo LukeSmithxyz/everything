@@ -1,7 +1,8 @@
 ---
 title: "Hilarius the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 205
   da: 495

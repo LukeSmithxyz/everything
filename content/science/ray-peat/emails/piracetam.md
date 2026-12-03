@@ -1,6 +1,7 @@
 ---
 title: "Piracetam"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

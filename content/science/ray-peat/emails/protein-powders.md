@@ -1,6 +1,7 @@
 ---
 title: "Protein Powders"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

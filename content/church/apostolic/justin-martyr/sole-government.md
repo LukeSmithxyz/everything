@@ -1,6 +1,7 @@
 ---
 title: "On the Sole Government of God"
-authors: "St. Justin Martyr"
+authors:
+  - "St. Justin Martyr"
 params:
   da: 155
   translator: "G. Reith"

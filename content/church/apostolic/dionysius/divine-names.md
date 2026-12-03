@@ -1,6 +1,7 @@
 ---
 title: "On Divine Names"
-authors: "St. Dionysius the Areopagite"
+authors:
+  - "St. Dionysius the Areopagite"
 params:
   translator: "John Parker"
   dt: 1896

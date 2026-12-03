@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+  - "St. Cyprian of Carthage"
 title: "Preface"
 worktitle: "Exhortation to Martyrdom"
 params:

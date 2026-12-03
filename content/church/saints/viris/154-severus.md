@@ -1,7 +1,8 @@
 ---
 title: "Severus the presbyter"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 154
   da: 495

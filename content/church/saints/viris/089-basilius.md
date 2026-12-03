@@ -1,7 +1,8 @@
 ---
 title: "Basilius the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 89
   da: 492

@@ -1,6 +1,7 @@
 ---
 title: "The Consolation of Philosophy"
-authors: "St. Boethius"
+authors:
+  - "St. Boethius"
 params:
   translator: "H. R. James"
   dt: 1897

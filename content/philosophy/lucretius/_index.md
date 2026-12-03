@@ -1,6 +1,7 @@
 ---
 title: "On the Nature of Things"
-authors: "Lucretius"
+authors:
+  - "Lucretius"
 genres:
   - philosophy
 regions:

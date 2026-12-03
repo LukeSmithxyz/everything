@@ -1,6 +1,7 @@
 ---
 title: "Radiation"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

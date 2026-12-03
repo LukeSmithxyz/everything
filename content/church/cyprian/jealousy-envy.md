@@ -1,5 +1,6 @@
 ---
-authors: "St. Cyprian of Carthage"
+authors:
+  - "St. Cyprian of Carthage"
 title: "On Jealousy and Envy"
 params:
   translator: "Robert Ernest Wallis"

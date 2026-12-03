@@ -1,6 +1,7 @@
 ---
 title: "Discourse to the Greeks"
-authors: "St. Justin Martyr"
+authors:
+  - "St. Justin Martyr"
 params:
   da: 155
   translator: "Alexander Roberts and James Donaldson"

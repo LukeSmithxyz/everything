@@ -1,6 +1,7 @@
 ---
 title: "On the Gait of Animals"
-authors: "Aristotle"
+authors:
+  - "Aristotle"
 params:
   translator: "A. S. L. Farquharson"
 genres:

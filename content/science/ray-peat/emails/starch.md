@@ -1,6 +1,7 @@
 ---
 title: "Starch"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

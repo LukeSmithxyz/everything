@@ -1,6 +1,7 @@
 ---
 title: "Alcibiades II"
-authors: "Plato"
+authors:
+  - "Plato"
 params:
   translator: "Benjamin Jowett"
 genres:

@@ -1,6 +1,7 @@
 ---
 title: "Kidney and Gallblader Stones"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

@@ -1,5 +1,6 @@
 ---
-authors: "Sulpitius Severus"
+authors:
+  - "Sulpitius Severus"
 title: "Sacred History"
 params:
   translator: "Alexander Roberts"

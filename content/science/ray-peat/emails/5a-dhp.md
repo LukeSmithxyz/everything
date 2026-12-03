@@ -1,6 +1,7 @@
 ---
 title: "5-Alpha Dihydroprogesterone (5a-DHP)"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

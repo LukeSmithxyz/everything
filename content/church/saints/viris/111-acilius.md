@@ -1,7 +1,8 @@
 ---
 title: "Acilius Severus the senator"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 111
   da: 492

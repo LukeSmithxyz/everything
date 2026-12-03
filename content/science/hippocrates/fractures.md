@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+  - "Hippocrates"
 title: "On Fractures"
 params:
   dt: 1849

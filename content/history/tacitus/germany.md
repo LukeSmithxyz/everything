@@ -1,6 +1,7 @@
 ---
 title: "On the Situation, Manners and Inhabitants of Germany"
-authors: "Tacitus"
+authors:
+  - "Tacitus"
 params:
   da: 98
   translator: "Edward Brooks, Jr."

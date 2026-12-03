@@ -1,6 +1,7 @@
 ---
 title: "Histories"
-authors: "Tacitus"
+authors:
+  - "Tacitus"
 params:
   da: 105
   des: 69

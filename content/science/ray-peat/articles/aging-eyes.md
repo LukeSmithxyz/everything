@@ -1,6 +1,7 @@
 ---
 title: "Aging Eyes, Infant Eyes, and Excitable Tissues"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

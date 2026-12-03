@@ -1,7 +1,8 @@
 ---
 title: "Arabianus"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 51
   da: 492

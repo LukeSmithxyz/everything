@@ -1,7 +1,8 @@
 ---
 title: "Macarius the monk"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 145
   da: 495

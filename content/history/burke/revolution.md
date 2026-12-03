@@ -1,6 +1,7 @@
 ---
 title: "Reflections on the Revolution in France"
-authors: "Edmund Burke"
+authors:
+  - "Edmund Burke"
 params:
   da: 1790
 genres:

@@ -1,6 +1,7 @@
 ---
 title: "Diet"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

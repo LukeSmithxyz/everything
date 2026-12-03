@@ -1,6 +1,7 @@
 ---
 title: "Coconout Oil"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

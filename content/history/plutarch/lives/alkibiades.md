@@ -1,6 +1,7 @@
 ---
 title: "Alkibiades"
-authors: "Plutarch"
+authors:
+  - "Plutarch"
 params:
   translator: "George Long and Aubrey Stewart"
   order: 15

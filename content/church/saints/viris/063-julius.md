@@ -1,7 +1,8 @@
 ---
 title: "Julius the African"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 63
   da: 492

@@ -1,7 +1,8 @@
 ---
 worktitle: "Histories"
 title: "The End of the German Revolt"
-authors: "Tacitus"
+authors:
+  - "Tacitus"
 params:
   da: 105
   translator: "W. Hamilton Fyfe"

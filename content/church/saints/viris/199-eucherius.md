@@ -1,7 +1,8 @@
 ---
 title: "Eucherius the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 199
   da: 495

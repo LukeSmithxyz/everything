@@ -1,6 +1,7 @@
 ---
 title: "Dilated Pupils"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

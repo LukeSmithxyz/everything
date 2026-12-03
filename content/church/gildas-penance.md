@@ -1,6 +1,7 @@
 ---
 title: "On Penance"
-authors: "St. Gildas"
+authors:
+  - "St. Gildas"
 params:
   dt: 1899
 ---

@@ -1,5 +1,6 @@
 ---
-authors: "Hippocrates"
+authors:
+  - "Hippocrates"
 title: "The Law"
 params:
   dt: 1849

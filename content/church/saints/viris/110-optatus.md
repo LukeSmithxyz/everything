@@ -1,7 +1,8 @@
 ---
 title: "Optatus the bishop"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 110
   da: 492

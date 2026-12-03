@@ -1,7 +1,8 @@
 ---
 title: "Agrippa Castor"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 21
   da: 492

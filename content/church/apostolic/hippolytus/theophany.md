@@ -1,6 +1,7 @@
 ---
 title: "On Holy Theophany"
-authors: "St. Hippolytus of Rome"
+authors:
+  - "St. Hippolytus of Rome"
 params:
   translator: "Alexander Roberts and James Donaldson"
   td: 1885

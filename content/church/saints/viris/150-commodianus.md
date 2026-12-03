@@ -1,7 +1,8 @@
 ---
 title: "Commodianus"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 150
   da: 495

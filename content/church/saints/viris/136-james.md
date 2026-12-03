@@ -1,7 +1,8 @@
 ---
 title: "James; surnamed the Wise"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 136
   da: 495

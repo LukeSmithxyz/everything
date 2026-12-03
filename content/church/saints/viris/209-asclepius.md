@@ -1,7 +1,8 @@
 ---
 title: "Asclepius the bishop"
 worktitle: "On Illustrious Men"
-authors: "Gennadius of Massilla"
+authors:
+  - "Gennadius of Massilla"
 params:
   order: 209
   da: 495

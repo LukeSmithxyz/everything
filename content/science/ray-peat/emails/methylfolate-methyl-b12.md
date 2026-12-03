@@ -1,6 +1,7 @@
 ---
 title: "Methylfolate and methyl B12"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

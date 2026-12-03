@@ -1,6 +1,7 @@
 ---
 title: "Molasses"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

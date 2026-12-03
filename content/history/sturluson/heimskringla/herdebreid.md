@@ -1,6 +1,7 @@
 ---
 title: "Saga of Hakon Herdebreid"
-authors: "Snorri Sturluson"
+authors:
+  - "Snorri Sturluson"
 params:
   translator: "Samuel Laing"
   dt: 1844

@@ -1,6 +1,7 @@
 ---
 title: "Thyroid Hormones"
-authors: "Ray Peat"
+authors:
+  - "Ray Peat"
 genres:
   - science
 ---

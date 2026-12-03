@@ -1,7 +1,8 @@
 ---
 title: "Novatianus the heresiarch"
 worktitle: "On Illustrious Men"
-authors: "St. Jerome"
+authors:
+  - "St. Jerome"
 params:
   order: 70
   da: 492
