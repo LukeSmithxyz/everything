@@ -276,7 +276,7 @@
 
 
 "Laozi":
- fullname: "老子"
+ fullname: "Laozi (老子)"
 
 
 "Lucretius":
@@ -464,3 +464,12 @@
   birth: -86
   death: -35
   fullname: "Gaius Sallustius Crispus"
+
+"Livy":
+  birth: -59
+  death: 17
+  fullname: "Titus Livius"
+
+"Polybius":
+  birth: -200
+  death: -118
