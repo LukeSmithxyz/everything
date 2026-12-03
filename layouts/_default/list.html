@@ -19,7 +19,7 @@
 
 	{{- if and
 		( isset .Params "authors" )
-		( not ( compare.Eq ( .Param "authors" ) ( .Param "title" ) ) )
+		( not ( compare.Eq ( .Param "authors" ) ( slice ( .Param "title" ) ) ) )
 		(not ( compare.Eq ( .Param "authors" ) ( .Parent.Param "authors" )  ) )
 		}}
 	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "parens" true "by" true) }}
