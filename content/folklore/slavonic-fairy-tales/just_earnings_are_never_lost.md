@@ -3,6 +3,8 @@ title: "Just Earnings are Never Lost"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

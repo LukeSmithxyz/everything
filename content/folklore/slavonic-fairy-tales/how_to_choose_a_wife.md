@@ -3,6 +3,8 @@ title: "How to Choose a Wife"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

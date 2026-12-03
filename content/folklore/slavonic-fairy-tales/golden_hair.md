@@ -3,6 +3,8 @@ title: "Golden Hair"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

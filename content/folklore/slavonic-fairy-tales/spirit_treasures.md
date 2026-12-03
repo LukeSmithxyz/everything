@@ -3,6 +3,8 @@ title: "Spirit Treasures"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

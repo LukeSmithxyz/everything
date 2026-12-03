@@ -5,4 +5,6 @@ authors:
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---

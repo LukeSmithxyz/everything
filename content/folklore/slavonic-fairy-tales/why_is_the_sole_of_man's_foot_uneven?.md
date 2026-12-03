@@ -3,6 +3,8 @@ title: "Why is the Sole of Man's Foot Uneven?"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

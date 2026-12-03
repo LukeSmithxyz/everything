@@ -3,6 +3,8 @@ title: "Yanechek and the Water Demon"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 

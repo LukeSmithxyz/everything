@@ -3,6 +3,8 @@ title: "The Snow-Child"
 genres:
   - tales
   - tales
+regions:
+  - eastern-europe
 ---
  
 
