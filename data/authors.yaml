@@ -1,561 +1,451 @@
-- name: "Adamnán of Iona"
-  birth: "624"
-  death: "704"
-  saint: true
+"St. Adamnán of Iona":
+ birth: "624"
+ death: "704"
+ saint: true
 
 
-- name: "Aelfric"
-  birth: "955"
-  death: "1010"
+"Aelfric":
+ birth: "955"
+ death: "1010"
 
 
-- name: "Aesop"
-  birth: -620
-  death: -564
+"Aesop":
+ birth: -620
+ death: -564
 
 
-- name: "Alexis De Tocqueville"
-  birth: "1805"
-  death: "1859"
+"Alexis De Tocqueville":
+ birth: "1805"
+ death: "1859"
 
 
-- name: "Ambrose of Milan"
-  birth: "339"
-  death: "397"
-  saint: true
+"St. Ambrose of Milan":
+ birth: "339"
+ death: "397"
+ saint: true
 
 
-- name: "Ammianus Marcellinus"
-  birth: "330"
-  death: "400"
+"Ammianus Marcellinus":
+ birth: "330"
+ death: "400"
 
 
-- name: "Andrew of Crete"
-  birth: "650"
-  death: "740"
-  saint: true
+"St. Andrew of Crete":
+ birth: "650"
+ death: "740"
+ saint: true
 
 
-- name: "Aristides of Athens"
-  death: "133"
+"Aristides of Athens":
+ death: "133"
 
 
-- name: "Aristotle"
-  birth: "-384"
-  death: "-322"
+"Aristotle":
+ birth: "-384"
+ death: "-322"
 
 
-- name: "Arthur Murphy"
-  birth: "1727"
-  death: "1805"
+"Arthur Murphy":
+ birth: "1727"
+ death: "1805"
 
 
-- name: "Athanasius of Alexandria"
-  birth: "296"
-  death: "373"
-  saint: true
+"St. Athanasius of Alexandria":
+ birth: "296"
+ death: "373"
+ saint: true
 
 
-- name: "Athenagoras of Athens"
-  birth: "115"
-  death: "190"
-  saint: true
+"St. Athenagoras of Athens":
+ birth: "115"
+ death: "190"
+ saint: true
 
 
-- name: "Augustine of Hippo"
-  birth: "354"
-  death: "430"
-  saint: true
+"St. Augustine of Hippo":
+ birth: "354"
+ death: "430"
+ saint: true
 
 
-- name: "Augustus"
-  birth: "-63"
-  death: "14"
+"Augustus":
+ birth: "-63"
+ death: "14"
+ fullname: "Gaius Octavius Augustus"
 
 
-- name: "Adamnán of Iona"
-  birth: "624"
-  death: "704"
-  saint: true
+"St. Bede the Venerable":
+ birth: "672"
+ death: "735"
+ saint: true
 
 
-- name: "Aelfric"
-  birth: "955"
-  death: "1010"
+"St. Boethius":
+ birth: "480"
+ death: "524"
+ saint: true
+ fullname: "Anicius Manlius Severinus Boethius"
 
 
-- name: "Aesop"
-  birth: -620
-  death: -564
+"Cicero":
+ birth: "-106"
+ death: "-43"
+ fullname: "Marcus Tullius Cicero"
 
 
-- name: "Alexis De Tocqueville"
-  birth: "1805"
-  death: "1859"
+"St. Clement of Rome":
+ death: "100"
+ saint: true
 
 
-- name: "Ambrose of Milan"
-  birth: "339"
-  death: "397"
-  saint: true
+"St. Cyprian of Carthage":
+ birth: "210"
+ death: "258"
+ saint: true
 
 
-- name: "Ammianus Marcellinus"
-  birth: "330"
-  death: "400"
+"St. Dionysius the Areopagite":
+ death: "96"
+ saint: true
 
 
-- name: "Andrew of Crete"
-  birth: "650"
-  death: "740"
-  saint: true
+"Edmund Burke":
+ birth: "1729"
+ death: "1797"
 
 
-- name: "Aristides of Athens"
-  death: "133"
+"Elliot Stock":
+ birth: "1838"
+ death: "1911"
 
 
-- name: "Aristotle"
-  birth: "-384"
-  death: "-322"
+"Epictetus":
+ birth: "50"
+ death: "135"
 
 
-- name: "Arthur Murphy"
-  birth: "1727"
-  death: "1805"
+"Epicurus":
+ birth: "-341"
+ death: "-270"
 
 
-- name: "Athanasius of Alexandria"
-  birth: "296"
-  death: "373"
-  saint: true
+"Eusebius of Caesarea":
+ birth: "260"
+ death: "339"
 
 
-- name: "Athenagoras of Athens"
-  birth: "115"
-  death: "190"
-  saint: true
+"Frances Alice Forbes":
+ birth: "1869"
+ death: "1936"
 
 
-- name: "Augustine of Hippo"
-  birth: "354"
-  death: "430"
-  saint: true
+"Flavius Josephus":
+ birth: "36"
+ death: "100"
 
 
-- name: "Augustus"
-  birth: "-63"
-  death: "14"
+"Gennadius of Massilla":
+ death: "496"
 
 
-- name: "Bede the Venerable"
-  birth: "672"
-  death: "735"
-  saint: true
+"Geoffrey of Monmouth":
+ birth: "1095"
+ death: "1155"
 
 
-- name: "Boethius"
-  birth: "480"
-  death: "524"
-  saint: true
+"George Long":
+ birth: "1800"
+ death: "1879"
 
 
-- name: "Cicero"
-  birth: "-106"
-  death: "-43"
+"St. Gildas":
+ birth: "475"
+ death: "570"
+ saint: true
 
 
-- name: "Clement of Rome"
-  death: "100"
-  saint: true
+"Gregory Dix":
+ birth: "1901"
+ death: "1952"
 
 
-- name: "Cornelius Tacitus"
-  birth: "56"
-  death: "120"
+"St. Gregory of Nyssa":
+ birth: "335"
+ death: "394"
+ saint: true
 
 
-- name: "Cyprian of Carthage"
-  birth: "210"
-  death: "258"
-  saint: true
+"St. Gregory the Great":
+ birth: "540"
+ death: "604"
+ saint: true
 
 
-- name: "Diogenes Laërtius"
+"Herodian":
+ birth: "170"
+ death: "240"
 
 
-- name: "Dionysius the Areopagite"
-  death: "96"
-  saint: true
+"Herodotus":
+ birth: "-484"
+ death: "-425"
 
 
-- name: "Eddius Stephanus"
+"Hippocrates":
+ birth: "-460"
+ death: "-370"
 
 
-- name: "Edmund Burke"
-  birth: "1729"
-  death: "1797"
+"St. Hippolytus of Rome":
+ birth: "165"
+ death: "235"
+ saint: true
 
 
-- name: "Elliot Stock"
-  birth: "1838"
-  death: "1911"
+"Horace":
+ birth: "-65"
+ death: "-8"
 
 
-- name: "Epictetus"
-  birth: "50"
-  death: "135"
+"St. Ignatius of Antioch":
+ death: "108"
+ saint: true
 
 
-- name: "Epicurus"
-  birth: "-341"
-  death: "-270"
+"St. Irenaeus of Lyons":
+ death: "191"
+ saint: true
 
 
-- name: "Euclid"
+"Isaac Newton":
+ birth: "1643"
+ death: "1727"
 
 
-- name: "Eusebius of Caesarea"
-  birth: "260"
-  death: "339"
+"St. Isidore of Seville":
+ birth: "560"
+ death: "636"
+ saint: true
 
 
-- name: "Frances Alice Forbes"
-  birth: "1869"
-  death: "1936"
+"Jacob Grimm":
+ birth: "1785"
+ death: "1863"
 
 
-- name: "F. A. Gasket"
+"St. Jerome":
+ birth: "342"
+ death: "420"
+ saint: true
 
 
-- name: "Flavius Josephus"
-  birth: "36"
-  death: "100"
+"St. John Cassian":
+ birth: "360"
+ death: "435"
+ saint: true
 
 
-- name: "Gennadius of Massilla"
-  death: "496"
+"St. John Chrysostom":
+ birth: "347"
+ death: "407"
+ saint: true
 
 
-- name: "Geoffrey of Monmouth"
-  birth: "1095"
-  death: "1155"
+"St. John Damascene":
+ birth: "675"
+ death: "749"
+ saint: true
 
 
-- name: "George Long"
-  birth: "1800"
-  death: "1879"
+"Julius Caesar":
+ fullname: "Gaius Julius Caesar"
+ birth: "-100"
+ death: "-44"
 
 
-- name: "Gildas"
-  birth: "475"
-  death: "570"
-  saint: true
+"St. Justin Martyr":
+ birth: "90"
+ death: "165"
+ saint: true
 
 
-- name: "Gregory Dix"
-  birth: "1901"
-  death: "1952"
+"St. Koriwn":
+ birth: "380"
+ death: "450"
+ saint: true
 
 
-- name: "Gregory of Nyssa"
-  birth: "335"
-  death: "394"
-  saint: true
+"Laozi":
+ fullname: "老子"
 
 
-- name: "Gregory the Great"
-  birth: "540"
-  death: "604"
-  saint: true
+"Lucretius":
+ birth: "-99"
+ death: "-55"
 
 
-- name: "Hermas"
+"Marquess of John Patrick Crichton-Stuart Bute":
+ birth: "1847"
+ death: "1900"
 
 
-- name: "Herodian"
-  birth: "170"
-  death: "240"
+"St. Nennius":
+ death: "809"
+ saint: true
 
 
-- name: "Herodotus"
-  birth: "-484"
-  death: "-425"
+"St. Nikolai Velimirovich":
+ birth: "1881"
+ death: "1956"
+ saint: true
 
 
-- name: "Hippocrates"
-  birth: "-460"
-  death: "-370"
+"Ovid":
+ birth: "-43"
+ death: "18"
 
 
-- name: "Hippolytus of Rome"
-  birth: "165"
-  death: "235"
-  saint: true
+"Papias":
+ birth: "60"
+ death: "130"
 
 
-- name: "Holy Trinity Monastery"
+"St. Patrick of Ireland":
+ birth: "385"
+ death: "461"
+ saint: true
 
 
-- name: "Homer"
+"Peter Heylyn":
+ birth: "1599"
+ death: "1662"
 
 
-- name: "Horace"
-  birth: "-65"
-  death: "-8"
+"St. Philaret of Moscow":
+ birth: "1782"
+ death: "1867"
+ saint: true
 
 
-- name: "Ignatius of Antioch"
-  death: "108"
-  saint: true
+"Plato":
+ birth: "-428"
+ death: "-347"
 
 
-- name: "Irenaeus of Lyons"
-  death: "191"
-  saint: true
+"Pliny the Elder":
+ birth: "23"
+ death: "79"
 
 
-- name: "Isaac Newton"
-  birth: "1643"
-  death: "1727"
+"Plotinus":
+ birth: "204"
+ death: "270"
 
 
-- name: "Isidore of Seville"
-  birth: "560"
-  death: "636"
-  saint: true
+"Plutarch":
+ birth: "50"
+ death: "120"
+ fullname: "Lucius Mestrius Plutarchus"
 
 
-- name: "Jacob Grimm"
-  birth: "1785"
-  death: "1863"
+"St. Polycarp of Smyrna":
+ birth: "69"
+ death: "155"
+ saint: true
 
 
-- name: "Jerome"
-  birth: "342"
-  death: "420"
-  saint: true
+"Proclus":
+ birth: "412"
+ death: "485"
 
 
-- name: "John Cassian"
-  birth: "360"
-  death: "435"
-  saint: true
+"Procopius":
+ birth: "500"
+ death: "565"
 
 
-- name: "John Chrysostom"
-  birth: "347"
-  death: "407"
-  saint: true
+"Ray Peat":
+ birth: "1936"
+ death: "2022"
 
 
-- name: "John Damascene"
-  birth: "675"
-  death: "749"
-  saint: true
+"Robert Filmer":
+ birth: "1588"
+ death: "1653"
 
 
-- name: "John T. Naaké"
+"Seumas MacManus":
+ birth: "1867"
+ death: "1960"
 
 
-- name: "Joshua the Stylite"
+"Snorri Sturluson":
+ birth: "1179"
+ death: "1241"
 
 
-- name: "Julius Caesar"
-  fullname: "Gaius Julius Caesar"
-  birth: "-100"
-  death: "-44"
+"St. Sophronius of Jerusalem":
+ birth: "560"
+ death: "638"
+ saint: true
 
 
-- name: "Justin Martyr"
-  birth: "90"
-  death: "165"
-  saint: true
+"Sozomen":
+ birth: "400"
+ death: "450"
 
 
-- name: "Koriwn"
-  birth: "380"
-  death: "450"
-  saint: true
+"Strabo":
+ birth: "-64"
+ death: "24"
 
 
-- name: "Laozi"
-  fullname: "老子"
+"Sulpitius Severus":
+ birth: "363"
+ death: "425"
 
 
-- name: "Lucretius"
-  birth: "-99"
-  death: "-55"
+"Tacitus":
+ birth: "56"
+ death: "120"
+ fullname: "Publius Cornelius Tacitus"
 
 
-- name: "Marquess of John Patrick Crichton-Stuart Bute"
-  birth: "1847"
-  death: "1900"
+"St. Theophilus of Antioch":
+ death: "183"
+ saint: true
 
 
-- name: "Mathetes"
+"Thomas Malory":
+ birth: "1393"
+ death: "1470"
 
 
-- name: "Metropolitan Tryphon of Turkestan"
+"Thucydides":
+ birth: "-460"
+ death: "-400"
 
 
-- name: "Nennius"
-  death: "809"
-  saint: true
+"Tito Colliander":
+ birth: "1904"
+ death: "1989"
 
 
-- name: "Nikolai Velimirovich"
-  birth: "1881"
-  death: "1956"
-  saint: true
+"St. Vincent of Lérins":
+ death: "445"
+ saint: true
 
 
-- name: "Ovid"
-  birth: "-43"
-  death: "18"
+"Virgil":
+ birth: "-70"
+ death: "-19"
 
 
-- name: "Papias"
-  birth: "60"
-  death: "130"
+"Wilhelm Grimm":
+ birth: "1786"
+ death: "1859"
 
 
-- name: "Patrick of Ireland"
-  birth: "385"
-  death: "461"
-  saint: true
-
-
-- name: "Peter Heylyn"
-  birth: "1599"
-  death: "1662"
-
-
-- name: "Philaret of Moscow"
-  birth: "1782"
-  death: "1867"
-  saint: true
-
-
-- name: "Plato"
-  birth: "-428"
-  death: "-347"
-
-
-- name: "Pliny the Elder"
-  birth: "23"
-  death: "79"
-
-
-- name: "Plotinus"
-  birth: "204"
-  death: "270"
-
-
-- name: "Plutarch"
-  birth: "50"
-  death: "120"
-  fullname: "Lucius Mestrius Plutarchus"
-
-
-- name: "Polycarp of Smyrna"
-  birth: "69"
-  death: "155"
-  saint: true
-
-
-- name: "Proclus"
-  birth: "412"
-  death: "485"
-
-
-- name: "Procopius"
-  birth: "500"
-  death: "565"
-
-
-- name: "Ray Peat"
-  birth: "1936"
-  death: "2022"
-
-
-- name: "Robert Filmer"
-  birth: "1588"
-  death: "1653"
-
-
-- name: "Seumas MacManus"
-  birth: "1867"
-  death: "1960"
-
-
-- name: "Snorri Sturluson"
-  birth: "1179"
-  death: "1241"
-
-
-- name: "Sophronius of Jerusalem"
-  birth: "560"
-  death: "638"
-  saint: true
-
-
-- name: "Sozomen"
-  birth: "400"
-  death: "450"
-
-
-- name: "Strabo"
-  birth: "-64"
-  death: "24"
-
-
-- name: "Sulpitius Severus"
-  birth: "363"
-  death: "425"
-
-
-- name: "Tacitus"
-  birth: "56"
-  death: "120"
-  fullname: "Publius Cornelius Tacitus"
-
-
-- name: "Theophilus of Antioch"
-  death: "183"
-  saint: true
-
-
-- name: "Thomas Malory"
-  birth: "1393"
-  death: "1470"
-
-
-- name: "Thucydides"
-  birth: "-460"
-  death: "-400"
-
-
-- name: "Tito Colliander"
-  birth: "1904"
-  death: "1989"
-
-
-- name: "Vincent of Lérins"
-  death: "445"
-  saint: true
-
-
-- name: "Virgil"
-  birth: "-70"
-  death: "-19"
-
-
-- name: "Wilhelm Grimm"
-  birth: "1786"
-  death: "1859"
-
-
-- name: "William Cobbett"
-  birth: "1763"
-  death: "1835"
+"William Cobbett":
+ birth: "1763"
+ death: "1835"
