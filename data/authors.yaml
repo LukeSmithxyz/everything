@@ -282,6 +282,7 @@
 "Lucretius":
  birth: "-99"
  death: "-55"
+ fullname: "Titus Lucretius Carus"
 
 
 "Marquess of John Patrick Crichton-Stuart Bute":
@@ -449,3 +450,17 @@
 "William Cobbett":
  birth: "1763"
  death: "1835"
+
+"Eunapius":
+  birth: 347
+  death: 420
+
+"Galen":
+  birth: 129
+  death: 216
+  fullname: "Aelius Galenus"
+
+"Sallust":
+  birth: -86
+  death: -35
+  fullname: "Gaius Sallustius Crispus"
