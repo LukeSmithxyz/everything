@@ -6,6 +6,8 @@ params:
   oriname: "Bandamanna saga"
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 

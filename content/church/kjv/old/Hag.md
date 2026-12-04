@@ -2,6 +2,8 @@
 title: "Haggai"
 params:
   order: 38
+regions:
+  - levant
 ---
 
 

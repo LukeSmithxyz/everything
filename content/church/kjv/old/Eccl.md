@@ -2,6 +2,8 @@
 title: "Ecclesiastes"
 params:
   order: 21
+regions:
+  - levant
 ---
 
 

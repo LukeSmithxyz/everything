@@ -2,6 +2,8 @@
 title: "Judith"
 params:
   order: 41
+regions:
+  - levant
 ---
 
 

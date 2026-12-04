@@ -1,5 +1,7 @@
 ---
 title: "Saint John Kochurov of Chicago and St. Petersburg"
+regions:
+  - america
 ---
 # Kontakion 1
 

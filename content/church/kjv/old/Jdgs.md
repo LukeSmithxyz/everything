@@ -2,6 +2,8 @@
 title: "Judges"
 params:
   order: 7
+regions:
+  - levant
 ---
 
 

@@ -1,5 +1,7 @@
 ---
 title: "Saint Herman of Alaska"
+regions:
+  - america
 ---
 # Kontakion 1
 

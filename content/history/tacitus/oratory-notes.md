@@ -1,7 +1,7 @@
 ---
 title: "Notes on the Dialogue Concerning Oratory"
 authors:
-  - "Arthur Murphy, Esq."
+  - "Arthur Murphy"
 params:
   da: 1811
 genres:

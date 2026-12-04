@@ -6,6 +6,8 @@ params:
   oriname: "Víga-Glúms saga"
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 

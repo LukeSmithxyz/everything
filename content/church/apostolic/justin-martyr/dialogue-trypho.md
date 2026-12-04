@@ -6,6 +6,8 @@ params:
   da: 155
   translator: "Alexander Roberts and James Donaldson"
   dt: 1885
+regions:
+  - egypt
 ---
 
 # I -- Introduction

@@ -2,6 +2,9 @@
 title: "Jude"
 params:
   order: 78
+regions:
+  - levant
+  - greece
 ---
 
 

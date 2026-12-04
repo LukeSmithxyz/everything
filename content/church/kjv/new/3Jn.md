@@ -2,6 +2,9 @@
 title: "3 John"
 params:
   order: 77
+regions:
+  - levant
+  - greece
 ---
 
 

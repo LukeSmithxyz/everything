@@ -2,6 +2,9 @@
 title: "Romans"
 params:
   order: 58
+regions:
+  - levant
+  - greece
 ---
 
 

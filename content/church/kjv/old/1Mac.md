@@ -2,6 +2,10 @@
 title: "1 Maccabees"
 params:
   order: 48
+regions:
+  - levant
+  - greece
+  - rome
 ---
 
 

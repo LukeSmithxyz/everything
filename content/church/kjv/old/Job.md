@@ -2,6 +2,9 @@
 title: "Job"
 params:
   order: 18
+regions:
+  - levant
+  - mesopotamia
 ---
 
 

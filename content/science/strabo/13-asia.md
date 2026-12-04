@@ -1,6 +1,6 @@
 ---
 title: "Asia (Continued)"
-worktitle: "The Geography of Strabo, Volume 2 (of 3)"
+worktitle: "Geography"
 authors:
   - "Strabo"
 params:
@@ -8,6 +8,8 @@ params:
   order: 13
 genres:
   - science
+regions:
+  - armenia
 ---
 
 # BOOK XIII. ASIA.

@@ -9,6 +9,8 @@ params:
   def: 69
 genres:
   - history
+regions:
+  - egypt
 ---
 
 

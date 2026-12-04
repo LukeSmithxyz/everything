@@ -2,6 +2,10 @@
 title: "Colossians"
 params:
   order: 64
+regions:
+  - levant
+  - greece
+  - asia-minor
 ---
 
 

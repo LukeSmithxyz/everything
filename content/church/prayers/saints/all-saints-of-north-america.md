@@ -1,5 +1,7 @@
 ---
 title: "All Saints of North America"
+regions:
+  - america
 ---
 # Kontakion 1
 

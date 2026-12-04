@@ -2,6 +2,8 @@
 title: "Prayer of Azariah"
 params:
   order: 45
+regions:
+  - levant
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-worktitle: "The Geography of Strabo, Volume 1 (of 3)"
+worktitle: "Geography"
 title: "Introduction"
 authors:
   - "Strabo"
@@ -8,6 +8,9 @@ params:
   order: 1
 genres:
   - science
+regions:
+  - armenia
+  - egypt
 ---
 
 # SUMMARY.

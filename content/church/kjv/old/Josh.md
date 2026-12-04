@@ -2,6 +2,8 @@
 title: "Joshua"
 params:
   order: 6
+regions:
+  - levant
 ---
 
 

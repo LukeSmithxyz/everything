@@ -2,6 +2,8 @@
 title: "Zephaniah"
 params:
   order: 36
+regions:
+  - levant
 ---
 
 

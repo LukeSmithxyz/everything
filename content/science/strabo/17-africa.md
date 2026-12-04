@@ -1,6 +1,6 @@
 ---
 title: "Africa"
-worktitle: "The Geography of Strabo, Volume 3 (of 3)"
+worktitle: "Geography"
 authors:
   - "Strabo"
 params:
@@ -8,6 +8,9 @@ params:
   order: 17
 genres:
   - science
+regions:
+  - armenia
+  - egypt
 ---
 
 # SUMMARY.

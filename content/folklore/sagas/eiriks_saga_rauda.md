@@ -6,6 +6,8 @@ params:
   oriname: "Eiríks saga rauða"
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 

@@ -6,6 +6,8 @@ params:
   da: 1976
 genres:
   - science
+regions:
+  - america
 ---
 
 With introductions by Stanley Kipper and Peter Marin

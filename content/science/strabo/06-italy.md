@@ -1,5 +1,5 @@
 ---
-worktitle: "The Geography of Strabo, Volume 1 (of 3)"
+worktitle: "Geography"
 title: "Italy (Continued)"
 authors:
   - "Strabo"
@@ -10,6 +10,7 @@ genres:
   - science
 regions:
   - rome
+  - armenia
 ---
 
 # SUMMARY.

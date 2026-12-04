@@ -6,6 +6,8 @@ params:
   oriname: "Hrafnkels saga freysgoða"
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 

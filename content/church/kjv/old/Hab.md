@@ -2,6 +2,8 @@
 title: "Habakkuk"
 params:
   order: 35
+regions:
+  - levant
 ---
 
 

@@ -2,6 +2,9 @@
 title: "Esther"
 params:
   order: 17
+regions:
+  - levant
+  - mesopotamia
 ---
 
 

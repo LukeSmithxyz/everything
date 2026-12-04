@@ -2,6 +2,9 @@
 title: "John"
 params:
   order: 56
+regions:
+  - levant
+  - greece
 ---
 
 

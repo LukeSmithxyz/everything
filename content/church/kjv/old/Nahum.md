@@ -2,6 +2,8 @@
 title: "Nahum"
 params:
   order: 34
+regions:
+  - levant
 ---
 
 

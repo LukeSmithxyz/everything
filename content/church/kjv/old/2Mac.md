@@ -2,6 +2,9 @@
 title: "2 Maccabees"
 params:
   order: 49
+regions:
+  - levant
+  - greece
 ---
 
 

@@ -8,6 +8,8 @@ params:
   def: 1000
 genres:
   - history
+regions:
+  - scandinavia
 ---
 
 # Chapter 1 - Of Kveldulf and his sons.

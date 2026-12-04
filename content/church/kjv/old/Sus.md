@@ -2,6 +2,8 @@
 title: "Susanna"
 params:
   order: 46
+regions:
+  - levant
 ---
 
 

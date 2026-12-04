@@ -9,6 +9,8 @@ worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+regions:
+  - egypt
 ---
 
 

@@ -2,6 +2,9 @@
 title: "1 Timothy"
 params:
   order: 67
+regions:
+  - levant
+  - greece
 ---
 
 

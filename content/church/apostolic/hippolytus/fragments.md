@@ -6,6 +6,8 @@ params:
   translator: "S. D. F. Salmond"
   td: 1885
   da: 235
+regions:
+  - egypt
 ---
 
 I.

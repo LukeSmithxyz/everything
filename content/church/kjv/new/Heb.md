@@ -2,6 +2,9 @@
 title: "Hebrews"
 params:
   order: 71
+regions:
+  - levant
+  - greece
 ---
 
 

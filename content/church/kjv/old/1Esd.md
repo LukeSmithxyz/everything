@@ -2,6 +2,9 @@
 title: "1 Esdras"
 params:
   order: 50
+regions:
+  - levant
+  - mesopotamia
 ---
 
 

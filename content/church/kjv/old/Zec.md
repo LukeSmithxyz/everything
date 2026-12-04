@@ -2,6 +2,8 @@
 title: "Zechariah"
 params:
   order: 38
+regions:
+  - levant
 ---
 
 

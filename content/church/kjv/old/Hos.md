@@ -2,6 +2,8 @@
 title: "Hosea"
 params:
   order: 28
+regions:
+  - levant
 ---
 
 

@@ -8,6 +8,8 @@ params:
   dt: 1964
   des: 362
   def: 440
+regions:
+  - armenia
 ---
 
 # I.

@@ -2,6 +2,10 @@
 title: "Jeremiah"
 params:
   order: 24
+regions:
+  - egypt
+  - levant
+  - mesopotamia
 ---
 
 

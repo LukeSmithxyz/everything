@@ -1,6 +1,6 @@
 ---
 title: "Assyria, Mesopotamia and Arabia"
-worktitle: "The Geography of Strabo, Volume 3 (of 3)"
+worktitle: "Geography"
 authors:
   - "Strabo"
 params:
@@ -8,6 +8,9 @@ params:
   order: 16
 genres:
   - science
+regions:
+  - armenia
+  - egypt
 ---
 
 # SUMMARY

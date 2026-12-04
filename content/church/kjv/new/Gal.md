@@ -2,6 +2,10 @@
 title: "Galatians"
 params:
   order: 61
+regions:
+  - levant
+  - greece
+  - asia-minor
 ---
 
 

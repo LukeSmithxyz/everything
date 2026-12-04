@@ -1,5 +1,7 @@
 ---
 title: "Saint Raphael of Brooklyn"
+regions:
+  - america
 ---
 # Kontakion 1
 

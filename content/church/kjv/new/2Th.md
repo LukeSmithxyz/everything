@@ -2,6 +2,9 @@
 title: "2 Thessalonians"
 params:
   order: 66
+regions:
+  - levant
+  - greece
 ---
 
 

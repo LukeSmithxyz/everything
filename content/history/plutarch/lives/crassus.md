@@ -9,6 +9,8 @@ params:
   def: -53
 genres:
   - history
+regions:
+  - armenia
 ---
 
 

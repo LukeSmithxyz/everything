@@ -2,6 +2,9 @@
 title: "2 Kings"
 params:
   order: 12
+regions:
+  - levant
+  - mesopotamia
 ---
 
 

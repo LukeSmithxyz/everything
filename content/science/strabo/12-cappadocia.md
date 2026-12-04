@@ -1,6 +1,6 @@
 ---
 title: "Cappadocia"
-worktitle: "The Geography of Strabo, Volume 2 (of 3)"
+worktitle: "Geography"
 authors:
   - "Strabo"
 params:
@@ -8,6 +8,8 @@ params:
   order: 12
 genres:
   - science
+regions:
+  - armenia
 ---
 
 # SUMMARY.
