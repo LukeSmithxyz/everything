@@ -1,28 +1,43 @@
 #!/bin/sh
 
-# change/add the metadata variable for $1 to be set to $2 for file $3.
+# change/add the metadata variable for $1 to be set to $2 for files $3+.
 
-if [ -d "$3" ]; then
-	case "$1" in
-		tags|regions|genres)
+# Script can also read filename from standard output if no $3.
 
-			tags="\"$(echo $2 | sed "s|,|\",\"|g")\""
-			find "$3" -type f -iname '*.md' -exec yq-go -i -f process ".$1 += [$tags]" {} \;
-			;;
-		*)
-			find "$3" -type f -iname '*.md' -exec yq-go -i -f process ".$1 = \"$2\"" {} \;
-			;;
-	esac
+field="$1"
+value="$2"
 
+shift 2
+
+if [ ! -z "$@" ]; then
+	echo $@
 else
-	case "$1" in
-		tags|regions|genres)
+	while IFS=' ' read -r line; do
+		printf "%s\n" $line
+	done
+fi | while IFS=' ' read -r arg; do
+	if [ -d "$arg" ]; then
+		case "$field" in
+			tags|regions|genres)
 
-			tags="\"$(echo $2 | sed "s|,|\",\"|g")\""
-			yq-go -i -f process ".$1 += [$tags]" "$3"
-			;;
-		*)
-			yq-go -i -f process ".$1 = \"$2\"" "$3"
-			;;
-	esac
-fi
+				tags="\"$(echo $value | sed "s|,|\",\"|g")\""
+				find "$arg" -type f -iname '*.md' -exec yq-go -i -f process ".$field += [$tags]" {} \;
+				;;
+			*)
+				find "$arg" -type f -iname '*.md' -exec yq-go -i -f process ".$field = \"$value\"" {} \;
+				;;
+		esac
+
+	else
+		case "$field" in
+			tags|regions|genres)
+
+				tags="\"$(echo $value | sed "s|,|\",\"|g")\""
+				yq-go -i -f process ".$field += [$tags]" "$arg"
+				;;
+			*)
+				yq-go -i -f process ".$field = \"$value\"" "$arg"
+				;;
+		esac
+	fi
+done

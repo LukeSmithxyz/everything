@@ -37,12 +37,14 @@ if [ -d "$3" ]; then
 		dest="$curnum.md"
 		wks "$line" "$curnum" >> "$3/$curnum.md"
 		curnum="$((curnum+1))"
+		echo "Just downloaded $3/$curnum.md"
 		[ ! -z "$sleep" ] && sleep ${sleep:?}
 	done
 elif [ -f "$3" ]; then
 	echo "$nummed" | while read -r line; do
 		wks "$line" "$curnum" >> $3
 		curnum="$((curnum+1))"
+		echo "Just downloaded item $curnum."
 		[ ! -z "$sleep" ] && sleep ${sleep:?}
 	done
 else
