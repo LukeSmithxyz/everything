@@ -6,4 +6,6 @@ params:
   dt: 1916
   translator: "Ernest Brehaut"
   shownums: true
+genres:
+  - history
 ---
