@@ -8,7 +8,7 @@ params:
   des: -111
   def: -105
   da: -41
-genre:
+genres:
   - history
 ---
 

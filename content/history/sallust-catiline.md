@@ -7,7 +7,7 @@ params:
   dt: 1831
   da: -42
   de: -63
-genre:
+genres:
   - history
 ---
 
