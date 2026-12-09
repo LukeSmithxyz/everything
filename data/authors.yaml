@@ -509,3 +509,8 @@
 "Bartolomé de las Casas":
   birth: 1484
   death: 1566
+
+"St. Gregory of Tours":
+  birth: 538
+  death: 594
+  saint: true

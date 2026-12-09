@@ -18,7 +18,7 @@
 		}}
 	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "parens" true "by" true) }}
 	{{ end }}
-
+	{{ with .Param "frag" }}<a title="This document is a fragment of the original."><span class="fragicon">🧩</span></a>{{ end }}
 	{{ if and ( .IsPage ) ( in .Params.genres "tales" ) }}<span class="readtime">({{ .ReadingTime }} min. read)</span>{{ end }}
 	{{ if or ( isset .Params "des" ) ( isset .Params "de" ) ( isset .Params "def" ) }}
 	{{ end }}
