@@ -103,6 +103,9 @@
  d: "258"
  saint: true
 
+"Diogenes Laërtius":
+  d: 300
+  c: true
 
 "St. Dionysius the Areopagite":
  d: "96"

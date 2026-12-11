@@ -1,7 +1,8 @@
 ---
 title: "On Illustrious Men"
 authors:
-  - "St. Jerome and Gennadius of Massilla"
+  - "St. Jerome"
+  - "Gennadius of Massilla"
 a:
   b: 492
   end: 495

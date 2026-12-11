@@ -15,10 +15,10 @@
 	<a href="{{ .RelPermalink }}">
 		{{ .Title }}
 		</a>
-
-		{{ partial "date.html" ( index $data .Title ) }}
+		{{ with index $data .Title }}
+		<span class="authordate">({{- partial "date.html" ( collections.Merge . (dict "range" true ) ) -}})</span>
+		{{ end }}
 		{{ $num := ( where .Site.RegularPages ".Params.authors" "intersect" (slice .Title ) ).Len }}
-
 	{{- with $num }} <span class="docnum">({{ . }} 📁)</span>{{ end }}
 </li>
 {{- end }}
