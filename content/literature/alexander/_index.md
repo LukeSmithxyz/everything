@@ -11,4 +11,5 @@ t:
   l: "Greek & Armenian"
   d: 1969
   b: 1955
+shownums: true
 ---
