@@ -1,277 +1,277 @@
 "St. Adamnán of Iona":
- birth: "624"
- death: "704"
+ b: "624"
+ d: "704"
  saint: true
 
 
 "Aelfric":
- birth: "955"
- death: "1010"
+ b: "955"
+ d: "1010"
 
 
 "Aesop":
- birth: -620
- death: -564
+ b: -620
+ d: -564
 
 
 "Alexis De Tocqueville":
- birth: "1805"
- death: "1859"
+ b: "1805"
+ d: "1859"
 
 
 "St. Ambrose of Milan":
- birth: "339"
- death: "397"
+ b: "339"
+ d: "397"
  saint: true
 
 
 "Ammianus Marcellinus":
- birth: "330"
- death: "400"
+ b: "330"
+ d: "400"
 
 
 "St. Andrew of Crete":
- birth: "650"
- death: "740"
+ b: "650"
+ d: "740"
  saint: true
 
 
 "Aristides of Athens":
- death: "133"
+ d: "133"
 
 
 "Aristotle":
- birth: "-384"
- death: "-322"
+ b: "-384"
+ d: "-322"
 
 
 "Arthur Murphy":
- birth: "1727"
- death: "1805"
+ b: "1727"
+ d: "1805"
 
 
 "St. Athanasius of Alexandria":
- birth: "296"
- death: "373"
+ b: "296"
+ d: "373"
  saint: true
 
 
 "St. Athenagoras of Athens":
- birth: "115"
- death: "190"
+ b: "115"
+ d: "190"
  saint: true
 
 
 "St. Augustine of Hippo":
- birth: "354"
- death: "430"
+ b: "354"
+ d: "430"
  saint: true
 
 
 "Augustus":
- birth: "-63"
- death: "14"
+ b: "-63"
+ d: "14"
  fullname: "Gaius Octavius Augustus"
 
 
 "St. Bede the Venerable":
- birth: "672"
- death: "735"
+ b: "672"
+ d: "735"
  saint: true
 
 
 "St. Boethius":
- birth: "480"
- death: "524"
+ b: "480"
+ d: "524"
  saint: true
  fullname: "Anicius Manlius Severinus Boethius"
 
 
 "Cicero":
- birth: "-106"
- death: "-43"
+ b: "-106"
+ d: "-43"
  fullname: "Marcus Tullius Cicero"
 
 
 "St. Clement of Rome":
- death: "100"
+ d: "100"
  saint: true
 
 
 "St. Cyprian of Carthage":
- birth: "210"
- death: "258"
+ b: "210"
+ d: "258"
  saint: true
 
 
 "St. Dionysius the Areopagite":
- death: "96"
+ d: "96"
  saint: true
 
 
 "Edmund Burke":
- birth: "1729"
- death: "1797"
+ b: "1729"
+ d: "1797"
 
 
 "Elliot Stock":
- birth: "1838"
- death: "1911"
+ b: "1838"
+ d: "1911"
 
 
 "Epictetus":
- birth: "50"
- death: "135"
+ b: "50"
+ d: "135"
 
 
 "Epicurus":
- birth: "-341"
- death: "-270"
+ b: "-341"
+ d: "-270"
 
 
 "Eusebius of Caesarea":
- birth: "260"
- death: "339"
+ b: "260"
+ d: "339"
 
 
 "Frances Alice Forbes":
- birth: "1869"
- death: "1936"
+ b: "1869"
+ d: "1936"
 
 
 "Flavius Josephus":
- birth: "36"
- death: "100"
+ b: "36"
+ d: "100"
 
 
 "Gennadius of Massilla":
- death: "496"
+ d: "496"
 
 
 "Geoffrey of Monmouth":
- birth: "1095"
- death: "1155"
+ b: "1095"
+ d: "1155"
 
 
 "George Long":
- birth: "1800"
- death: "1879"
+ b: "1800"
+ d: "1879"
 
 
 "St. Gildas":
- birth: "475"
- death: "570"
+ b: "475"
+ d: "570"
  saint: true
 
 
 "Gregory Dix":
- birth: "1901"
- death: "1952"
+ b: "1901"
+ d: "1952"
 
 
 "St. Gregory of Nyssa":
- birth: "335"
- death: "394"
+ b: "335"
+ d: "394"
  saint: true
 
 
 "St. Gregory the Great":
- birth: "540"
- death: "604"
+ b: "540"
+ d: "604"
  saint: true
 
 
 "Herodian":
- birth: "170"
- death: "240"
+ b: "170"
+ d: "240"
 
 
 "Herodotus":
- birth: "-484"
- death: "-425"
+ b: "-484"
+ d: "-425"
 
 
 "Hippocrates":
- birth: "-460"
- death: "-370"
+ b: "-460"
+ d: "-370"
 
 
 "St. Hippolytus of Rome":
- birth: "165"
- death: "235"
+ b: "165"
+ d: "235"
  saint: true
 
 
 "Horace":
- birth: "-65"
- death: "-8"
+ b: "-65"
+ d: "-8"
 
 
 "St. Ignatius of Antioch":
- death: "108"
+ d: "108"
  saint: true
 
 
 "St. Irenaeus of Lyons":
- death: "191"
+ d: "191"
  saint: true
 
 
 "Isaac Newton":
- birth: "1643"
- death: "1727"
+ b: "1643"
+ d: "1727"
 
 
 "St. Isidore of Seville":
- birth: "560"
- death: "636"
+ b: "560"
+ d: "636"
  saint: true
 
 
 "Jacob Grimm":
- birth: "1785"
- death: "1863"
+ b: "1785"
+ d: "1863"
 
 
 "St. Jerome":
- birth: "342"
- death: "420"
+ b: "342"
+ d: "420"
  saint: true
 
 
 "St. John Cassian":
- birth: "360"
- death: "435"
+ b: "360"
+ d: "435"
  saint: true
 
 
 "St. John Chrysostom":
- birth: "347"
- death: "407"
+ b: "347"
+ d: "407"
  saint: true
 
 
 "St. John Damascene":
- birth: "675"
- death: "749"
+ b: "675"
+ d: "749"
  saint: true
 
 
 "Julius Caesar":
  fullname: "Gaius Julius Caesar"
- birth: "-100"
- death: "-44"
+ b: "-100"
+ d: "-44"
 
 
 "St. Justin Martyr":
- birth: "90"
- death: "165"
+ b: "90"
+ d: "165"
  saint: true
 
 
 "St. Koriwn":
- birth: "380"
- death: "450"
+ b: "380"
+ d: "450"
  saint: true
 
 
@@ -280,242 +280,242 @@
 
 
 "Lucretius":
- birth: "-99"
- death: "-55"
+ b: "-99"
+ d: "-55"
  fullname: "Titus Lucretius Carus"
 
 
 "Marquess of John Patrick Crichton-Stuart Bute":
- birth: "1847"
- death: "1900"
+ b: "1847"
+ d: "1900"
 
 
 "St. Nennius":
- death: "809"
+ d: "809"
  saint: true
 
 
 "St. Nikolai Velimirovich":
- birth: "1881"
- death: "1956"
+ b: "1881"
+ d: "1956"
  saint: true
 
 
 "Ovid":
- birth: "-43"
- death: "18"
+ b: "-43"
+ d: "18"
 
 
 "Papias":
- birth: "60"
- death: "130"
+ b: "60"
+ d: "130"
 
 
 "St. Patrick":
- birth: "385"
- death: "461"
+ b: "385"
+ d: "461"
  saint: true
 
 
 "Peter Heylyn":
- birth: "1599"
- death: "1662"
+ b: "1599"
+ d: "1662"
 
 
 "St. Philaret of Moscow":
- birth: "1782"
- death: "1867"
+ b: "1782"
+ d: "1867"
  saint: true
 
 
 "Plato":
- birth: "-428"
- death: "-347"
+ b: "-428"
+ d: "-347"
 
 
 "Pliny the Elder":
- birth: "23"
- death: "79"
+ b: "23"
+ d: "79"
 
 
 "Plotinus":
- birth: "204"
- death: "270"
+ b: "204"
+ d: "270"
 
 
 "Plutarch":
- birth: "50"
- death: "120"
+ b: "50"
+ d: "120"
  fullname: "Lucius Mestrius Plutarchus"
 
 
 "St. Polycarp of Smyrna":
- birth: "69"
- death: "155"
+ b: "69"
+ d: "155"
  saint: true
 
 
 "Proclus":
- birth: "412"
- death: "485"
+ b: "412"
+ d: "485"
 
 
 "Procopius":
- birth: "500"
- death: "565"
+ b: "500"
+ d: "565"
 
 
 "Ray Peat":
- birth: "1936"
- death: "2022"
+ b: "1936"
+ d: "2022"
 
 
 "Robert Filmer":
- birth: "1588"
- death: "1653"
+ b: "1588"
+ d: "1653"
 
 
 "Seumas MacManus":
- birth: "1867"
- death: "1960"
+ b: "1867"
+ d: "1960"
 
 
 "Snorri Sturluson":
- birth: "1179"
- death: "1241"
+ b: "1179"
+ d: "1241"
 
 
 "St. Sophronius of Jerusalem":
- birth: "560"
- death: "638"
+ b: "560"
+ d: "638"
  saint: true
 
 
 "Sozomen":
- birth: "400"
- death: "450"
+ b: "400"
+ d: "450"
 
 
 "Strabo":
- birth: "-64"
- death: "24"
+ b: "-64"
+ d: "24"
 
 
 "Sulpitius Severus":
- birth: "363"
- death: "425"
+ b: "363"
+ d: "425"
 
 
 "Tacitus":
- birth: "56"
- death: "120"
+ b: "56"
+ d: "120"
  fullname: "Publius Cornelius Tacitus"
 
 
 "St. Theophilus of Antioch":
- death: "183"
+ d: "183"
  saint: true
 
 
 "Thomas Malory":
- birth: "1393"
- death: "1470"
+ b: "1393"
+ d: "1470"
 
 
 "Thucydides":
- birth: "-460"
- death: "-400"
+ b: "-460"
+ d: "-400"
 
 
 "Tito Colliander":
- birth: "1904"
- death: "1989"
+ b: "1904"
+ d: "1989"
 
 
 "St. Vincent of Lérins":
- death: "445"
+ d: "445"
  saint: true
 
 
 "Virgil":
- birth: "-70"
- death: "-19"
+ b: "-70"
+ d: "-19"
 
 
 "Wilhelm Grimm":
- birth: "1786"
- death: "1859"
+ b: "1786"
+ d: "1859"
 
 
 "William Cobbett":
- birth: "1763"
- death: "1835"
+ b: "1763"
+ d: "1835"
 
 "Eunapius":
-  birth: 347
-  death: 420
+  b: 347
+  d: 420
 
 "Galen":
-  birth: 129
-  death: 216
+  b: 129
+  d: 216
   fullname: "Aelius Galenus"
 
 "Sallust":
-  birth: -86
-  death: -35
+  b: -86
+  d: -35
   fullname: "Gaius Sallustius Crispus"
 
 "Livy":
-  birth: -59
-  death: 17
+  b: -59
+  d: 17
   fullname: "Titus Livius"
 
 "Polybius":
-  birth: -200
-  death: -118
+  b: -200
+  d: -118
 
 "Isocrates":
-  birth: -436
-  death: -338
+  b: -436
+  d: -338
 
 "Thomas Aquinas":
-  birth: 1225
-  death: 1274
+  b: 1225
+  d: 1274
 
-"Vahan Kurkjian":
-  birth: 1863
-  death: 1961
+"Vahan M. Kurkjian":
+  b: 1863
+  d: 1961
 
 "Hetum the Historian":
-  birth: 1240
-  death: 1320
+  b: 1240
+  d: 1320
 
 "Mkhitar Gosh":
-  birth: 1130
-  death: 1213
+  b: 1130
+  d: 1213
 
 "Alexander Hamilton":
-  birth: 1755
-  death: 1804
+  b: 1755
+  d: 1804
 
 "James Madison":
-  birth: 1751
-  death: 1836
+  b: 1751
+  d: 1836
 
 "John Jay":
-  birth: 1745
-  death: 1829
+  b: 1745
+  d: 1829
 
 "Bartolomé de las Casas":
-  birth: 1484
-  death: 1566
+  b: 1484
+  d: 1566
 
 "St. Gregory of Tours":
-  birth: 538
-  death: 594
+  b: 538
+  d: 594
   saint: true
 
 "Suetonius":
   fullname: "Gaius Suetonius Tranquillus"
-  birth: 69
-  death: 122
+  b: 69
+  d: 122

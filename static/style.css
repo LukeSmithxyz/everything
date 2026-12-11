@@ -12,12 +12,9 @@ header #upperworktitle {
 	display: block ;
 }
 
-header .eventdate::before {
-	content: "Taking place " ;
-}
-
 header .authordate {
 	display: block ;
+	color: gray ;
 }
 
 header .translation {
