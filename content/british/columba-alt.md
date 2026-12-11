@@ -2,13 +2,13 @@
 title: "The Life of Saint Columba, Apostle of Scotland"
 authors:
   - "F. A. Forbes"
-params:
-  des: 521
-  def: 597
 genres:
   - history
 regions:
   - britain
+e:
+  b: 521
+  d: 597
 ---
 
 "The Kingdom of Heaven, O man, requireth no other price than thyself:

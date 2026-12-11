@@ -2,12 +2,12 @@
 title: "Poetics"
 authors:
   - "Aristotle"
-params:
-  translator: "S. H. Butcher"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "S. H. Butcher"
 ---
 
 

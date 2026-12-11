@@ -2,16 +2,18 @@
 title: "The Life of Cnaeus Julius Agricola"
 authors:
   - "Tacitus"
-params:
-  da: 98
-  des: 77
-  def: 84
-  translator: "Edward Brooks, Jr."
 genres:
   - history
 regions:
   - britain
   - rome
+a:
+  d: 98
+e:
+  b: 77
+  d: 84
+t:
+  by: "Edward Brooks, Jr."
 ---
 
 ¶ 1. The ancient custom of transmitting to posterity the actions and

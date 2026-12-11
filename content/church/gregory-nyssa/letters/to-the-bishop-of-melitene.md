@@ -2,9 +2,9 @@
 title: "To the Bishop of Melitene"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 Letter XIV[^1].—To the Bishop of Melitene.
 

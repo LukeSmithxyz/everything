@@ -2,11 +2,11 @@
 title: "Romulus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 2
 genres:
   - history
+order: 2
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

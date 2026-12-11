@@ -3,9 +3,10 @@ worktitle: "Summa Theologiae"
 title: "Second Part of Part II"
 authors:
   - "Thomas Aquinas"
-params:
-  order: 3
-  translator: "Fathers of the English Dominican Province"
-  da: 1274
-  shownums: true
+order: 3
+a:
+  d: 1274
+t:
+  by: "Fathers of the English Dominican Province"
+shownums: true
 ---

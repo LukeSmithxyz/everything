@@ -3,11 +3,12 @@ title: "Antonius the monk"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 88
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 88
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

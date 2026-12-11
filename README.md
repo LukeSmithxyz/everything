@@ -72,3 +72,33 @@ chmeta tags science,philosophy filename.md
 ```
 
 Note that `tags` for `$1` is special and will only append tags, not delete them.
+
+
+# Metadata
+
+Here is what the somewhat obscure, but very important metadata tags do. The site will generate information based on these tags:
+
+```
+title: "This a hypothetical work"
+subtitle: "Here is a subtitle"		# Optional
+authors:
+  - "Author One"	# Note that even if there is only one author, you must use this format (with a list item).
+  - "Another author"
+e:			# "e" for "event." For works of history especially, this tells us when an event happened. ONLY USE YEARS.
+  b: 200		# This is an optional "beginning/birth" date tag.
+  d: 250		# THIS IS THE PRIMARY DATE TAG. If used with `b`, it will be a range
+  c: true		# Think "circa," this means that the `d` tag is only an approximation and will show as such.
+  range: true		# This forges there to show a range of dates, even if there is no `b` tag. E.g. normally if no `b`, but `d`
+a:
+  b: 300		# Note that `b` here means the (optional) beginning time of writing. It is not an author's birth, which is stored in site data.
+  d: 302		# THIS IS THE PRIMARY DATE TAG (for the date of authorship)
+  c: true		# Means the same as above if necessary. All other variables like `sc` and `range` can work here too if necessary.
+order:			# This is the order the piece appears in the larger work. Could be chapter or book number in a collection.
+shownums: true		# If this work has subpages, this causes its subpages to show their own `order` number in the list. This is if you have named titles w/o numbers and also want the chapter/book numbers visible to the viewer.
+t:			# This is translation information and has the SAME date values `d`, optionally `b`, `c`, `range`, etc as other date categories, but with more:
+  d: 1900		# This means "translated in 1900"
+  l: "Greek"		# For the original language"
+  by: "Billy Johnson"	# The translator name
+poem: true		# This is for versified poetry pages that would benefit from more narrow margins.
+
+```

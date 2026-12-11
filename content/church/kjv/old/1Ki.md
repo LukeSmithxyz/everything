@@ -1,10 +1,9 @@
 ---
 title: "1 Kings"
-params:
-  order: 11
 regions:
   - egypt
   - levant
+order: 11
 ---
 
 

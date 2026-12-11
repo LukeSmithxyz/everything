@@ -2,13 +2,14 @@
 title: "Agis"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 51
-  des: -264
-  def: -241
 genres:
   - history
+order: 51
+e:
+  b: -264
+  d: -241
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

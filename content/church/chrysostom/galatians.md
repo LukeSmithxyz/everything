@@ -2,9 +2,9 @@
 title: "Commentary on Galatians"
 authors:
   - "St. John Chrysostom"
-params:
-  translator: "Alexander Gross"
-  dt: 1889
+t:
+  d: 1889
+  by: "Alexander Gross"
 ---
 
 ## Chapter I.

@@ -3,9 +3,9 @@ title: "On the Faith"
 subtitle: "To Simplicius"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 
 God commands us by His prophet not to esteem any new God to be God, and not to

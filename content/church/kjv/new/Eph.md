@@ -1,11 +1,10 @@
 ---
 title: "Ephesians"
-params:
-  order: 62
 regions:
   - levant
   - greece
   - asia-minor
+order: 62
 ---
 
 

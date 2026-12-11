@@ -1,10 +1,9 @@
 ---
 title: "2 Corinthians"
-params:
-  order: 60
 regions:
   - levant
   - greece
+order: 60
 ---
 
 

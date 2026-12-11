@@ -2,11 +2,12 @@
 title: "Fragments"
 authors:
   - "Papias"
-params:
-  dt: 1885
-  translator: "Philip Schaff"
-  das: 60
-  daf: 130
+a:
+  b: 60
+  end: 130
+t:
+  d: 1885
+  by: "Philip Schaff"
 ---
 
 

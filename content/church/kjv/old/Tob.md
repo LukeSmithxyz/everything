@@ -1,9 +1,8 @@
 ---
 title: "Tobit"
-params:
-  order: 40
 regions:
   - levant
+order: 40
 ---
 
 

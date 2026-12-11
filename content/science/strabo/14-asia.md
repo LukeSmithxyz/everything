@@ -3,13 +3,13 @@ title: "Asia (Further continued)"
 worktitle: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "W. Fanconer"
-  order: 14
 genres:
   - science
 regions:
   - armenia
+order: 14
+t:
+  by: "W. Fanconer"
 ---
 
 # SUMMARY.

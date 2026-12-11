@@ -1,15 +1,14 @@
 ---
 title: "The Story of Burnt Njal"
-params:
-  translator: "George W. DaSent"
-  transdate: "1861"
-  oriname: "Brennu-Njáls saga"
-  des: 960
-  def: 1020
 genres:
   - history
 regions:
   - scandinavia
+e:
+  b: 960
+  d: 1020
+t:
+  by: "George W. DaSent"
 ---
 
 # Chapter 1 - Of Fiddle Mord

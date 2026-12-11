@@ -2,13 +2,14 @@
 title: "Caius Marius"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 31
-  des: -155
-  def: -86
 genres:
   - history
+order: 31
+e:
+  b: -155
+  d: -86
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

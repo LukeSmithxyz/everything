@@ -2,8 +2,8 @@
 title: "On Penance"
 authors:
   - "St. Gildas"
-params:
-  dt: 1899
+t:
+  d: 1899
 ---
 
 Beginning of Gildas' preface respecting penance.[^1]

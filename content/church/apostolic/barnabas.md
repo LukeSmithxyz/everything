@@ -2,11 +2,12 @@
 title: "The Epistle of Barnabas"
 authors:
   - "Pseudo-Barnabas"
-params:
-  translator: "Philip Schaff"
-  dt: 1885
-  das: 70
-  daf: 132
+a:
+  b: 70
+  end: 132
+t:
+  d: 1885
+  by: "Philip Schaff"
 ---
 
 # Chapter I.—After the salutation, the writer declares that he would communicate to his brethren something of that which he had himself received.

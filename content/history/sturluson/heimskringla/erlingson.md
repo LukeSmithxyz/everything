@@ -2,18 +2,20 @@
 title: "Magnus Erlingson's Saga"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 16
-  da: 1230
-  des: 1161
-  def: 1184
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 16
+a:
+  d: 1230
+e:
+  b: 1161
+  d: 1184
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 # Of Magnus Erlingson's Beginning.
 

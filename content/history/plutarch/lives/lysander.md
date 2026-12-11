@@ -2,13 +2,14 @@
 title: "Lysander"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 32
-  des: -445
-  def: -395
 genres:
   - history
+order: 32
+e:
+  b: -445
+  d: -395
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

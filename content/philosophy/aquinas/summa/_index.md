@@ -2,7 +2,8 @@
 title: "Summa Theologiae"
 authors:
   - "Thomas Aquinas"
-params:
-  translator: "Fathers of the English Dominican Province"
-  da: 1274
+a:
+  d: 1274
+t:
+  by: "Fathers of the English Dominican Province"
 ---

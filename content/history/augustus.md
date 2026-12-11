@@ -2,15 +2,18 @@
 title: "The Deeds of the Divine Augustus"
 authors:
   - "Augustus"
-params:
-  translator: "Thomas Bushnell"
-  da: 14
-  def: 14
-  des: -27
 genres:
   - history
 regions:
   - rome
+t:
+  a: "Thomas Bushnell"
+  l: "Latin"
+a:
+  d: 14
+e:
+  b: -27
+  d: 14
 ---
 
 

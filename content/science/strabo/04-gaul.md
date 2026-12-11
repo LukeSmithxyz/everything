@@ -3,13 +3,13 @@ worktitle: "Geography"
 title: "Gaul"
 authors:
   - "Strabo"
-params:
-  translator: "H. C. Hamilton"
-  order: 4
 genres:
   - science
 regions:
   - france
+order: 4
+t:
+  by: "H. C. Hamilton"
 ---
 
 # BOOK IV. GAUL.

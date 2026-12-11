@@ -1,9 +1,8 @@
 ---
 title: "Leviticus"
-params:
-  order: 3
 regions:
   - levant
+order: 3
 ---
 
 

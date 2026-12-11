@@ -3,10 +3,10 @@ title: "Preface to Part II"
 worktitle: "Conferences"
 authors:
   - "St. John Cassian"
-params:
-  order: 10.5
-  dt: 1894
-  translator: "Edgar C. S. Gibson"
+order: 10.5
+t:
+  d: 1894
+  by: "Edgar C. S. Gibson"
 ---
 
 Preface.

@@ -2,13 +2,13 @@
 title: "The Performance of the Liturgy"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 2
 worktitle: "The Shape of the Liturgy"
 genres:
   - history
   - poetry
+order: 2
+a:
+  d: 1945
 ---
 
 

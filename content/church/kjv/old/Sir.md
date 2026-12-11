@@ -1,9 +1,8 @@
 ---
 title: "Sirach"
-params:
-  order: 43
 regions:
   - levant
+order: 43
 ---
 
 

@@ -2,10 +2,11 @@
 title: "On the Resurrection (Fragments)"
 authors:
   - "St. Justin Martyr"
-params:
-  da: 155
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
+a:
+  d: 155
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 # I.--THE SELF-EVIDENCING POWER OF TRUTH.

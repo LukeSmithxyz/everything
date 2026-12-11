@@ -2,15 +2,16 @@
 title: "Pompeius"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 45
-  des: -106
-  def: -48
 genres:
   - history
 regions:
   - armenia
+order: 45
+e:
+  b: -106
+  d: -48
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

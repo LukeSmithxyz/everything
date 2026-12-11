@@ -2,13 +2,13 @@
 authors:
   - "Hippocrates"
 title: "On Regimen in Acute Diseases"
-params:
-  dt: 1849
-  translator: "Francis Adams"
 genres:
   - science
 regions:
   - greece
+t:
+  d: 1849
+  by: "Francis Adams"
 ---
 
 1\. Those who composed what are called "The Cnidian Sentences" have described

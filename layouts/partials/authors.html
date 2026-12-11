@@ -1,22 +1,11 @@
-{{ $includedate := index .includedate }}
-
-{{ $gen := index .gen }}
-
-{{ $by := index .by }}
-
-{{ with $by }} by {{ end }}
-
-{{ range .data }}
-
-
-{{ $birth := index hugo.Data.authors . "birth" }}
-{{ $death := index hugo.Data.authors . "death" }}
-{{ $url := strings.ToLower ( replace . " " "-" ) }}
-
+{{- $includedate := index .includedate -}}
+{{- $gen := index .gen -}}
+{{- $by := index .by -}}
+{{- with $by }} by {{ end -}}
+{{- range .data -}}
+{{- $authordata := index hugo.Data.authors . -}}
+{{- $url := strings.ToLower ( replace . " " "-" ) -}}
 <span class="author"><a href="/authors/{{ $url }}">{{ . }}</a>
-	{{ if $includedate }}
-	{{ partial "daterange.html" (dict "start" $birth "end" $death "parens" true ) }}
-	{{ end }}
-	{{- with $gen -}}'s{{ end }}
-</span>
-{{ end }}
+	{{- if $includedate }} ({{- partial "date.html" $authordata }}){{ end -}}
+	{{- with $gen -}}'s{{ end -}}
+</span>{{- end }}

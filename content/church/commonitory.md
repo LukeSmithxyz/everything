@@ -3,11 +3,12 @@ title: "Commonitory"
 subtitle: "For the Antiquity and Universality of the Catholic Faith Against the Profane Novelties of All Heresies."
 authors:
   - "St. Vincent of Lérins"
-params:
-  das: 431
-  daf: 445
-  translator: "C. A. Heurtley"
-  dt: 1894
+a:
+  b: 431
+  end: 445
+t:
+  d: 1894
+  by: "C. A. Heurtley"
 ---
 
 # Chapter 1. The Object of the Following Treatise.

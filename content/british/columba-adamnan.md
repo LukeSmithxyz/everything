@@ -2,13 +2,13 @@
 title: "The Life of Saint Columba"
 authors:
   - "St. Adamnán of Iona"
-params:
-  des: 521
-  def: 597
 genres:
   - history
 regions:
   - britain
+e:
+  b: 521
+  d: 597
 ---
 
 

@@ -2,13 +2,14 @@
 title: "Aemilius"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 19
-  des: -229
-  def: -160
 genres:
   - history
+order: 19
+e:
+  b: -229
+  d: -160
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

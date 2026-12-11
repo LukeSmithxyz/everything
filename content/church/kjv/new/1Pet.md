@@ -1,10 +1,9 @@
 ---
 title: "1 Peter"
-params:
-  order: 73
 regions:
   - levant
   - greece
+order: 73
 ---
 
 

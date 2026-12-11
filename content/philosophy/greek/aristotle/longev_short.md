@@ -2,12 +2,12 @@
 title: "On Longevity and Shortness of Life"
 authors:
   - "Aristotle"
-params:
-  translator: "G. R. T. Ross"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "G. R. T. Ross"
 ---
 
 

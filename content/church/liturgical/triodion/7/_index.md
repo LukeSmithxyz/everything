@@ -1,6 +1,5 @@
 ---
 title: "Holy Week"
 worktitle: "The Triodion"
-params:
-  order: 7
+order: 7
 ---

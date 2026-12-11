@@ -2,13 +2,14 @@
 title: "Pelopidas"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 21
-  des: -410
-  def: -364
 genres:
   - history
+order: 21
+e:
+  b: -410
+  d: -364
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

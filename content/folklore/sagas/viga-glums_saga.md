@@ -1,13 +1,11 @@
 ---
 title: "The Saga of Viga-Glum"
-params:
-  transdate: "1866"
-  translator: "Edmund Head"
-  oriname: "Víga-Glúms saga"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "Edmund Head"
 ---
 
 

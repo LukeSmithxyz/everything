@@ -2,13 +2,14 @@
 title: "Aristeides"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 24
-  des: -530
-  def: -468
 genres:
   - history
+order: 24
+e:
+  b: -530
+  d: -468
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

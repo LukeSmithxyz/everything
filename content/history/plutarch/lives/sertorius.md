@@ -2,13 +2,14 @@
 title: "Sertorius"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 41
-  des: -130
-  def: -72
 genres:
   - history
+order: 41
+e:
+  b: -130
+  d: -72
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

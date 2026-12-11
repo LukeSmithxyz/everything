@@ -2,13 +2,13 @@
 title: "The Pre-Nicene Background of the Liturgy"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 6
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+order: 6
+a:
+  d: 1945
 ---
 
 

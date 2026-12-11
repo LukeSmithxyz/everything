@@ -16,11 +16,8 @@
 		{{ .Title }}
 		</a>
 
-		{{ $birth := index $data .Title "birth" }}
-		{{ $death := index $data .Title "death" }}
-
+		{{ partial "date.html" ( index $data .Title ) }}
 		{{ $num := ( where .Site.RegularPages ".Params.authors" "intersect" (slice .Title ) ).Len }}
-		{{ partial "daterange.html" ( dict "start" $birth "end" $death "parens" true  ) }}
 
 	{{- with $num }} <span class="docnum">({{ . }} 📁)</span>{{ end }}
 </li>

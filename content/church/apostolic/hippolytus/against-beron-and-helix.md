@@ -2,10 +2,10 @@
 title: "Against Baron and Helix (Fragments)"
 authors:
   - "St. Hippolytus of Rome"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  td: 1885
-  da: 235
+a:
+  d: 235
+t:
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 FRAGMENTS OF A DISCOURSE, ALPHABETICALLY DIVIDED, ON THE DIVINE NATURE AND THE INCARNATION, AGAINST THE HERETICS BERON AND HELIX, THE BEGINNING OF WHICH WAS IN THESE WORDS, "HOLY, HOLY, HOLY, LORD GOD OF SABAOTH, WITH VOICE NEVER SILENT THE SERAPHIM EXCLAIM AND GLORIFY GOD."

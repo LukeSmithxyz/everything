@@ -2,10 +2,11 @@
 title: "Answer to Eunomius' Second Book"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 379
+a:
+  d: 379
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 
 The[^1] first part of my contentions against Eunomius has with God's help been

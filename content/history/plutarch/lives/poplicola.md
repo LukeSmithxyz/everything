@@ -2,12 +2,13 @@
 title: "Poplicola"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 8
-  de: -500
 genres:
   - history
+order: 8
+e:
+  d: -500
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

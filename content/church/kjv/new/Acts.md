@@ -1,12 +1,11 @@
 ---
 title: "The Acts"
-params:
-  order: 57
 regions:
   - levant
   - greece
   - asia-minor
   - rome
+order: 57
 ---
 
 

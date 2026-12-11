@@ -1,9 +1,8 @@
 ---
 title: "Ruth"
-params:
-  order: 8
 regions:
   - levant
+order: 8
 ---
 
 

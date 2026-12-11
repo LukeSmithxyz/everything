@@ -2,12 +2,13 @@
 title: "Dialogue with Trypho"
 authors:
   - "St. Justin Martyr"
-params:
-  da: 155
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
 regions:
   - egypt
+a:
+  d: 155
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 # I -- Introduction

@@ -2,10 +2,11 @@
 authors:
   - "St. Cyprian of Carthage"
 title: "On the Lord's Prayer"
-params:
-  translator: "Robert Ernest Wallis"
-  dt: 1885
-  da: 252
+a:
+  d: 252
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 
 Argument.—The Treatise of Cyprian on the Lord's Prayer Comprises Three

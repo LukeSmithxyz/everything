@@ -1,8 +1,7 @@
 ---
 title: "Resurrectional Extracts for Tone 3"
 worktitle: "Tone 3"
-params:
-  order: 0
+order: 0
 ---
 <style>blockquote { color: darkred; font-style: italic;} em { color: darkred ;}</style>
 

@@ -2,11 +2,11 @@
 title: "Pelopidas with Marcellus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 23
 genres:
   - history
+order: 23
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

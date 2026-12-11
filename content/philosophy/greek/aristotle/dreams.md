@@ -2,12 +2,12 @@
 title: "On Dreams"
 authors:
   - "Aristotle"
-params:
-  translator: "J. I. Beare"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "J. I. Beare"
 ---
 
 

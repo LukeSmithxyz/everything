@@ -1,12 +1,12 @@
 ---
 title: "The Annals of Ulster"
-params:
-  des: 431
-  def: 1201
 genres:
   - history
 regions:
   - britain
+e:
+  b: 431
+  d: 1201
 ---
 
 

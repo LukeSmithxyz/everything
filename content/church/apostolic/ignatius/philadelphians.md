@@ -2,10 +2,11 @@
 title: "To the Philadelphians"
 authors:
   - "St. Ignatius of Antioch"
-params:
-  da: 107
-  translator: "J. B. Lightfoot"
-  dt: 1891
+a:
+  d: 107
+t:
+  d: 1891
+  by: "J. B. Lightfoot"
 ---
 
 # Introduction

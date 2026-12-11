@@ -2,15 +2,15 @@
 title: "The Eucharistic Prayer"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 7
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
 regions:
   - egypt
+order: 7
+a:
+  d: 1945
 ---
 
 

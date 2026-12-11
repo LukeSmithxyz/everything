@@ -2,11 +2,11 @@
 title: "Numa"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 5
 genres:
   - history
+order: 5
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

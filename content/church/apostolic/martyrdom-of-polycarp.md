@@ -1,9 +1,11 @@
 ---
 title: "The Martyrdom of Polycarp"
-params:
-  translator: "J. B. Lightfoot"
-  da: 155
-  de: 155
+a:
+  d: 155
+e:
+  d: 155
+t:
+  by: "J. B. Lightfoot"
 ---
 
 # Prologue

@@ -2,10 +2,9 @@
 title: "Lives of Rhetoricians"
 authors:
   - "Suetonius"
-params:
-  translator: "J. C. Rolfe"
-  dt: 1914
-  frag: true
+t:
+  d: 1914
+  by: "J. C. Rolfe"
 ---
 
 1 1   1 The study of rhetoric was introduced

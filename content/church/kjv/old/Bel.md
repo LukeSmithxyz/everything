@@ -1,10 +1,9 @@
 ---
 title: "Bel and the Dragon"
-params:
-  order: 47
 regions:
   - levant
   - mesopotamia
+order: 47
 ---
 
 

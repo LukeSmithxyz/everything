@@ -3,15 +3,16 @@ worktitle: "Histories"
 title: "The End of the German Revolt"
 authors:
   - "Tacitus"
-params:
-  da: 105
-  translator: "W. Hamilton Fyfe"
-  dt: 1912
-  order: 6
 genres:
   - history
 regions:
   - rome
+order: 6
+a:
+  d: 105
+t:
+  d: 1912
+  by: "W. Hamilton Fyfe"
 ---
 
 After the severe reverse at Trier[518] Civilis recruited his army       14

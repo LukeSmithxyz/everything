@@ -2,14 +2,16 @@
 title: "The War with Jugurtha"
 authors:
   - "Sallust"
-params:
-  translator: "John C. Rolfe"
-  dt: 1921
-  des: -111
-  def: -105
-  da: -41
 genres:
   - history
+a:
+  d: -41
+e:
+  b: -111
+  d: -105
+t:
+  d: 1921
+  by: "John C. Rolfe"
 ---
 
 # I

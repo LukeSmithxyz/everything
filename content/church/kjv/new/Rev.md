@@ -1,12 +1,11 @@
 ---
 title: "Revelation"
-params:
-  order: 79
 regions:
   - levant
   - greece
   - rome
   - mesopotamia
+order: 79
 ---
 
 

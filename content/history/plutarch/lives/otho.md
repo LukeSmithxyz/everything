@@ -2,15 +2,16 @@
 title: "Otho"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 68
-  des: 32
-  def: 69
 genres:
   - history
 regions:
   - egypt
+order: 68
+e:
+  b: 32
+  d: 69
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

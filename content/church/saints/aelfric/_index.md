@@ -2,10 +2,11 @@
 title: "Lives of the Saints"
 authors:
   - "Aelfric"
-params:
-  das: 996
-  daf: 997
-  translator: "Walter W. Skeat"
-  dt: 1781
-  shownums: 1
+a:
+  b: 996
+  end: 997
+t:
+  d: 1781
+  by: "Walter W. Skeat"
+shownums: 1
 ---

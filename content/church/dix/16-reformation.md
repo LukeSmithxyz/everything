@@ -2,13 +2,13 @@
 title: "The Reformation and the Anglican Liturgy"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 16
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+order: 16
+a:
+  d: 1945
 ---
 
 

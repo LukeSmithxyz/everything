@@ -3,9 +3,10 @@ worktitle: "Summa Theologiae"
 title: "Appendix"
 authors:
   - "Thomas Aquinas"
-params:
-  order: 6
-  translator: "Fathers of the English Dominican Province"
-  da: 1274
-  shownums: true
+order: 6
+a:
+  d: 1274
+t:
+  by: "Fathers of the English Dominican Province"
+shownums: true
 ---

@@ -2,13 +2,14 @@
 title: "Sulla"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 33
-  des: -138
-  def: -78
 genres:
   - history
+order: 33
+e:
+  b: -138
+  d: -78
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

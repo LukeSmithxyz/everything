@@ -1,13 +1,14 @@
 ---
 title: "Annals of the Reign of Alfred the Great"
-params:
-  translator: "J. A. Giles"
-  des: 849
-  def: 887
 genres:
   - history
 regions:
   - britain
+e:
+  b: 849
+  d: 887
+t:
+  by: "J. A. Giles"
 ---
 
 BY ASSER OF SAINT DAVID'S.

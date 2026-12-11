@@ -3,10 +3,10 @@ title: "Preface"
 worktitle: "Conferences"
 authors:
   - "St. John Cassian"
-params:
-  order: 0
-  dt: 1894
-  translator: "Edgar C. S. Gibson"
+order: 0
+t:
+  d: 1894
+  by: "Edgar C. S. Gibson"
 ---
 
 The obligation, which was promised to the blessed Pope Castor in the preface to

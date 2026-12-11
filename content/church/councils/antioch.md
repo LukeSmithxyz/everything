@@ -1,9 +1,9 @@
 ---
 title: "The Canons of the Council of Antioch"
-params:
-  da: 341
-  de: 341
-  humandate: 341
+a:
+  d: 341
+e:
+  d: 341
 ---
 
 # Canon 1

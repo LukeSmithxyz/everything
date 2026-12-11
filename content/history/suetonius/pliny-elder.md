@@ -2,9 +2,9 @@
 title: "Life of Pliny the Elder"
 authors:
   - "Suetonius"
-params:
-  translator: "J. C. Rolfe"
-  dt: 1914
+t:
+  d: 1914
+  by: "J. C. Rolfe"
 ---
 
 Plinius Secundus of Novum Comum, after

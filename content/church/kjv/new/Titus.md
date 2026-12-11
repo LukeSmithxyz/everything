@@ -1,10 +1,9 @@
 ---
 title: "Titus"
-params:
-  order: 69
 regions:
   - levant
   - greece
+order: 69
 ---
 
 

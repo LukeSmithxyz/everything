@@ -1,13 +1,11 @@
 ---
 title: "The Saga of Gunnlaug the Worm-Tongue and Rafn the Skald"
-params:
-  transdate: "1901"
-  translator: "William Morris &amp; Eirikr Magnusson"
-  oriname: "Gunnlaugs saga ormstungu"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "William Morris &amp; Eirikr Magnusson"
 ---
 
 

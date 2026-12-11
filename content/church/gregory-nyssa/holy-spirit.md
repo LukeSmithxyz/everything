@@ -3,10 +3,11 @@ title: "On the Holy Spirit"
 subtitle: "Against the Followers of Macedonius"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 380
+a:
+  d: 380
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 
 It[^1] may indeed be undignified to give any answer at all to the statements that

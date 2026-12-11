@@ -1,13 +1,11 @@
 ---
 title: "The Story of the Banded Men"
-params:
-  translator: "William Morris and Eiríkr Magnússon"
-  transdate: "1891"
-  oriname: "Bandamanna saga"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "William Morris and Eiríkr Magnússon"
 ---
 
 

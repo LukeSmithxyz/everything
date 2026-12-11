@@ -2,18 +2,20 @@
 title: "Hakon the Good's Saga"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 4
-  da: 1230
-  des: 934
-  def: 961
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 4
+a:
+  d: 1230
+e:
+  b: 934
+  d: 961
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 
 

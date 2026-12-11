@@ -1,10 +1,10 @@
 ---
 title: "A True Story"
-params:
-  translator: "A. M. Harmon"
-  dt: 1913
 genres:
   - tales
 authors:
   - "Lucian"
+t:
+  d: 1913
+  by: "A. M. Harmon"
 ---

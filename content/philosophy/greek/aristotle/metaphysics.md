@@ -2,12 +2,12 @@
 title: "Metaphysics"
 authors:
   - "Aristotle"
-params:
-  translator: "W. D. Ross"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "W. D. Ross"
 ---
 
 

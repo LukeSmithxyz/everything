@@ -3,12 +3,14 @@ worktitle: "The Library of History"
 title: "Wars of Alexandrine Succession"
 authors:
   - "Diodorus Siculus"
-params:
-  order: 18
-  das: -60
-  daf: -30
-  translator: "Charles Henry Oldfather"
-  dt: 1933
-  des: -323
-  def: -318
+order: 18
+a:
+  b: -60
+  end: -30
+e:
+  b: -323
+  d: -318
+t:
+  d: 1933
+  by: "Charles Henry Oldfather"
 ---

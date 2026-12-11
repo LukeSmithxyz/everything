@@ -3,9 +3,9 @@ title: "Ecclesiastical Hierarchy"
 authors:
   - "St. Dionysius the Areopagite"
 toc: true
-params:
-  translator: "John Parker"
-  dt: 1898
+t:
+  d: 1898
+  by: "John Parker"
 ---
 
 # I. To my Fellow Presbyter Timothy. Dionysius the Presbyter.

@@ -1,13 +1,11 @@
 ---
 title: "The Story of Howard the Halt"
-params:
-  transdate: "1891"
-  translator: "William Morris and Eiríkr Magnússon"
-  oriname: "Hávarðar saga Ísfirðings"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "William Morris and Eiríkr Magnússon"
 ---
 
 

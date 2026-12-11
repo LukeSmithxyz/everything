@@ -2,13 +2,14 @@
 title: "Agesilaus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 44
-  des: -485
-  def: -401
 genres:
   - history
+order: 44
+e:
+  b: -485
+  d: -401
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -2,13 +2,15 @@
 title: "The History of Catiline's Conspiracy"
 authors:
   - "Sallust"
-params:
-  translator: "William Rose"
-  dt: 1831
-  da: -42
-  de: -63
 genres:
   - history
+a:
+  d: -42
+e:
+  d: -63
+t:
+  d: 1831
+  by: "William Rose"
 ---
 
 # Introduction

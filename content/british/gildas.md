@@ -2,15 +2,16 @@
 title: "On the Ruin of Britain"
 authors:
   - "St. Gildas"
-params:
-  translator: "J. A. Giles"
-  des: -55
-  def: 500
-  dt: 1841
 genres:
   - history
 regions:
   - britain
+e:
+  b: -55
+  d: 500
+t:
+  d: 1841
+  by: "J. A. Giles"
 ---
 
 # Preface

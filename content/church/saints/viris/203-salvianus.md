@@ -3,11 +3,12 @@ title: "Salvianus the presbyter"
 worktitle: "On Illustrious Men"
 authors:
   - "Gennadius of Massilla"
-params:
-  order: 203
-  da: 495
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 203
+a:
+  d: 495
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

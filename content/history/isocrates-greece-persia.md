@@ -2,11 +2,13 @@
 title: "On the Union of Greece to Resist Persia"
 authors:
   - "Isocrates"
-params:
-  translator: "James Rice"
-  dt: 1881
-  de: -380
-  da: -380
+a:
+  d: -380
+e:
+  d: -380
+t:
+  d: 1881
+  by: "James Rice"
 ---
 
 Born[^1] in 436 B.C., and died in 338; lived from the age of Pericles to that of

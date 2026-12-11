@@ -1,0 +1,29 @@
+{{- $start := index .b -}}
+{{- $date := index .d -}}
+{{- $ec := index .c -}}
+{{- if or .range $start }}
+	{{- $sc := index .sc -}}
+	{{- if le 0 (math.Product $start $date) }}
+		{{- with $sc -}}<em>c.</em> {{ end -}}
+		{{- with $start }}{{- math.Abs . }}{{ else }}?{{ end -}}
+		-
+		{{- with $ec -}}<em>c.</em> {{ end -}}
+		{{- with $date }}{{ math.Abs . }}{{ else }}?{{ end }}
+		{{- if gt 0 $start }} B.C.
+			{{- else }} A.D.
+		{{- end -}}
+	{{- else -}}
+		{{- with $sc }}<em>c.</em> {{ end -}}
+		{{- math.Abs $start }} B.C.-
+		{{- with $ec }}<em>c.</em> {{ end -}}
+		{{ $date }} A.D.
+	{{- end -}}
+{{- else -}}
+	{{- with index .c }}<em>c.</em> {{ end -}}
+	{{- with strings.Trim $date "-" -}}
+	{{ . }}
+		{{- if gt 0 . }} B.C.
+			{{- else }} A.D.
+		{{- end -}}
+	{{- end -}}
+{{ end -}}

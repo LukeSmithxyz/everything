@@ -1,7 +1,6 @@
 ---
 worktitle: "The Menaion"
 title: "June"
-params:
-  shownums: 1
-  order: 6
+order: 6
+shownums: 1
 ---

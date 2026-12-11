@@ -1,10 +1,9 @@
 ---
 title: "Numbers"
-params:
-  order: 4
 regions:
   - egypt
   - levant
+order: 4
 ---
 
 

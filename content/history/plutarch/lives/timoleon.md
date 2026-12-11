@@ -2,13 +2,14 @@
 title: "Timoleon"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 18
-  des: -411
-  def: -337
 genres:
   - history
+order: 18
+e:
+  b: -411
+  d: -337
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

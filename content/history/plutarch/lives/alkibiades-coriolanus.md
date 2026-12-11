@@ -2,11 +2,11 @@
 title: "Alkibiades and Coriolanus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 17
 genres:
   - history
+order: 17
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

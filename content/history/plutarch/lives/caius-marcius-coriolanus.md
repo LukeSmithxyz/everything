@@ -2,11 +2,11 @@
 title: "Caius Marcius Coriolanus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 16
 genres:
   - history
+order: 16
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

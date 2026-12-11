@@ -2,12 +2,12 @@
 title: "Rhetoric"
 authors:
   - "Aristotle"
-params:
-  translator: "W. Rhys Roberts"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "W. Rhys Roberts"
 ---
 
 

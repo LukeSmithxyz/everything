@@ -3,11 +3,11 @@ title: "Greece (Further continued)"
 worktitle: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "W. Fanconer"
-  order: 10
 genres:
   - science
+order: 10
+t:
+  by: "W. Fanconer"
 ---
 
 # SUMMARY.

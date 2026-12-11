@@ -2,10 +2,11 @@
 title: "On the Mysteries"
 authors:
   - "St. Ambrose of Milan"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
-  da: 387
+a:
+  d: 387
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 # Chapter I.

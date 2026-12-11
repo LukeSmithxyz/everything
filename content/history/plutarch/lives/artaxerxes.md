@@ -2,13 +2,14 @@
 title: "Artaxerxes"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 65
-  des: -437
-  def: -359
 genres:
   - history
+order: 65
+e:
+  b: -437
+  d: -359
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

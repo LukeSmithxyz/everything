@@ -2,9 +2,9 @@
 title: "Funeral Oration on Meletius"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 
 The[^1] number of the Apostles has been enlarged for us by this our late Apostle

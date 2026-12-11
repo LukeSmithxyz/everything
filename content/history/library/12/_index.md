@@ -3,12 +3,14 @@ worktitle: "The Library of History"
 title: "Athenian Dominance and War"
 authors:
   - "Diodorus Siculus"
-params:
-  order: 12
-  das: -60
-  daf: -30
-  translator: "Charles Henry Oldfather"
-  dt: 1933
-  des: -450
-  def: -416
+order: 12
+a:
+  b: -60
+  end: -30
+e:
+  b: -450
+  d: -416
+t:
+  d: 1933
+  by: "Charles Henry Oldfather"
 ---

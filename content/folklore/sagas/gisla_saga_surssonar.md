@@ -1,15 +1,14 @@
 ---
 title: "The Saga of Gisli the Outlaw"
-params:
-  transdate: "1866"
-  translator: "G. W. DaSent"
-  oriname: "Gísla saga Súrssonar"
-  des: 860
-  def: 980
 genres:
   - history
 regions:
   - scandinavia
+e:
+  b: 860
+  d: 980
+t:
+  by: "G. W. DaSent"
 ---
 
 

@@ -2,9 +2,9 @@
 title: "Epistle to the Corinthians"
 authors:
   - "St. Clement of Rome"
-params:
-  translator: "J. B. Lightfoot"
-  dt: 1889
+t:
+  d: 1889
+  by: "J. B. Lightfoot"
 ---
 
 The Church of God which sojourneth in Rome to the Church of God which

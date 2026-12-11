@@ -2,13 +2,13 @@
 authors:
   - "Hippocrates"
 title: "The Law"
-params:
-  dt: 1849
-  translator: "Francis Adams"
 genres:
   - science
 regions:
   - greece
+t:
+  d: 1849
+  by: "Francis Adams"
 ---
 
 MEDICINE is of all the Arts the most noble; but, owing to the ignorance of

@@ -2,12 +2,12 @@
 title: "The History of Animals"
 authors:
   - "Aristotle"
-params:
-  translator: "D'Arcy Wentworth Thompson"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "D'Arcy Wentworth Thompson"
 ---
 
 

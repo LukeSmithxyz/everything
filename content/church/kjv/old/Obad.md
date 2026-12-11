@@ -1,9 +1,8 @@
 ---
 title: "Obadiah"
-params:
-  order: 31
 regions:
   - levant
+order: 31
 ---
 
 

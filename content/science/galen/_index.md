@@ -2,7 +2,7 @@
 title: "On the Natural Faculties"
 authors:
   - "Galen"
-params:
-  translator: "Arthur John Brock"
-  dt: 1916
+t:
+  d: 1916
+  by: "Arthur John Brock"
 ---

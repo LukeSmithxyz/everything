@@ -2,13 +2,14 @@
 title: "Eumenes"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 42
-  des: -362
-  def: -316
 genres:
   - history
+order: 42
+e:
+  b: -362
+  d: -316
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

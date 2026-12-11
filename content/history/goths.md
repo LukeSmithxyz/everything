@@ -2,12 +2,13 @@
 title: "The Origin and Deeds of the Goths"
 authors:
   - "Jordanes"
-params:
-  da: 551
-  translator: "Charles Christopher Mierow"
-  dt: 1908
 genres:
   - history
+a:
+  d: 551
+t:
+  d: 1908
+  by: "Charles Christopher Mierow"
 ---
 
 

@@ -2,9 +2,9 @@
 authors:
   - "St. Cyprian of Carthage"
 title: "On Works and Alms"
-params:
-  translator: "Robert Ernest Wallis"
-  dt: 1885
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 Argument.—He Powerfully Exhorts to the Manifestation of Faith by Works, and
 Enforces the Wisdom of Offerings to the Church and of Bounty to the Poor as the

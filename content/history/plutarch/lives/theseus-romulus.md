@@ -2,11 +2,11 @@
 title: "Theseus and Romulus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 3
 genres:
   - history
+order: 3
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

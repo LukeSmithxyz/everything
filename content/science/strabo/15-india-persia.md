@@ -3,14 +3,14 @@ title: "India and Persia"
 worktitle: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "W. Fanconer"
-  order: 15
 genres:
   - science
 regions:
   - armenia
   - india
+order: 15
+t:
+  by: "W. Fanconer"
 ---
 
 # SUMMARY.

@@ -1,9 +1,9 @@
 ---
 title: "The Canons of the Council of Neocaesarea"
-params:
-  da: 315
-  de: 315
-  humandate: 315
+a:
+  d: 315
+e:
+  d: 315
 ---
 
 # Canon 1

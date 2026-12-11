@@ -1,10 +1,9 @@
 ---
 title: "2 John"
-params:
-  order: 76
 regions:
   - levant
   - greece
+order: 76
 ---
 
 

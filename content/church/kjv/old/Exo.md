@@ -1,10 +1,9 @@
 ---
 title: "Exodus"
-params:
-  order: 2
 regions:
   - egypt
   - levant
+order: 2
 ---
 
 

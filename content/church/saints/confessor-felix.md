@@ -2,13 +2,15 @@
 title: "The Life of the Holy Confessor Saint Felix"
 authors:
   - "St. Bede the Venerable"
-params:
-  translator: "J. A. Giles"
-  das: 673
-  daf: 735
-  des: 200
-  def: 260
-  dt: 1843
+a:
+  b: 673
+  end: 735
+e:
+  b: 200
+  d: 260
+t:
+  d: 1843
+  by: "J. A. Giles"
 ---
 
 

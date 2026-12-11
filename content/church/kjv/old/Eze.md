@@ -1,11 +1,10 @@
 ---
 title: "Ezekiel"
-params:
-  order: 26
 regions:
   - egypt
   - levant
   - mesopotamia
+order: 26
 ---
 
 

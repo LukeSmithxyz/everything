@@ -2,13 +2,14 @@
 title: "Perikles"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 12
-  des: -490
-  def: -429
 genres:
   - history
+order: 12
+e:
+  b: -490
+  d: -429
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -2,12 +2,12 @@
 title: "On the Soul"
 authors:
   - "Aristotle"
-params:
-  translator: "J. A. Smith"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "J. A. Smith"
 ---
 
 

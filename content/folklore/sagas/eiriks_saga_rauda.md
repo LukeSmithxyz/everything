@@ -1,13 +1,11 @@
 ---
 title: "The Saga of Erik the Red"
-params:
-  translator: "J. Sephton"
-  transdate: 1880
-  oriname: "Eiríks saga rauða"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "J. Sephton"
 ---
 
 

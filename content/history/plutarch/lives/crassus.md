@@ -2,15 +2,16 @@
 title: "Crassus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 39
-  des: -115
-  def: -53
 genres:
   - history
 regions:
   - armenia
+order: 39
+e:
+  b: -115
+  d: -53
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

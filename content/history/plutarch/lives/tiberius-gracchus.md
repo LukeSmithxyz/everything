@@ -2,13 +2,14 @@
 title: "Tiberius Gracchus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 53
-  des: -163
-  def: -133
 genres:
   - history
+order: 53
+e:
+  b: -163
+  d: -133
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

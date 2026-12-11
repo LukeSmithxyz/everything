@@ -1,10 +1,9 @@
 ---
 title: "Deuteronomy"
-params:
-  order: 5
 regions:
   - egypt
   - levant
+order: 5
 ---
 
 

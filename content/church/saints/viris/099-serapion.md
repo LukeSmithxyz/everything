@@ -3,11 +3,12 @@ title: "Serapion the bishop"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 99
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 99
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

@@ -2,13 +2,14 @@
 title: "Dion"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 62
-  des: -408
-  def: -353
 genres:
   - history
+order: 62
+e:
+  b: -408
+  d: -353
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

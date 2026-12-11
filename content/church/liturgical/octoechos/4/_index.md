@@ -1,6 +1,5 @@
 ---
 title: "Tone 4"
 worktitle: "The Octoechos"
-params:
-  order: 4
+order: 4
 ---

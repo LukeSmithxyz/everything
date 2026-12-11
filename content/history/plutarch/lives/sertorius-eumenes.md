@@ -2,11 +2,11 @@
 title: "Sertorius and Eumenes"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 43
 genres:
   - history
+order: 43
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

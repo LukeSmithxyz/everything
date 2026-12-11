@@ -1,10 +1,9 @@
 ---
 title: "Daniel"
-params:
-  order: 27
 regions:
   - levant
   - mesopotamia
+order: 27
 ---
 
 

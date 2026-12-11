@@ -2,13 +2,14 @@
 title: "Cicero"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 57
-  des: -106
-  def: -43
 genres:
   - history
+order: 57
+e:
+  b: -106
+  d: -43
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -2,13 +2,13 @@
 title: "The Enchiridion"
 authors:
   - "Epictetus"
-params:
-  translator: "Thomas Wentworth Higginson"
-  dt: 1890
 genres:
   - philosophy
 regions:
   - greece
+t:
+  d: 1890
+  by: "Thomas Wentworth Higginson"
 ---
  
 

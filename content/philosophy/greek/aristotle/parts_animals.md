@@ -2,12 +2,12 @@
 title: "On the Parts of Animals"
 authors:
   - "Aristotle"
-params:
-  translator: "William Ogle"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "William Ogle"
 ---
 
 

@@ -3,14 +3,14 @@ title: "Africa"
 worktitle: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "W. Fanconer"
-  order: 17
 genres:
   - science
 regions:
   - armenia
   - egypt
+order: 17
+t:
+  by: "W. Fanconer"
 ---
 
 # SUMMARY.

@@ -2,13 +2,14 @@
 title: "Demosthenes"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 56
-  des: -385
-  def: -322
 genres:
   - history
+order: 56
+e:
+  b: -385
+  d: -322
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

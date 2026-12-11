@@ -2,11 +2,10 @@
 title: "The Shape of the Liturgy"
 authors:
   - "Gregory Dix"
-params:
-  shownums: 1
-  da: 1946
-shownums: true
+shownums: 1
 genres:
   - history
   - poetry
+a:
+  d: 1946
 ---

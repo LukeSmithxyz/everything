@@ -2,10 +2,11 @@
 title: "On the Lapsed"
 authors:
   - "St. Cyprian of Carthage"
-params:
-  da: 251
-  translator: "Robert Ernest Wallis"
-  dt: 1885
+a:
+  d: 251
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 
 Argument.—Having Enlarged Upon the Unlooked-for Peace of the Church, and the

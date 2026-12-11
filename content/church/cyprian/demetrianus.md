@@ -2,10 +2,11 @@
 authors:
   - "St. Cyprian of Carthage"
 title: "An Address to Demetrianus"
-params:
-  translator: "Robert Ernest Wallis"
-  dt: 1885
-  da: 252
+a:
+  d: 252
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 
 Argument.—Cyprian, in Reply to Demetrianus the Proconsul of Africa, Who

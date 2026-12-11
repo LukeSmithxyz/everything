@@ -1,12 +1,12 @@
 ---
 title: "The Anglo-Saxon Chronicle"
-params:
-  des: -55
-  def: 1154
 genres:
   - history
 regions:
   - britain
+e:
+  b: -55
+  d: 1154
 ---
 
 

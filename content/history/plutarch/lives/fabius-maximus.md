@@ -2,13 +2,14 @@
 title: "Fabius Maximus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 13
-  des: -270
-  def: -203
 genres:
   - history
+order: 13
+e:
+  b: -270
+  d: -203
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

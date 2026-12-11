@@ -2,14 +2,15 @@
 title: "The Aeneid"
 authors:
   - "Virgil"
-params:
-  translator: "John Dryden"
-  dt: 1703
-  das: -29
-  daf: -19
 genres:
   - history
   - poetry
 regions:
   - rome
+a:
+  b: -29
+  end: -19
+t:
+  d: 1703
+  by: "John Dryden"
 ---

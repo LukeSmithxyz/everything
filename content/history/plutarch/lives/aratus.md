@@ -2,13 +2,14 @@
 title: "Aratus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 66
-  des: -271
-  def: -213
 genres:
   - history
+order: 66
+e:
+  b: -271
+  d: -213
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -1,9 +1,8 @@
 ---
 title: "2 Esdras"
-params:
-  order: 52
 regions:
   - levant
+order: 52
 ---
 
 

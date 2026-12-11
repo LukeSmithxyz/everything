@@ -3,11 +3,12 @@ title: "Hegesippus the historian"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 22
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 22
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

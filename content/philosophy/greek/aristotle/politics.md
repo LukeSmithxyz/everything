@@ -2,12 +2,12 @@
 title: "Politics"
 authors:
   - "Aristotle"
-params:
-  translator: "Benjamin Jowett"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "Benjamin Jowett"
 ---
 
 

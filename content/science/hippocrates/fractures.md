@@ -2,13 +2,13 @@
 authors:
   - "Hippocrates"
 title: "On Fractures"
-params:
-  dt: 1849
-  translator: "Francis Adams"
 genres:
   - science
 regions:
   - greece
+t:
+  d: 1849
+  by: "Francis Adams"
 ---
 
 1\. In treating fractures and dislocations, the physician must make the

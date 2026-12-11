@@ -1,9 +1,8 @@
 ---
 title: "Song of Solomon"
-params:
-  order: 22
 regions:
   - levant
+order: 22
 ---
 
 

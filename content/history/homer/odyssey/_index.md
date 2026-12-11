@@ -2,14 +2,14 @@
 title: "The Odyssey"
 authors:
   - "Homer"
-params:
-  shownums: 1
-  translator: "Alexander Pope"
-  dt: 1725
 genres:
   - history
   - poetry
 regions:
   - greece
   - asia-minor
+t:
+  d: 1725
+  by: "Alexander Pope"
+shownums: 1
 ---

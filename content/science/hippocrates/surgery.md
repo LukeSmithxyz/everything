@@ -2,13 +2,13 @@
 authors:
   - "Hippocrates"
 title: "On the Surgery"
-params:
-  dt: 1849
-  translator: "Francis Adams"
 genres:
   - science
 regions:
   - greece
+t:
+  d: 1849
+  by: "Francis Adams"
 ---
 
 It is the business of the physician to know, in the first place, things similar

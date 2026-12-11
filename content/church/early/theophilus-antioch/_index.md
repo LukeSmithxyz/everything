@@ -2,7 +2,7 @@
 authors:
   - "St. Theophilus of Antioch"
 title: "Apology to Autolycus"
-params:
-  translator: "Marcus Dods"
-  dt: 1885
+t:
+  d: 1885
+  by: "Marcus Dods"
 ---

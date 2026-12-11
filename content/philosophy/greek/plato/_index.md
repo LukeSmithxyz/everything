@@ -2,13 +2,14 @@
 authors:
   - "Plato"
 title: "Plato"
-params:
-  das: -429
-  daf: -347
-  des: -429
-  def: -347
 genres:
   - philosophy
 regions:
   - greece
+a:
+  b: -429
+  end: -347
+e:
+  b: -429
+  d: -347
 ---

@@ -1,9 +1,8 @@
 ---
 title: "2 Samuel"
-params:
-  order: 10
 regions:
   - levant
+order: 10
 ---
 
 

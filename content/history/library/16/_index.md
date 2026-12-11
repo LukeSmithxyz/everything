@@ -3,12 +3,14 @@ worktitle: "The Library of History"
 title: "The Rise of Macedon"
 authors:
   - "Diodorus Siculus"
-params:
-  order: 16
-  das: -60
-  daf: -30
-  translator: "Charles Henry Oldfather"
-  dt: 1933
-  des: -360
-  def: -336
+order: 16
+a:
+  b: -60
+  end: -30
+e:
+  b: -360
+  d: -336
+t:
+  d: 1933
+  by: "Charles Henry Oldfather"
 ---

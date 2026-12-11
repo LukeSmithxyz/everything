@@ -2,16 +2,18 @@
 title: "The Life of Bishop Wilfrid"
 authors:
   - "Eddius Stephanus"
-params:
-  translator: "Bertram Colgrave"
-  dt: 1927
-  des: 634
-  def: 709
-  da: 720
 genres:
   - history
 regions:
   - britain
+a:
+  d: 720
+e:
+  b: 634
+  d: 709
+t:
+  d: 1927
+  by: "Bertram Colgrave"
 ---
 
 

@@ -2,13 +2,13 @@
 title: "The Theology of the Consecration"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 10
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+order: 10
+a:
+  d: 1945
 ---
 
 

@@ -2,13 +2,13 @@
 title: "The Development of the Ceremonial"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 12
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+order: 12
+a:
+  d: 1945
 ---
 
 

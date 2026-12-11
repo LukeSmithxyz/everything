@@ -2,12 +2,12 @@
 title: "Fragments of Discourses or Homilies"
 authors:
   - "St. Hippolytus of Rome"
-params:
-  translator: "S. D. F. Salmond"
-  td: 1885
-  da: 235
 regions:
   - egypt
+a:
+  d: 235
+t:
+  by: "S. D. F. Salmond"
 ---
 
 I.

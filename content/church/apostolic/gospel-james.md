@@ -2,8 +2,8 @@
 title: "The Protoevangelium of James"
 authors:
   - "Unknown"
-params:
-  translator: "Alexander Roberts and James Donaldson"
+t:
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 

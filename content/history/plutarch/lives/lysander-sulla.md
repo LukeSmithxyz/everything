@@ -2,11 +2,11 @@
 title: "Lysander and Sulla"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 34
 genres:
   - history
+order: 34
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

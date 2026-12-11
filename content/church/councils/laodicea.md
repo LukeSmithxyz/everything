@@ -1,9 +1,9 @@
 ---
 title: "The Canons of the Council of Laodicea"
-params:
-  da: 364
-  de: 364
-  humandate: 364
+a:
+  d: 364
+e:
+  d: 364
 ---
 
 # Canon 1

@@ -2,13 +2,14 @@
 title: "Themistokles"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 10
-  des: -527
-  def: -460
 genres:
   - history
+order: 10
+e:
+  b: -527
+  d: -460
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

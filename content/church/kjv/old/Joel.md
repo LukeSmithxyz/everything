@@ -1,9 +1,8 @@
 ---
 title: "Joel"
-params:
-  order: 29
 regions:
   - levant
+order: 29
 ---
 
 

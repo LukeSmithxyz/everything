@@ -2,12 +2,12 @@
 title: "Critias"
 authors:
   - "Plato"
-params:
-  translator: "Benjamin Jowett"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "Benjamin Jowett"
 ---
 
 PERSONS OF THE DIALOGUE: Critias, Hermocrates, Timaeus, Socrates.

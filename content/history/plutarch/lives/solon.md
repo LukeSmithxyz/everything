@@ -2,13 +2,14 @@
 title: "Solon"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 7
-  des: -638
-  def: -539
 genres:
   - history
+order: 7
+e:
+  b: -638
+  d: -539
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

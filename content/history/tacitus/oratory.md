@@ -3,12 +3,13 @@ title: "A Dialogue Concerning Oratory"
 subtitle: "Or the Causes of Corrupt Eloquence"
 authors:
   - "Tacitus"
-params:
-  da: 102
-  translator: "Arthur Murphy, Esq."
-  dt: 1811
 genres:
   - history
+a:
+  d: 102
+t:
+  d: 1811
+  by: "Arthur Murphy, Esq."
 ---
 
 *This dialogue is set in A. D. 75.*

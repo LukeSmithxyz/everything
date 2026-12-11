@@ -2,12 +2,12 @@
 title: "Charmides"
 authors:
   - "Plato"
-params:
-  translator: "Benjamin Jowett"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "Benjamin Jowett"
 ---
 
 PERSONS OF THE DIALOGUE: Socrates, who is the narrator, Charmides,

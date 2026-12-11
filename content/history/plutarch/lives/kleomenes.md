@@ -2,13 +2,14 @@
 title: "Kleomenes"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 52
-  des: -263
-  def: -219
 genres:
   - history
+order: 52
+e:
+  b: -263
+  d: -219
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

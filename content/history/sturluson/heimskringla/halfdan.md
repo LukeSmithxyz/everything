@@ -2,15 +2,16 @@
 title: "Halfdan the Black Saga"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 2
-  da: 1230
 genres:
   - history
 regions:
   - scandinavia
+order: 2
+a:
+  d: 1230
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 
 

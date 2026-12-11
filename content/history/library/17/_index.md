@@ -3,12 +3,14 @@ worktitle: "The Library of History"
 title: "Alexander the Great"
 authors:
   - "Diodorus Siculus"
-params:
-  order: 17
-  das: -60
-  daf: -30
-  translator: "Charles Henry Oldfather"
-  dt: 1933
-  des: -335
-  def: -324
+order: 17
+a:
+  b: -60
+  end: -30
+e:
+  b: -335
+  d: -324
+t:
+  d: 1933
+  by: "Charles Henry Oldfather"
 ---

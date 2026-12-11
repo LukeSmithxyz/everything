@@ -2,13 +2,14 @@
 title: "Alkibiades"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 15
-  des: -450
-  def: -404
 genres:
   - history
+order: 15
+e:
+  b: -450
+  d: -404
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

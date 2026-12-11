@@ -2,12 +2,12 @@
 title: "Principal Doctrines"
 authors:
   - "Epicurus"
-params:
-  translator: "Robert Drew Hicks"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "Robert Drew Hicks"
 ---
 
 1. A happy and eternal being has no trouble himself and brings no trouble upon any other being; hence he is exempt from movements of anger and partiality, for every such movement implies weakness

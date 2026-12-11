@@ -2,13 +2,14 @@
 title: "On the Situation, Manners and Inhabitants of Germany"
 authors:
   - "Tacitus"
-params:
-  da: 98
-  translator: "Edward Brooks, Jr."
 genres:
   - history
 regions:
   - germany
+a:
+  d: 98
+t:
+  by: "Edward Brooks, Jr."
 ---
 
 ¶ 1. Germany[^2] is separated from Gaul, Rhaetia,[^3] and Pannonia,[^4] by

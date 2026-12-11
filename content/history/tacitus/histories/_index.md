@@ -2,14 +2,16 @@
 title: "Histories"
 authors:
   - "Tacitus"
-params:
-  da: 105
-  des: 69
-  def: 96
-  translator: "W. Hamilton Fyfe"
-  dt: 1912
 genres:
   - history
 regions:
   - rome
+a:
+  d: 105
+e:
+  b: 69
+  d: 96
+t:
+  d: 1912
+  by: "W. Hamilton Fyfe"
 ---

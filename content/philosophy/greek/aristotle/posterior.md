@@ -2,12 +2,12 @@
 title: "Posterior Analytics"
 authors:
   - "Aristotle"
-params:
-  translator: "G. R. G. Mure"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "G. R. G. Mure"
 ---
 
 

@@ -1,14 +1,15 @@
 ---
 title: "Annales Cambriae (The Annals of Wales)"
-params:
-  translator: "James Ingram"
-  dt: 1912
-  des: 447
-  def: 954
 genres:
   - history
 regions:
   - britain
+e:
+  b: 447
+  d: 954
+t:
+  d: 1912
+  by: "James Ingram"
 ---
 
 

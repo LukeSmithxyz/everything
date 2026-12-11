@@ -2,10 +2,11 @@
 title: "Grimms' Fairy Tales"
 authors:
   - "Jacob and Wilhelm Grimm"
-params:
-  da: 1858
-  translator: "Margaret Hunt"
-  dt: 1884
 genres:
   - tales
+a:
+  d: 1858
+t:
+  d: 1884
+  by: "Margaret Hunt"
 ---

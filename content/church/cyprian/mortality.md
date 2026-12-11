@@ -2,10 +2,11 @@
 authors:
   - "St. Cyprian of Carthage"
 title: "On the Mortality"
-params:
-  translator: "Robert Ernest Wallis"
-  dt: 1885
-  de: 252
+e:
+  d: 252
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 
 Argument.—The Deacon Pontius in a Few Words Unfolds the Burthen of This

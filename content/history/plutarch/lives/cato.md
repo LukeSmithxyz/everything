@@ -2,13 +2,14 @@
 title: "Cato"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 50
-  des: -95
-  def: -46
 genres:
   - history
+order: 50
+e:
+  b: -95
+  d: -46
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -1,9 +1,8 @@
 ---
 title: "Amos"
-params:
-  order: 30
 regions:
   - levant
+order: 30
 ---
 
 

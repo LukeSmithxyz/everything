@@ -3,13 +3,13 @@ worktitle: "Geography"
 title: "Italy"
 authors:
   - "Strabo"
-params:
-  translator: "H. C. Hamilton"
-  order: 5
 genres:
   - science
 regions:
   - rome
+order: 5
+t:
+  by: "H. C. Hamilton"
 ---
 
 # BOOK V. ITALY.

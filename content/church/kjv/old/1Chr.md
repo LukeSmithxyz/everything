@@ -1,9 +1,8 @@
 ---
 title: "1 Chronicles"
-params:
-  order: 13
 regions:
   - levant
+order: 13
 ---
 
 

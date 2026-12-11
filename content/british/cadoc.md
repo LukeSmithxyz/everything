@@ -1,13 +1,15 @@
 ---
 title: "The Life of Saint Cadoc"
-params:
-  humandate: "12th C."
-  des: 497
-  def: 580
 genres:
   - history
 regions:
   - britain
+a:
+  c: true
+  d: 1150
+e:
+  b: 497
+  d: 580
 ---
 
 # Here begins the Preface to the Life of the most blessed Cadog, who also is Sophias, bishop and martyr of the Beneventan monastery.

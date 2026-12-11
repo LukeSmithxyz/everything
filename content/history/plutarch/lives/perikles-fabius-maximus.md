@@ -2,11 +2,11 @@
 title: "Perikles and Fabius Maximus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 14
 genres:
   - history
+order: 14
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

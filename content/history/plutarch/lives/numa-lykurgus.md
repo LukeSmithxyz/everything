@@ -2,11 +2,11 @@
 title: "Numa with Lykurgus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 6
 genres:
   - history
+order: 6
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -3,11 +3,12 @@ title: "Melito the bishop"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 24
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 24
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

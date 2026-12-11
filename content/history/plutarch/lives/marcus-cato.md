@@ -2,13 +2,14 @@
 title: "Marcus Cato"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 25
-  des: -234
-  def: -149
 genres:
   - history
+order: 25
+e:
+  b: -234
+  d: -149
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

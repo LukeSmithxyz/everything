@@ -2,11 +2,11 @@
 title: "Nikias and Crassus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 40
 genres:
   - history
+order: 40
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

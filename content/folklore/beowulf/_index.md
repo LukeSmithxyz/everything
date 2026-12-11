@@ -1,11 +1,12 @@
 ---
 title: "Beowulf"
-params:
-  translator: "Francis B. Gummere"
-  dt: 1909
-  poem: "1"
-  das: 700
-  daf: 1000
 genres:
   - poetry
+a:
+  b: 700
+  end: 1000
+t:
+  d: 1909
+  by: "Francis B. Gummere"
+poem: "1"
 ---

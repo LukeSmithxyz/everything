@@ -1,13 +1,11 @@
 ---
 title: "The Story of Hrafnkell, Frey's Priest"
-params:
-  transdate: "1882"
-  translator: "John Coles"
-  oriname: "Hrafnkels saga freysgoða"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "John Coles"
 ---
 
 

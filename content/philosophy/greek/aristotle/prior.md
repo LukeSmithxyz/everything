@@ -2,12 +2,12 @@
 title: "Prior Analytics"
 authors:
   - "Aristotle"
-params:
-  translator: "A. J. Jenkinson"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "A. J. Jenkinson"
 ---
 
 

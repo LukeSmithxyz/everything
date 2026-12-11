@@ -2,12 +2,12 @@
 title: "Topics"
 authors:
   - "Aristotle"
-params:
-  translator: "W. A. Pickard-Cambridge"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "W. A. Pickard-Cambridge"
 ---
 
 

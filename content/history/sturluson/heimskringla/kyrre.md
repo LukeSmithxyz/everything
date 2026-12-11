@@ -2,18 +2,20 @@
 title: "Saga of Olaf Kyrre"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 10
-  da: 1230
-  des: 1069
-  def: 1093
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 10
+a:
+  d: 1230
+e:
+  b: 1069
+  d: 1093
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 # Olaf's Personal Appearance.
 

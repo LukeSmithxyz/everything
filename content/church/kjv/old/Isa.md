@@ -1,11 +1,10 @@
 ---
 title: "Isaiah"
-params:
-  order: 23
 regions:
   - egypt
   - levant
   - mesopotamia
+order: 23
 ---
 
 

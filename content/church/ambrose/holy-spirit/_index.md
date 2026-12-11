@@ -2,8 +2,9 @@
 title: "On the Holy Spirit"
 authors:
   - "St. Ambrose of Milan"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
-  da: 381
+a:
+  d: 381
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---

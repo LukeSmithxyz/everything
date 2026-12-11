@@ -2,12 +2,12 @@
 title: "Categories"
 authors:
   - "Aristotle"
-params:
-  translator: "E. M. Edghill"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "E. M. Edghill"
 ---
 
 

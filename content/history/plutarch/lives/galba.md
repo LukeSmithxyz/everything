@@ -2,13 +2,14 @@
 title: "Galba"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 67
-  des: -5
-  def: 69
 genres:
   - history
+order: 67
+e:
+  b: -5
+  d: 69
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

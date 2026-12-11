@@ -3,14 +3,14 @@ title: "Assyria, Mesopotamia and Arabia"
 worktitle: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "W. Fanconer"
-  order: 16
 genres:
   - science
 regions:
   - armenia
   - egypt
+order: 16
+t:
+  by: "W. Fanconer"
 ---
 
 # SUMMARY

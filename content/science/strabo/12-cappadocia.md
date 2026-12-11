@@ -3,13 +3,13 @@ title: "Cappadocia"
 worktitle: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "W. Fanconer"
-  order: 12
 genres:
   - science
 regions:
   - armenia
+order: 12
+t:
+  by: "W. Fanconer"
 ---
 
 # SUMMARY.

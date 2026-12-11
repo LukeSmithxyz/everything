@@ -2,11 +2,11 @@
 title: "Lykurgus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 4
 genres:
   - history
+order: 4
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -2,17 +2,19 @@
 title: "Saga of Hakon Herdebreid"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 15
-  da: 1230
-  des: 1157
-  def: 1162
 genres:
   - history
 regions:
   - scandinavia
+order: 15
+a:
+  d: 1230
+e:
+  b: 1157
+  d: 1162
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 
 # Beginning of Hakon Herdebreid.

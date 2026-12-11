@@ -2,8 +2,8 @@
 title: "Geography"
 authors:
   - "Strabo"
-params:
-  translator: "H. C. Hamilton"
 genres:
   - science
+t:
+  by: "H. C. Hamilton"
 ---

@@ -3,10 +3,11 @@ title: "On \"Not Three Gods\""
 subtitle: "To Ablabius"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 380
+a:
+  d: 380
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 
 Ye that are strong with all might in the inner man ought by rights to carry on

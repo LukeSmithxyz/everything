@@ -1,9 +1,8 @@
 ---
 title: "Proverbs"
-params:
-  order: 20
 regions:
   - levant
+order: 20
 ---
 
 

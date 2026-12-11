@@ -1,15 +1,14 @@
 ---
 title: "The Laxdale Saga"
-params:
-  transdate: "1880"
-  translator: "Muriel A. C. Press"
-  oriname: "Laxdæla saga"
-  def: 1031
-  des: 850
 genres:
   - history
 regions:
   - scandinavia
+e:
+  b: 850
+  d: 1031
+t:
+  by: "Muriel A. C. Press"
 ---
 
 

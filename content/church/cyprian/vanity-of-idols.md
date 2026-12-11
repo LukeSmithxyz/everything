@@ -2,10 +2,11 @@
 authors:
   - "St. Cyprian of Carthage"
 title: "On the Vanity of Idols"
-params:
-  translator: "Robert Ernest Wallis"
-  dt: 1885
-  da: 247
+a:
+  d: 247
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 On the Vanity of Idols: Showing that the Idols are Not Gods, and that God is
 One, and that Through Christ Salvation is Given to Believers.

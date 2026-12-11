@@ -2,11 +2,11 @@
 title: "Theseus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 1
 genres:
   - history
+order: 1
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

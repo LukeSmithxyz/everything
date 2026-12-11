@@ -2,17 +2,19 @@
 authors:
   - "Sulpitius Severus"
 title: "Sacred History"
-params:
-  translator: "Alexander Roberts"
-  dt: 1885
-  des: -5198
-  def: 400
-  das: 363
-  daf: 425
 genres:
   - history
 regions:
   - rome
   - mesopotamia
   - levant
+a:
+  b: 363
+  end: 425
+e:
+  b: -5198
+  d: 400
+t:
+  d: 1885
+  by: "Alexander Roberts"
 ---

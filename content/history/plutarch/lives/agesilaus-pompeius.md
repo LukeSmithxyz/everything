@@ -2,11 +2,11 @@
 title: "Agesilaus and Pompeius"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 46
 genres:
   - history
+order: 46
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

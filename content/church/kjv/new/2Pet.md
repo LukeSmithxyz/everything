@@ -1,10 +1,9 @@
 ---
 title: "2 Peter"
-params:
-  order: 74
 regions:
   - levant
   - greece
+order: 74
 ---
 
 

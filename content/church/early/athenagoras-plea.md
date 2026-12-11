@@ -2,10 +2,11 @@
 authors:
   - "St. Athenagoras of Athens"
 title: "A Plea for the Christians"
-params:
-  translator: "Benjamin Plumber Pratten"
-  dt: 1885
-  da: 177
+a:
+  d: 177
+t:
+  d: 1885
+  by: "Benjamin Plumber Pratten"
 ---
 
 To the Emperors Marcus Aurelius Anoninus and Lucius Aurelius Commodus,

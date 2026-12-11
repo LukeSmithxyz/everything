@@ -1,9 +1,8 @@
 ---
 title: "Baruch"
-params:
-  order: 44
 regions:
   - levant
+order: 44
 ---
 
 

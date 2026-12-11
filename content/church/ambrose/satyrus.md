@@ -2,10 +2,11 @@
 title: "On the Decease of Satyrus and the Resurrection of the Dead"
 authors:
   - "St. Ambrose of Milan"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
-  da: 379
+a:
+  d: 379
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---
 The Two Books of St. Ambrose, Bishop of Milan, on the Decease of His Brother
 Satyrus.

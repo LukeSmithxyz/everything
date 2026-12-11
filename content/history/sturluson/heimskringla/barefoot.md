@@ -2,18 +2,20 @@
 title: "Magnus Barefoot's Saga"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 11
-  da: 1230
-  des: 1093
-  def: 1103
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 11
+a:
+  d: 1230
+e:
+  b: 1093
+  d: 1103
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 # Beginning of the Reign of King Magnus and His Cousin Hakon.
 

@@ -1,13 +1,11 @@
 ---
 title: "The Story of Thórðr Hreða"
-params:
-  transdate: "1882"
-  translator: "John Coles"
-  oriname: "Þórðar saga hreðu"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "John Coles"
 ---
 
 

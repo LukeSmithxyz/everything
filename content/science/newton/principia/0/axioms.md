@@ -3,13 +3,14 @@ authors:
   - "Isaac Newton"
 worktitle: "Opening"
 title: "Axioms, or Laws of Motion"
-params:
-  order: 3
-  translator: "Andrew Motte"
-  dt: 1729
-  da: 1687
 genres:
   - science
+order: 3
+a:
+  d: 1687
+t:
+  d: 1729
+  by: "Andrew Motte"
 ---
 
 # Law I.

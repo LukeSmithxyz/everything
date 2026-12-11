@@ -2,11 +2,11 @@
 title: "Demosthenes and Cicero"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 58
 genres:
   - history
+order: 58
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

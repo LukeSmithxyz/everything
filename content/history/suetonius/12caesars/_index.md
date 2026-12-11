@@ -2,11 +2,13 @@
 title: "Lives of the Tweleve Caesars"
 authors:
   - "Suetonius"
-params:
-  da: 121
-  translator: "J. C. Rolfe"
-  dt: 1907
-  des: -100
-  def: 96
-  shownums: true
+a:
+  d: 121
+e:
+  b: -100
+  d: 96
+t:
+  d: 1907
+  by: "J. C. Rolfe"
+shownums: true
 ---

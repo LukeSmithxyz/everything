@@ -2,9 +2,10 @@
 title: "Epistle of Polycarp to the Philippians"
 authors:
   - "St. Polycarp of Smyrna"
-params:
-  da: 108
-  translator: "J. B. Lightfoot"
+a:
+  d: 108
+t:
+  by: "J. B. Lightfoot"
 ---
 
 # Prologue

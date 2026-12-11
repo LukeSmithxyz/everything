@@ -1,10 +1,9 @@
 ---
 title: "1 Corinthians"
-params:
-  order: 59
 regions:
   - levant
   - greece
+order: 59
 ---
 
 

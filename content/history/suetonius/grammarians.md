@@ -2,8 +2,8 @@
 title: "Lives of Grammarians"
 authors:
   - "Suetonius"
-params:
-  dt: 1914
+t:
+  d: 1914
 ---
 
 1 1   1 The study of Grammar was not even

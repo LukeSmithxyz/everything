@@ -1,8 +1,8 @@
 ---
 title: "The Triads of Ireland"
-params:
-  translator: "Kuno Meyer"
-  dt: 1906
+t:
+  d: 1906
+  by: "Kuno Meyer"
 ---
 
 ¶1] The Head of Ireland Armagh.

@@ -1,10 +1,12 @@
 ---
 title: "The Canons of the Council of Ancyra"
-params:
-  de: 314
-  humandate: 314
-  translator: "Henry R. Percival"
-  dt: 1900
+a:
+  d: 314
+e:
+  d: 314
+t:
+  d: 1900
+  by: "Henry R. Percival"
 ---
 
 # Canon 1

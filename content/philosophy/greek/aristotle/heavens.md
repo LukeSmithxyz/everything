@@ -2,12 +2,12 @@
 title: "On the Heavens"
 authors:
   - "Aristotle"
-params:
-  translator: "J. L. Stocks"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "J. L. Stocks"
 ---
 
 

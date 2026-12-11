@@ -2,12 +2,13 @@
 authors:
   - "Horace"
 title: "First Book of Satires"
-params:
-  shownums: 1
-  das: -35
-  daf: -34
-  translator: "John Conington"
-  dt: 1874
 genres:
   - poetry
+a:
+  b: -35
+  end: -34
+t:
+  d: 1874
+  by: "John Conington"
+shownums: 1
 ---

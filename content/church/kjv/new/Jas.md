@@ -1,10 +1,9 @@
 ---
 title: "James"
-params:
-  order: 72
 regions:
   - levant
   - greece
+order: 72
 ---
 
 

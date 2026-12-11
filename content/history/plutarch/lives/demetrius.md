@@ -2,13 +2,14 @@
 title: "Demetrius"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 59
-  des: -337
-  def: -283
 genres:
   - history
+order: 59
+e:
+  b: -337
+  d: -283
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

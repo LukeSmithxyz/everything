@@ -2,11 +2,11 @@
 title: "Theology of Plato"
 authors:
   - "Proclus"
-params:
-  translator: "Thomas Taylor"
-  dt: 1816
 genres:
   - philosophy
 regions:
   - greece
+t:
+  d: 1816
+  by: "Thomas Taylor"
 ---

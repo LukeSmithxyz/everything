@@ -2,13 +2,13 @@
 authors:
   - "Hippocrates"
 title: "Of the Epidemics"
-params:
-  dt: 1849
-  translator: "Francis Adams"
 genres:
   - science
 regions:
   - greece
+t:
+  d: 1849
+  by: "Francis Adams"
 ---
 
 # Book One

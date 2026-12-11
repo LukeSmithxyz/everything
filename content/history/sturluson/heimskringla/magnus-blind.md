@@ -2,18 +2,20 @@
 title: "Saga of Magnus the Blind and of Harald Gille"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 13
-  da: 1230
-  des: 1130
-  def: 1136
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 13
+a:
+  d: 1230
+e:
+  b: 1130
+  d: 1136
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 # Magnus and Harald Proclaimed Kings.
 

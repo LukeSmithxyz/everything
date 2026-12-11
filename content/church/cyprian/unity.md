@@ -2,10 +2,11 @@
 title: "On the Unity of the Church"
 authors:
   - "St. Cyprian of Carthage"
-params:
-  da: 251
-  translator: "The Tractarian Movement"
-  dt: 1835
+a:
+  d: 251
+t:
+  d: 1835
+  by: "The Tractarian Movement"
 ---
 
 # 1. Heresy and Schism are snares of the Devil.

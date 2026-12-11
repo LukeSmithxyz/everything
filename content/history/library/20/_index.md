@@ -3,12 +3,14 @@ worktitle: "The Library of History"
 title: "Wars of Succession Continue Further"
 authors:
   - "Diodorus Siculus"
-params:
-  order: 20
-  das: -60
-  daf: -30
-  translator: "Charles Henry Oldfather"
-  dt: 1933
-  des: -310
-  def: -302
+order: 20
+a:
+  b: -60
+  end: -30
+e:
+  b: -310
+  d: -302
+t:
+  d: 1933
+  by: "Charles Henry Oldfather"
 ---

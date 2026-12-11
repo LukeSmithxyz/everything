@@ -2,11 +2,11 @@
 title: "Aristeides and Cato"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 26
 genres:
   - history
+order: 26
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

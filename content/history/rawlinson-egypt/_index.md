@@ -4,6 +4,6 @@ regions:
   - egypt
 authors:
   - "George Rawlinson"
-params:
-  da: 1886
+a:
+  d: 1886
 ---

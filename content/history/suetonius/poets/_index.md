@@ -2,8 +2,8 @@
 title: "Lives of Poets"
 authors:
   - "Suetonius"
-params:
-  dt: 1914
-  translator: "J. C. Rolfe"
-  shownums: true
+t:
+  d: 1914
+  by: "J. C. Rolfe"
+shownums: true
 ---

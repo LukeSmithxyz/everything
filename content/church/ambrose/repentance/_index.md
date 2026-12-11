@@ -2,8 +2,9 @@
 title: "Concerning Repentance"
 authors:
   - "St. Ambrose of Milan"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
-  da: 377
+a:
+  d: 377
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---

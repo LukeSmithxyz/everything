@@ -1,9 +1,8 @@
 ---
 title: "Jonah"
-params:
-  order: 32
 regions:
   - levant
+order: 32
 ---
 
 

@@ -3,15 +3,16 @@ title: "Ynglinga Saga"
 subtitle: "The YngLing Family from Odin to Halfdan the Black"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  da: 1230
-  order: 1
 genres:
   - history
 regions:
   - scandinavia
+order: 1
+a:
+  d: 1230
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 
 

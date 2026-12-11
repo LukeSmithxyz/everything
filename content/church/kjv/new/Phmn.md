@@ -1,10 +1,9 @@
 ---
 title: "Philemon"
-params:
-  order: 70
 regions:
   - levant
   - greece
+order: 70
 ---
 
 

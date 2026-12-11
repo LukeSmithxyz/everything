@@ -2,9 +2,9 @@
 authors:
   - "St. Cyprian of Carthage"
 title: "On the Advantage of Patience"
-params:
-  translator: "Robert Ernest Wallis"
-  dt: 1885
+t:
+  d: 1885
+  by: "Robert Ernest Wallis"
 ---
 
 Argument.—Cyprian Himself Briefly Sets Forth the Occasion of This Treatise at

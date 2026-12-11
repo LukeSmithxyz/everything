@@ -3,11 +3,12 @@ title: "Claudianus the presbyter"
 worktitle: "On Illustrious Men"
 authors:
   - "Gennadius of Massilla"
-params:
-  order: 219
-  da: 495
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 219
+a:
+  d: 495
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 Claudianus, presbyter of the church at Vienne, a master speaker, and shrewd in argument, composed three books, On the condition and substance of the soul, in which he discusses how far anything is incorporeal excepting God.

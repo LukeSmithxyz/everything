@@ -2,9 +2,9 @@
 title: "The Liturgy of St. Dionysius, Bishop of Athens"
 authors:
   - "St. Dionysius the Areopagite"
-params:
-  translator: "John Parker"
-  dt: 1896
+t:
+  d: 1896
+  by: "John Parker"
 ---
 
 # The Prayer before the Pax

@@ -2,9 +2,9 @@
 title: "The Epistle to Diognetus"
 authors:
   - "Mathetes"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 

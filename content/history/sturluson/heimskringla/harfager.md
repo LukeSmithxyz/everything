@@ -2,18 +2,20 @@
 title: "Harald Harfager's Saga"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 3
-  da: 1230
-  des: 900
-  def: 932
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 3
+a:
+  d: 1230
+e:
+  b: 900
+  d: 932
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 
 

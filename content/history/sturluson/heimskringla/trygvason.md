@@ -2,18 +2,20 @@
 title: "King Olaf Trygvason's Saga"
 authors:
   - "Snorri Sturluson"
-params:
-  translator: "Samuel Laing"
-  dt: 1844
-  order: 6
-  da: 1230
-  des: 928
-  def: 963
 genres:
   - history
 regions:
   - scandinavia
   - britain
+order: 6
+a:
+  d: 1230
+e:
+  b: 928
+  d: 963
+t:
+  d: 1844
+  by: "Samuel Laing"
 ---
 
 # Chapter I. Olaf Trygvesson's birth.

@@ -1,10 +1,9 @@
 ---
 title: "Philippians"
-params:
-  order: 63
 regions:
   - levant
   - greece
+order: 63
 ---
 
 

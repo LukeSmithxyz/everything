@@ -1,10 +1,10 @@
 ---
 title: "The Life of St. Macrina"
-params:
-  dt: 1917
-  translator: "W. K. Lowther Clarke"
 authors:
   - "St. Gregory of Nyssa"
+t:
+  d: 1917
+  by: "W. K. Lowther Clarke"
 ---
 
 To the Monk Olympius

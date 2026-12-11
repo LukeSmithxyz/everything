@@ -2,9 +2,9 @@
 title: "On Pilgrimages"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 
 Since, my friend, you ask me a question in your letter, I think that it is

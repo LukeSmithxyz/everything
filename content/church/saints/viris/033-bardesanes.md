@@ -3,11 +3,12 @@ title: "Bardesanes the heresiarch"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 33
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 33
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

@@ -3,10 +3,11 @@ title: "On the Holy Trinity, and of the Godhead of the Holy Spirit"
 subtitle: "To Eustathius"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 380
+a:
+  d: 380
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---
 All[^1] you who study medicine have, one may say, humanity for your profession: and
 I think that one who preferred your science to all the serious pursuits of life

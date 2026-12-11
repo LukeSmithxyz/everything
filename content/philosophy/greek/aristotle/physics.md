@@ -2,12 +2,12 @@
 title: "Physics"
 authors:
   - "Aristotle"
-params:
-  translator: "R. P. Hardie and R. K. Gaye"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "R. P. Hardie and R. K. Gaye"
 ---
 
 

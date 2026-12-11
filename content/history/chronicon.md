@@ -2,16 +2,18 @@
 title: "Chronicon"
 authors:
   - "St. Isidore of Seville"
-params:
-  translator: "Kenneth B. Wolf"
-  da: 616
-  des: -5198
-  def: 616
 genres:
   - history
 regions:
   - rome
   - levant
+a:
+  d: 616
+e:
+  b: -5198
+  d: 616
+t:
+  by: "Kenneth B. Wolf"
 ---
 
 

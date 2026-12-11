@@ -3,9 +3,10 @@ worktitle: "Against Eunomius"
 title: "Book VI"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  order: 6
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 381
+order: 6
+a:
+  d: 381
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---

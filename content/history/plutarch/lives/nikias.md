@@ -2,13 +2,14 @@
 title: "Nikias"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 38
-  des: -470
-  def: -413
 genres:
   - history
+order: 38
+e:
+  b: -470
+  d: -413
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 As it appears to me that the life of Nikias forms a good

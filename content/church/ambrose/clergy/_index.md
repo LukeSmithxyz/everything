@@ -2,8 +2,9 @@
 title: "On the Duties of the Clergy"
 authors:
   - "St. Ambrose of Milan"
-params:
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
-  da: 391
+a:
+  d: 391
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---

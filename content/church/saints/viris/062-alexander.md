@@ -3,11 +3,12 @@ title: "Alexander the bishop"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 62
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 62
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

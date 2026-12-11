@@ -2,13 +2,14 @@
 title: "Alexander"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 47
-  des: -356
-  def: -323
 genres:
   - history
+order: 47
+e:
+  b: -356
+  d: -323
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

@@ -2,13 +2,13 @@
 title: "Preface"
 authors:
   - "F. A. Gasket"
-params:
-  da: 1826
-  order: 0
 genres:
   - history
 regions:
   - britain
+order: 0
+a:
+  d: 1826
 ---
 
 

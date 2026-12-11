@@ -3,10 +3,11 @@ title: "The Second Apology"
 subtitle: "Addressed to the Roman Senate"
 authors:
   - "St. Justin Martyr"
-params:
-  da: 161
-  translator: "Alexander Roberts and James Donaldson"
-  dt: 1885
+a:
+  d: 161
+t:
+  d: 1885
+  by: "Alexander Roberts and James Donaldson"
 ---
 
 # I -- INTRODUCTION.

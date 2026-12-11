@@ -2,13 +2,14 @@
 title: "C. Caesar"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 48
-  des: -100
-  def: -44
 genres:
   - history
+order: 48
+e:
+  b: -100
+  d: -44
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

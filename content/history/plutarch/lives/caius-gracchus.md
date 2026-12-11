@@ -2,11 +2,11 @@
 title: "Caius Gracchus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 54
 genres:
   - history
+order: 54
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

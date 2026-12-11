@@ -3,9 +3,10 @@ worktitle: "Against Eunomius"
 title: "Book II"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  order: 2
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 381
+order: 2
+a:
+  d: 381
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
 ---

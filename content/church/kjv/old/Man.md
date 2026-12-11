@@ -1,9 +1,8 @@
 ---
 title: "Prayer of Manasseh"
-params:
-  order: 51
 regions:
   - levant
+order: 51
 ---
 
 

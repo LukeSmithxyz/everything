@@ -3,11 +3,12 @@ title: "Fastidius the bishop"
 worktitle: "On Illustrious Men"
 authors:
   - "Gennadius of Massilla"
-params:
-  order: 192
-  da: 495
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 192
+a:
+  d: 495
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

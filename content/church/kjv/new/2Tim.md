@@ -1,10 +1,9 @@
 ---
 title: "2 Timothy"
-params:
-  order: 68
 regions:
   - levant
   - greece
+order: 68
 ---
 
 

@@ -1,13 +1,11 @@
 ---
 title: "The Saga of the Heath Slayings"
-params:
-  transdate: "1892"
-  translator: "William Morris and Eiríkr Magnússon"
-  oriname: "Heiðarvíga saga"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "William Morris and Eiríkr Magnússon"
 ---
 
 

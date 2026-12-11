@@ -1,10 +1,9 @@
 ---
 title: "1 Thessalonians"
-params:
-  order: 67
 regions:
   - levant
   - greece
+order: 67
 ---
 
 

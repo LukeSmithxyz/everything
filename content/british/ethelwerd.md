@@ -1,13 +1,14 @@
 ---
 title: "The Chronicle of Fabius Ethelwerd"
-params:
-  translator: "J. A. Giles"
-  des: 410
-  def: 973
 genres:
   - history
 regions:
   - britain
+e:
+  b: 410
+  d: 973
+t:
+  by: "J. A. Giles"
 ---
 
 # Prologue

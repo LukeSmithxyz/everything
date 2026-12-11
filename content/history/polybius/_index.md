@@ -4,8 +4,9 @@ authors:
   - "Polybius"
 genres:
   - history
-params:
-  translator: "W. R. Patton"
-  dt: 1927
-  da: -146
+a:
+  d: -146
+t:
+  d: 1927
+  by: "W. R. Patton"
 ---

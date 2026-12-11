@@ -2,13 +2,14 @@
 title: "History of the Britons"
 authors:
   - "St. Nennius"
-params:
-  translator: "J. A. Giles"
-  da: 830
 genres:
   - history
 regions:
   - britain
+a:
+  d: 830
+t:
+  by: "J. A. Giles"
 ---
 
 # Prologue

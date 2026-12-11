@@ -2,13 +2,15 @@
 title: "The Life of St. Martin of Tours"
 authors:
   - "Sulpitius Severus"
-params:
-  translator: "Alexander Roberts"
-  dt: 1885
-  das: 397
-  daf: 425
-  des: 316
-  def: 397
+a:
+  b: 397
+  end: 425
+e:
+  b: 316
+  d: 397
+t:
+  d: 1885
+  by: "Alexander Roberts"
 ---
 # Preface to Desiderius.
 

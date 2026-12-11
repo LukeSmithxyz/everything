@@ -1,9 +1,8 @@
 ---
 title: "2 Chronicles"
-params:
-  order: 14
 regions:
   - levant
+order: 14
 ---
 
 

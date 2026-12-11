@@ -2,13 +2,14 @@
 title: "Philopœmen"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 27
-  des: -253
-  def: -183
 genres:
   - history
+order: 27
+e:
+  b: -253
+  d: -183
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

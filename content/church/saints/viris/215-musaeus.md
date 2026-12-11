@@ -3,11 +3,12 @@ title: "Musaeus the presbyter"
 worktitle: "On Illustrious Men"
 authors:
   - "Gennadius of Massilla"
-params:
-  order: 215
-  da: 495
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 215
+a:
+  d: 495
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

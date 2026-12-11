@@ -1,9 +1,8 @@
 ---
 title: "1 Samuel"
-params:
-  order: 9
 regions:
   - levant
+order: 9
 ---
 
 

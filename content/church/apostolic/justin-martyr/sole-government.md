@@ -2,10 +2,11 @@
 title: "On the Sole Government of God"
 authors:
   - "St. Justin Martyr"
-params:
-  da: 155
-  translator: "G. Reith"
-  dt: 1885
+a:
+  d: 155
+t:
+  d: 1885
+  by: "G. Reith"
 ---
 
 # 1 - Object of the author

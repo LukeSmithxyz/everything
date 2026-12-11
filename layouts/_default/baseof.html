@@ -18,34 +18,18 @@
 {{ if .Site.Menus.main }}{{ partial "nav.html" . }}{{ end -}}
 <main>
 <header>
-
-
-
-
 	{{ if $.IsDescendant ( .Site.GetPage "/authors" ) }}
-		{{ $data := hugo.Data.authors }}
-
-
-		{{ $full := index $data .Title "fullname" }}
-
+		{{ $data := index hugo.Data.authors .Title }}
+		{{ $full := index $data "fullname"  }}
 		{{ if not $full }}
 		<h1>{{ .Title }}</h1>
 		{{ else }}
 		<h1>{{ $full }}</h1>
 		{{ end }}
-
-
-		{{ $num := ( where .Site.RegularPages ".Params.authors" "intersect" (slice .Title ) ).Len }}
-
-		{{ $data := hugo.Data.authors }}
-		{{ $birth := index $data .Title "birth" }}
-		{{ $death := index $data .Title "death" }}
-		{{ partial "daterange.html" ( dict "start" $birth "end" $death "parens" true  ) }}
-
-
+		{{ if $data.d }}
+			{{- partial "date.html" ( collections.Merge $data (dict "range" true ) ) -}}
+		{{ end }}
 	{{ else }}
-
-
 	{{- if and ( isset .Params "authors" ) ( not ( compare.Eq ( .Param "authors" ) ( .Param "title" ) ) ) }}
 	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "includedate" true "gen" true ) }}
 	{{- end }}
@@ -54,10 +38,16 @@
 	<span id="worktitle"><a href="{{ .Page.Parent.RelPermalink }}">{{ .Param "worktitle" }}</a></span>{{- end }}
 	<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title }}">{{ block "title" . }}{{ end }}</h1>
 	{{ with .Param "subtitle" }}<h2 class="subtitle">{{ . }}</h2>{{- end }}
-	{{ partial "eventdate.html" . -}}
-	{{ partial "translation.html" . -}}
-
-	{{ end }}
+	{{ with .Param "e" }}<span class="eventdate">Taking place {{ partial "date.html" . }}</span>{{ end }}
+	{{ with .Param "a" }}<span class="authordate">Written {{ partial "date.html" . }}</span>{{ end }}
+	{{ with .Param "t" -}}
+	<span class="translation"> Translated
+	{{- with .l }} from {{ . }}{{ end -}}
+	{{- with .a }} by {{ . }}{{ end -}}
+	{{- with .d }} in {{ . }}{{ end -}}
+	.</span>
+	{{- end }}
+	{{- end }}
 </header>
 {{- if not .IsHome -}}
 <nav>

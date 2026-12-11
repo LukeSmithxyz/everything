@@ -2,13 +2,13 @@
 title: "Behind the Local Traditions"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 8
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+order: 8
+a:
+  d: 1945
 ---
 
 

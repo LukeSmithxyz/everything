@@ -2,13 +2,14 @@
 title: "Life of Plutarch"
 authors:
   - "George Long"
-params:
-  order: 0
-  des: 46
-  def: 120
-  da: 1844
 genres:
   - history
+order: 0
+a:
+  d: 1844
+e:
+  b: 46
+  d: 120
 ---
 
 Plutarch was born probably between A.D. 45 and A.D. 50, at the little

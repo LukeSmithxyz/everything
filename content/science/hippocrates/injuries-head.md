@@ -2,13 +2,13 @@
 authors:
   - "Hippocrates"
 title: "On Injuries of the Head"
-params:
-  dt: 1849
-  translator: "Francis Adams"
 genres:
   - science
 regions:
   - greece
+t:
+  d: 1849
+  by: "Francis Adams"
 ---
 
 1\. Men's heads are by no means all like to one another, nor are the sutures of

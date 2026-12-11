@@ -2,17 +2,18 @@
 title: "Res Gestae"
 authors:
   - "Ammianus Marcellinus"
-params:
-  translator: "C. D. Yonge"
-  dt: 1911
-  des: 353
-  def: 378
 genres:
   - history
 regions:
   - rome
   - persia
   - armenia
+e:
+  b: 353
+  d: 378
+t:
+  d: 1911
+  by: "C. D. Yonge"
 ---
 
 

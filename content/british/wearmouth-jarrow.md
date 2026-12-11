@@ -2,16 +2,18 @@
 title: "Lives of the holy abbots of Wearmouth and Jarrow"
 authors:
   - "St. Bede the Venerable"
-params:
-  translator: "J. A. Giles"
-  das: 725
-  daf: 731
-  des: 674
-  def: 715
 genres:
   - history
 regions:
   - britain
+a:
+  b: 725
+  end: 731
+e:
+  b: 674
+  d: 715
+t:
+  by: "J. A. Giles"
 ---
 
 # Introduction

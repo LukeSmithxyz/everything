@@ -2,9 +2,9 @@
 title: "The Lives of Philosophers and Sophists"
 authors:
   - "Eunapius"
-params:
-  dt: 1921
-  translator: "Wilmer Cave Wright"
+t:
+  d: 1921
+  by: "Wilmer Cave Wright"
 ---
 # Introduction
 

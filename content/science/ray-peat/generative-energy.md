@@ -2,10 +2,10 @@
 title: "Generative Energy: Restoring the Wholeness of Life"
 authors:
   - "Ray Peat"
-params:
-  da: 1994
 genres:
   - science
+a:
+  d: 1994
 ---
 
 ## **CONTENTS**

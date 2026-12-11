@@ -1,9 +1,8 @@
 ---
 title: "Malachi"
-params:
-  order: 39
 regions:
   - levant
+order: 39
 ---
 
 

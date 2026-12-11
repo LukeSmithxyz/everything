@@ -2,13 +2,14 @@
 title: "Kimon"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 35
-  des: -507
-  def: -449
 genres:
   - history
+order: 35
+e:
+  b: -507
+  d: -449
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

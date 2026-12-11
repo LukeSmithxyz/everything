@@ -3,16 +3,18 @@ authors:
   - "Joshua the Stylite"
 title: "Chronicle of the War between the Romans and Persians"
 subtitle: "A history of the time of affliction at Edessa and Amida and throughout all Mesopotamia."
-params:
-  da: 507
-  des: 502
-  def: 506
-  translator: "William Wright"
 genres:
   - history
 regions:
   - rome
   - persia
+a:
+  d: 507
+e:
+  b: 502
+  d: 506
+t:
+  by: "William Wright"
 ---
 
 

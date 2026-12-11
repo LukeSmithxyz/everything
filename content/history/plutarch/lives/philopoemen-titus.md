@@ -2,11 +2,11 @@
 title: "Philopœmen and Titus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 29
 genres:
   - history
+order: 29
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

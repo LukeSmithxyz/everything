@@ -2,11 +2,11 @@
 title: "Dion and brutus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 64
 genres:
   - history
+order: 64
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

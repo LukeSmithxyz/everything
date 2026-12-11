@@ -2,10 +2,11 @@
 title: "Metamorphoses"
 authors:
   - "Ovid"
-params:
-  translator: "Samuel Garth, John Dryden, Alexander Pope, Joseph Addison, William Congreve, etc."
-  dt: 1727
-  da: 8
 genres:
   - poetry
+a:
+  d: 8
+t:
+  d: 1727
+  by: "Samuel Garth, John Dryden, Alexander Pope, Joseph Addison, William Congreve, etc."
 ---

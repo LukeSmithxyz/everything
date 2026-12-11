@@ -2,9 +2,10 @@
 title: "On the Making of Man"
 authors:
   - "St. Gregory of Nyssa"
-params:
-  dt: 1885
-  translator: "William Moore and Henry Austin Wilson"
-  da: 380
-  shownums: 1
+a:
+  d: 380
+t:
+  d: 1885
+  by: "William Moore and Henry Austin Wilson"
+shownums: 1
 ---

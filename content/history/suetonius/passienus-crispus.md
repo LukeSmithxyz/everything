@@ -2,9 +2,9 @@
 title: "Life of Passienus Crispus"
 authors:
   - "Suetonius"
-params:
-  translator: "J. C. Rolfe"
-  dt: 1914
+t:
+  d: 1914
+  by: "J. C. Rolfe"
 ---
 
 Passienus Crispus, a native of Visellium, began

@@ -1,10 +1,9 @@
 ---
 title: "Ezra"
-params:
-  order: 15
 regions:
   - levant
   - mesopotamia
+order: 15
 ---
 
 

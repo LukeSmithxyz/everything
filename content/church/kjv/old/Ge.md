@@ -1,11 +1,10 @@
 ---
 title: "Genesis"
-params:
-  order: 1
 regions:
   - egypt
   - levant
   - mesopotamia
+order: 1
 ---
 
 

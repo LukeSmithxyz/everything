@@ -3,13 +3,13 @@ worktitle: "Geography"
 title: "Spain"
 authors:
   - "Strabo"
-params:
-  translator: "H. C. Hamilton"
-  order: 3
 genres:
   - science
 regions:
   - iberia
+order: 3
+t:
+  by: "H. C. Hamilton"
 ---
 
 # CHAPTER I.

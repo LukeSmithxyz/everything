@@ -1,9 +1,8 @@
 ---
 title: "Wisdom of Solomon"
-params:
-  order: 42
 regions:
   - levant
+order: 42
 ---
 
 

@@ -6,11 +6,12 @@ regions:
   - rome
 genres:
   - history
-params:
-  translator: "Canon Roberts"
-  dt: 1905
-  da: -25
-  shownums: true
+a:
+  d: -25
+t:
+  d: 1905
+  by: "Canon Roberts"
+shownums: true
 ---
 
 <aside>

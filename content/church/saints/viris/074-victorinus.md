@@ -3,11 +3,12 @@ title: "Victorinus the bishop"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 74
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 74
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

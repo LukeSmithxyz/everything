@@ -2,11 +2,11 @@
 title: "Kimon and Lucullus"
 authors:
   - "Plutarch"
-params:
-  translator: "George Long and Aubrey Stewart"
-  order: 37
 genres:
   - history
+order: 37
+t:
+  by: "George Long and Aubrey Stewart"
 ---
 
 

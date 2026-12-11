@@ -1,9 +1,8 @@
 ---
 title: "Judith"
-params:
-  order: 41
 regions:
   - levant
+order: 41
 ---
 
 

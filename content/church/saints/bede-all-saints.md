@@ -2,10 +2,11 @@
 title: "Sermon on All Saints"
 authors:
   - "St. Bede the Venerable"
-params:
-  da: 710
-  translator: "John Mason Neale"
-  dt: 1906
+a:
+  d: 710
+t:
+  d: 1906
+  by: "John Mason Neale"
 ---
 
 Born about 673, died in 735; surnamed "the Venerable"; ordained a Deacon in his

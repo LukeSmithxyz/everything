@@ -1,13 +1,11 @@
 ---
 title: "Grettir's Saga"
-params:
-  transdate: "1914"
-  translator: "G. H. Hight"
-  oriname: "Grettis saga"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "G. H. Hight"
 ---
 
 

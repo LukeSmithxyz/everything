@@ -1,9 +1,8 @@
 ---
 title: "Psalms"
-params:
-  order: 19
 regions:
   - levant
+order: 19
 ---
 
 

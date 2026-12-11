@@ -3,11 +3,12 @@ title: "Eugenius the bishop"
 worktitle: "On Illustrious Men"
 authors:
   - "Gennadius of Massilla"
-params:
-  order: 232
-  da: 495
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 232
+a:
+  d: 495
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 

@@ -3,15 +3,15 @@ worktitle: "Geography"
 title: "Introduction (Continued)"
 authors:
   - "Strabo"
-params:
-  translator: "H. C. Hamilton"
-  order: 2
 genres:
   - science
 regions:
   - armenia
   - egypt
   - india
+order: 2
+t:
+  by: "H. C. Hamilton"
 ---
 
 # SUMMARY.

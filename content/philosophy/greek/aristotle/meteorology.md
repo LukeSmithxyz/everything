@@ -2,12 +2,12 @@
 title: "Meteorology"
 authors:
   - "Aristotle"
-params:
-  translator: "E. W. Webster"
 genres:
   - philosophy
 regions:
   - greece
+t:
+  by: "E. W. Webster"
 ---
 
 

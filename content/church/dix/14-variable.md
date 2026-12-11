@@ -2,13 +2,13 @@
 title: "Variable Prayers at the Eucharist"
 authors:
   - "Gregory Dix"
-params:
-  da: 1945
-  order: 14
 worktitle: The Shape of the Liturgy
 genres:
   - history
   - poetry
+order: 14
+a:
+  d: 1945
 ---
 
 

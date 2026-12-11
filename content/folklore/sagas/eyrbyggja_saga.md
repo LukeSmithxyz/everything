@@ -1,13 +1,11 @@
 ---
 title: "The Saga of the Ere-Dwellers"
-params:
-  transdate: "1892"
-  translator: "William Morris &amp; Eirikr Magnusson"
-  oriname: "Eyrbyggja saga"
 genres:
   - history
 regions:
   - scandinavia
+t:
+  by: "William Morris &amp; Eirikr Magnusson"
 ---
 
 # Chapter 1 - Herein Is Told How Ketil Flatneb Fares To West-Over-Sea.

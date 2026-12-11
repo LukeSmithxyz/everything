@@ -1,10 +1,9 @@
 ---
 title: "1 John"
-params:
-  order: 75
 regions:
   - levant
   - greece
+order: 75
 ---
 
 

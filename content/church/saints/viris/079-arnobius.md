@@ -3,11 +3,12 @@ title: "Arnobius the rhetorician"
 worktitle: "On Illustrious Men"
 authors:
   - "St. Jerome"
-params:
-  order: 79
-  da: 492
-  translator: "Ernest Cushing Richardson"
-  dt: 1885
+order: 79
+a:
+  d: 492
+t:
+  d: 1885
+  by: "Ernest Cushing Richardson"
 ---
 
 
