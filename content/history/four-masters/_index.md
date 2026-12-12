@@ -14,7 +14,6 @@ a:
   range: yes
   d: 1636
 e:
-  d: 902
+  d: 1616
   b: -2680
-frag: true
 ---
