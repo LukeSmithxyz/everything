@@ -5,6 +5,7 @@ authors:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 Letter XII[^1].—On his work against Eunomius.
 

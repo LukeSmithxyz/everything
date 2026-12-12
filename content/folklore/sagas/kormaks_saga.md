@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "W.G. Collingwood and J. Stefansson"
+  l: Norse
 ---
 
 

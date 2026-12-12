@@ -9,6 +9,7 @@ regions:
 t:
   d: 1849
   by: "Francis Adams"
+  l: Greek
 ---
 
 1\. Men's heads are by no means all like to one another, nor are the sutures of

@@ -14,6 +14,7 @@ e:
   d: 84
 t:
   by: "Edward Brooks, Jr."
+  l: Latin
 ---
 
 ¶ 1. The ancient custom of transmitting to posterity the actions and

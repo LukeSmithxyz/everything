@@ -8,4 +8,5 @@ genres:
   - tales
 t:
   by: "Robert Bedrosian"
+  l: Armenian
 ---

@@ -11,6 +11,7 @@ e:
 t:
   d: 1843
   by: "J. A. Giles"
+  l: Latin
 ---
 
 

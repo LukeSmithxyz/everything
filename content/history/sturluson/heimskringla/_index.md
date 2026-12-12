@@ -9,4 +9,6 @@ regions:
 a:
   d: 1230
 shownums: 1
+t:
+  l: Norse
 ---

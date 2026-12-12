@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "J. I. Beare"
+  l: Greek
 ---
 
 

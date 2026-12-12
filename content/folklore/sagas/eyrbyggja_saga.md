@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "William Morris &amp; Eirikr Magnusson"
+  l: Norse
 ---
 
 # Chapter 1 - Herein Is Told How Ketil Flatneb Fares To West-Over-Sea.

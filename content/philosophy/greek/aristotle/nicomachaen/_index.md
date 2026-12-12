@@ -8,4 +8,5 @@ regions:
   - greece
 t:
   by: "W. D. Ross"
+  l: Greek
 ---

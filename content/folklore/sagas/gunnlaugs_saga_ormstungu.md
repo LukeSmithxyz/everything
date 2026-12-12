@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "William Morris &amp; Eirikr Magnusson"
+  l: Norse
 ---
 
 

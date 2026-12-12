@@ -10,6 +10,7 @@ e:
   d: -42
 t:
   by: "George Long and Aubrey Stewart"
+  l: Greek
 ---
 
 

@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "Sir Frederic G. Kenyon"
+  l: Greek
 ---
 
 

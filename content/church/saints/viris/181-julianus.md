@@ -9,6 +9,7 @@ a:
 t:
   d: 1885
   by: "Ernest Cushing Richardson"
+  l: Latin
 ---
 
 Julianus the bishop, a man of vigorous character, learned in the Divine Scriptures, and proficient both in Greek and Latin, was, before he disclosed his participation in the ungodliness of Pelagius, distinguished among the doctors of the church. But afterwards, trying to defend the Pelagian heresy, he wrote four books, Against Augustine, the opponent of Pelagius, and then again, eight books more. There is also a book containing a discussion, where each defends his side.

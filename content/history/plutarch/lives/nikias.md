@@ -10,6 +10,7 @@ e:
   d: -413
 t:
   by: "George Long and Aubrey Stewart"
+  l: Greek
 ---
 
 As it appears to me that the life of Nikias forms a good

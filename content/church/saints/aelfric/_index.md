@@ -8,5 +8,6 @@ a:
 t:
   d: 1781
   by: "Walter W. Skeat"
+  l: Latin
 shownums: 1
 ---

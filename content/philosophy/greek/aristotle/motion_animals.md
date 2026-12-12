@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "A. S. L. Farquharson"
+  l: Greek
 ---
 
 

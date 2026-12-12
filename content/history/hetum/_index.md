@@ -4,4 +4,5 @@ authors:
   - "Hetum the Historian"
 t:
   by: "Robert Bedrosian"
+  l: Armenian
 ---

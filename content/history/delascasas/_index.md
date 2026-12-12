@@ -5,4 +5,6 @@ authors:
 a:
   d: 1552
 shownums: true
+t:
+  l: Spanish
 ---

@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "G. H. Hight"
+  l: Norse
 ---
 
 

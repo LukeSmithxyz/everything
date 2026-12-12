@@ -8,6 +8,7 @@ a:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 Ye that are strong with all might in the inner man ought by rights to carry on

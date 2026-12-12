@@ -9,6 +9,7 @@ regions:
 t:
   d: 1849
   by: "Francis Adams"
+  l: Greek
 ---
 
 It is the business of the physician to know, in the first place, things similar

@@ -13,6 +13,7 @@ a:
 t:
   d: 1912
   by: "W. Hamilton Fyfe"
+  l: Latin
 ---
 
 After the severe reverse at Trier[518] Civilis recruited his army       14

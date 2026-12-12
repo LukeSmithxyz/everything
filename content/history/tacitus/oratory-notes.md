@@ -6,6 +6,8 @@ genres:
   - history
 a:
   d: 1811
+t:
+  l: Latin
 ---
 
 The scene of the following Dialogue is laid in the sixth year of

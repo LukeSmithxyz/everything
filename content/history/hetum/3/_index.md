@@ -6,4 +6,5 @@ authors:
 order: 3
 t:
   by: "Robert Bedrosian"
+  l: Armenian
 ---

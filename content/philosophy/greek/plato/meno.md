@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "Benjamin Jowett"
+  l: Greek
 ---
 
 PERSONS OF THE DIALOGUE: Meno, Socrates, A Slave of Meno (Boy), Anytus.

@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "F. York Powell"
+  l: Norse
 ---
 
 

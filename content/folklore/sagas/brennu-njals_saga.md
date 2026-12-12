@@ -9,6 +9,7 @@ e:
   d: 1020
 t:
   by: "George W. DaSent"
+  l: Norse
 ---
 
 # Chapter 1 - Of Fiddle Mord

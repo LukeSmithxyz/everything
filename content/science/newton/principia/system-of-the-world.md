@@ -11,6 +11,7 @@ a:
 t:
   d: 1729
   by: "Andrew Motte"
+  l: Latin
 ---
 
 
@@ -2621,7 +2622,6 @@ OF
 THE SYSTEM OF THE WORLD.
 
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
 That the matter of the heavens is fluid,                                    511

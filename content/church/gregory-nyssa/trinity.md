@@ -8,6 +8,7 @@ a:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 All[^1] you who study medicine have, one may say, humanity for your profession: and
 I think that one who preferred your science to all the serious pursuits of life

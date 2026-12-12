@@ -11,6 +11,7 @@ a:
 t:
   d: 1849
   by: "Francis Adams"
+  l: Greek
 ---
 I SWEAR by Apollo the physician, and Aesculapius, and Health, and All-heal, and
 all the gods and goddesses, that, according to my ability and judgment, I will

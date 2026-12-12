@@ -6,4 +6,6 @@ genres:
   - science
 regions:
   - greece
+t:
+  l: Greek
 ---

@@ -7,6 +7,7 @@ a:
 t:
   d: 1885
   by: "Alexander Roberts and James Donaldson"
+  l: Latin
 ---
 The Two Books of St. Ambrose, Bishop of Milan, on the Decease of His Brother
 Satyrus.

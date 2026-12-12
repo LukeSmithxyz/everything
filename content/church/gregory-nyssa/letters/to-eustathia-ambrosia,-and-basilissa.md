@@ -5,6 +5,7 @@ authors:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 Letter XVII.—To Eustathia, Ambrosia, and Basilissa[^1]. To the most discreet
 and devout Sisters, Eustathia and Ambrosia, and to the most discreet and noble

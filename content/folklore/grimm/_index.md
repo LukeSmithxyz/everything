@@ -9,4 +9,5 @@ a:
 t:
   d: 1884
   by: "Margaret Hunt"
+  l: German
 ---

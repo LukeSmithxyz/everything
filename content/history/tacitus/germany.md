@@ -10,6 +10,7 @@ a:
   d: 98
 t:
   by: "Edward Brooks, Jr."
+  l: Latin
 ---
 
 ¶ 1. Germany[^2] is separated from Gaul, Rhaetia,[^3] and Pannonia,[^4] by

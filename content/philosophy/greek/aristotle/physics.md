@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "R. P. Hardie and R. K. Gaye"
+  l: Greek
 ---
 
 

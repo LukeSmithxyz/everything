@@ -10,4 +10,5 @@ a:
 t:
   d: 1871
   by: "Charles Swan"
+  l: Latin
 ---

@@ -7,4 +7,5 @@ a:
 t:
   d: 1885
   by: "Joseph Green Pilkington"
+  l: Latin
 ---

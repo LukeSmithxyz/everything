@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "J. Sephton"
+  l: Norse
 ---
 
 

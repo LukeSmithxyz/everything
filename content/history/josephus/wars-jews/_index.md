@@ -9,4 +9,5 @@ regions:
   - levant
 t:
   by: "William Whiston"
+  l: Greek
 ---

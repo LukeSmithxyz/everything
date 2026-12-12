@@ -7,5 +7,6 @@ genres:
 t:
   d: 1916
   by: "Ernest Brehaut"
+  l: Latin
 shownums: true
 ---

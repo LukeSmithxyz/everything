@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "Edmund Head"
+  l: Norse
 ---
 
 

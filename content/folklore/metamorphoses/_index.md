@@ -9,4 +9,5 @@ a:
 t:
   d: 1727
   by: "Samuel Garth, John Dryden, Alexander Pope, Joseph Addison, William Congreve, etc."
+  l: Latin
 ---

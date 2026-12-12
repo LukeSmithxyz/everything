@@ -6,6 +6,7 @@ authors:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 God commands us by His prophet not to esteem any new God to be God, and not to

@@ -10,4 +10,6 @@ regions:
 a:
   d: -440
 shownums: 1
+t:
+  l: Greek
 ---

@@ -5,6 +5,7 @@ authors:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 Letter[^1] I.—To Eusebius[^2].

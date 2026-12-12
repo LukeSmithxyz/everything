@@ -8,6 +8,7 @@ a:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 It[^1] may indeed be undignified to give any answer at all to the statements that

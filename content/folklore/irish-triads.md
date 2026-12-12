@@ -3,6 +3,8 @@ title: "The Triads of Ireland"
 t:
   d: 1906
   by: "Kuno Meyer"
+  l: "Irish"
+  t: "Trecheng Breth Féne"
 ---
 
 ¶1] The Head of Ireland Armagh.

@@ -7,6 +7,7 @@ a:
 t:
   d: 1906
   by: "John Mason Neale"
+  l: Latin
 ---
 
 Born about 673, died in 735; surnamed "the Venerable"; ordained a Deacon in his

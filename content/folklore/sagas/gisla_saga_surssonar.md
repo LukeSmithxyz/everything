@@ -9,6 +9,7 @@ e:
   d: 980
 t:
   by: "G. W. DaSent"
+  l: Norse
 ---
 
 

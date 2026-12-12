@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "Benjamin Jowett"
+  l: Greek
 ---
 
 # BOOK I.

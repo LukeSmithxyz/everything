@@ -12,6 +12,7 @@ a:
 t:
   d: 1844
   by: "Samuel Laing"
+  l: Norse
 ---
 
 

@@ -11,6 +11,7 @@ e:
 t:
   d: 1885
   by: "Ernest Cushing Richardson"
+  l: Latin
 ---
 
 

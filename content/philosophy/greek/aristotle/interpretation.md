@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "E. M. Edghill"
+  l: Greek
 ---
 
 

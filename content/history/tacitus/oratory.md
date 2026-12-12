@@ -10,6 +10,7 @@ a:
 t:
   d: 1811
   by: "Arthur Murphy, Esq."
+  l: Latin
 ---
 
 *This dialogue is set in A. D. 75.*

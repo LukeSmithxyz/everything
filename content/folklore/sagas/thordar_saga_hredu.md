@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "John Coles"
+  l: Norse
 ---
 
 

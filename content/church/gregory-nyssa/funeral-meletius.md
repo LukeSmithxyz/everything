@@ -5,6 +5,7 @@ authors:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 The[^1] number of the Apostles has been enlarged for us by this our late Apostle

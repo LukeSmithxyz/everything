@@ -11,4 +11,8 @@ a:
 e:
   b: -55
   d: 731
+t:
+  by: A. M. Sellar
+  d: 1907
+  l: Latin
 ---

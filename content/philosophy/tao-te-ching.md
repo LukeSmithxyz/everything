@@ -6,6 +6,8 @@ genres:
   - philosophy
 regions:
   - china
+t:
+  l: "Chinese"
 ---
 Shang Pian (上篇)
 

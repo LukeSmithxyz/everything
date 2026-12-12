@@ -9,6 +9,7 @@ regions:
 t:
   d: 1849
   by: "Francis Adams"
+  l: Greek
 ---
 
 1\. Those who composed what are called "The Cnidian Sentences" have described

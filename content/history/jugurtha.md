@@ -3602,7 +3602,6 @@ applicable copyright protections of the original content.
              This work is in the public domain in the United States because it
              was published before January 1, 1931.
 
-             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
              The longest-living author of this work died in 1943, so this work
 Translation: is in the public domain in countries and areas where the copyright

@@ -8,4 +8,5 @@ regions:
   - greece
 t:
   by: "H. H. Joachim"
+  l: Greek
 ---

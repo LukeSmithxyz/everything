@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "Benjamin Jowett"
+  l: Greek
 ---
 
 PERSONS OF THE DIALOGUE: Socrates, Eryxias, Erasistratus, Critias.

@@ -9,5 +9,6 @@ a:
 t:
   d: 1938
   by: "H. Rackham, W.H.S. Jones and D.E. Eichholz"
+  l: Latin
 shownums: 1
 ---

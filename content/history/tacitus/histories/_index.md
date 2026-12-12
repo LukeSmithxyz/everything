@@ -14,4 +14,5 @@ e:
 t:
   d: 1912
   by: "W. Hamilton Fyfe"
+  l: Latin
 ---

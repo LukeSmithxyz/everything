@@ -11,6 +11,7 @@ a:
 t:
   d: 1905
   by: "Canon Roberts"
+  l: Latin
 shownums: true
 ---
 

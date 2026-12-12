@@ -205,7 +205,6 @@ most vivid of guides.
 
     August 15, 1911
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 [Footnotes moved to the end and renumbered]
 
@@ -246,7 +245,6 @@ Grossen. Ed. Hans Hecht. Leipzig, 1900.
 
 16. ^2  Cf. Par. xxii. 37-45, Dialog, ii. 8; Par. xxii. 133-153, Dialog.ii. 35.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
                     Previous PageTable Of ContentsNext Page
 
@@ -254,6 +252,5 @@ This text was transcribed by Roger Pearse, 2004.  All material on this page is i
 
 Greek text is rendered using the Scholars Press SPIonic font, free from here.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
                             Early Church Fathers -
                                Additional Texts

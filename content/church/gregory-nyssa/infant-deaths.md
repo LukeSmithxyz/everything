@@ -5,6 +5,7 @@ authors:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 Every[^1] essayist and every pamphleteer will have you, most Excellent, to display

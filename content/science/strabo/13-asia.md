@@ -10,6 +10,7 @@ regions:
 order: 13
 t:
   by: "W. Fanconer"
+  l: Greek
 ---
 
 # BOOK XIII. ASIA.

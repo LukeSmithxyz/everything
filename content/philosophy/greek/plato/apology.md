@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "Benjamin Jowett"
+  l: Greek
 ---
 
 How you, O Athenians, have been affected by my accusers, I cannot tell;

@@ -9,6 +9,7 @@ e:
   d: 1000
 t:
   by: "W. C. Green"
+  l: Norse
 ---
 
 # Chapter 1 - Of Kveldulf and his sons.

@@ -6,6 +6,7 @@ a:
   d: 420
 t:
   by: "J. F. Shaw"
+  l: Latin
 ---
 # 1.—The Author Desires the Gift of True Wisdom for Laurentius.
 

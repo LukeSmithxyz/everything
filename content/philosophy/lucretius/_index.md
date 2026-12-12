@@ -6,4 +6,6 @@ genres:
   - philosophy
 regions:
   - rome
+t:
+  l: Latin
 ---

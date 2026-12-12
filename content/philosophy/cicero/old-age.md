@@ -7,6 +7,7 @@ a:
 t:
   d: 1884
   by: "Andrew Preston Peabody"
+  l: Latin
 ---
 
  

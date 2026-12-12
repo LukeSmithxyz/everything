@@ -9,6 +9,7 @@ a:
 t:
   d: 1874
   by: "John Conington"
+  l: Latin
 shownums: 1
 poem: 1
 ---

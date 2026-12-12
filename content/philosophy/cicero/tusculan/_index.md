@@ -7,4 +7,5 @@ a:
 t:
   d: 1888
   by: "Charles Duke Yonge"
+  l: Latin
 ---

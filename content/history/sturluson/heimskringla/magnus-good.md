@@ -16,6 +16,7 @@ e:
 t:
   d: 1844
   by: "Samuel Laing"
+  l: Norse
 ---
 # Magnus Olafson's Journey from the West.
 

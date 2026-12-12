@@ -7,6 +7,7 @@ a:
 t:
   d: 1885
   by: "William Moore and Henry Austin Wilson"
+  l: Greek
 ---
 
 The[^1] first part of my contentions against Eunomius has with God's help been

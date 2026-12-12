@@ -6,6 +6,7 @@ regions:
   - scandinavia
 t:
   by: "Eric V. Youngquist"
+  l: Norse
 ---
 
 

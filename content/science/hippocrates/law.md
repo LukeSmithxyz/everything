@@ -9,6 +9,7 @@ regions:
 t:
   d: 1849
   by: "Francis Adams"
+  l: Greek
 ---
 
 MEDICINE is of all the Arts the most noble; but, owing to the ignorance of

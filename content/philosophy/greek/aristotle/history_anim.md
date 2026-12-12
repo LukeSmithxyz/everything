@@ -8,6 +8,7 @@ regions:
   - greece
 t:
   by: "D'Arcy Wentworth Thompson"
+  l: Greek
 ---
 
 

@@ -9,6 +9,7 @@ regions:
 t:
   d: 1849
   by: "Francis Adams"
+  l: Greek
 ---
 
 1\. In treating fractures and dislocations, the physician must make the

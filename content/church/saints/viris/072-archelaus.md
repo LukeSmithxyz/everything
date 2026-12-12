@@ -9,6 +9,7 @@ a:
 t:
   d: 1885
   by: "Ernest Cushing Richardson"
+  l: Latin
 ---
 
 Archelaus, bishop of Mesopotamia, composed in the Syriac language, a book of the discussion which he held with Manichaeus, when he came from Persia. This book, which is translated into Greek, is possessed by many.

@@ -4,4 +4,6 @@ genres:
   - history
 regions:
   - scandinavia
+t:
+  l: Norse
 ---
