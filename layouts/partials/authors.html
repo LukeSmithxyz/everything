@@ -6,6 +6,10 @@
 {{- $authordata := index hugo.Data.authors . -}}
 {{- $url := strings.ToLower ( replace . " " "-" ) -}}
 <span class="author"><a href="/authors/{{ $url }}">{{ . }}</a>
-	{{- if $includedate }} ({{- partial "date.html" $authordata }}){{ end -}}
+	{{- if $includedate -}}
+	{{- if $authordata.d }} ({{- partial "date.html" ( collections.Merge $authordata (dict "range" true ) ) -}})
+	{{- end -}}
+	{{- end -}}
+
 	{{- with $gen -}}'s{{ end -}}
 </span>{{- end }}

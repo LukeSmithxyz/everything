@@ -40,13 +40,6 @@
 	{{ with .Param "subtitle" }}<h2 class="subtitle">{{ . }}</h2>{{- end }}
 	{{ with .Param "e" }}<span class="eventdate">Taking place {{ partial "date.html" . }}</span>{{ end }}
 	{{ with .Param "a" }}<span class="authordate">Written {{ partial "date.html" . }}</span>{{ end }}
-	{{ with .Param "t" -}}
-	<span class="translation"> Translated
-	{{- with .l }} from {{ . }}{{ end -}}
-	{{- with .by }} by {{ . }}{{ end -}}
-	{{- with .d }} in {{ . }}{{ end -}}
-	.</span>
-	{{- end }}
 	{{- end }}
 </header>
 {{- if not .IsHome -}}
@@ -119,6 +112,13 @@
 </main>
 {{ block "footer" . -}}
 <footer>
+	{{ with .Param "t" -}}
+	<span class="translation"> Translated
+	{{- with .l }} from {{ . }}{{ end -}}
+	{{- with .by }} by {{ . }}{{ end -}}
+	{{- with .d }} in {{ . }}{{ end -}}
+	.</span>
+	{{- end }}
 	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
 {{ with .Params.regions }}
 <ul class="regionlist">

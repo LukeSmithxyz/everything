@@ -20,6 +20,12 @@ header .authordate {
 	color: gray ;
 }
 
+footer .translation {
+	font-style: italic ;
+	display: block ;
+	color: gray ;
+}
+
 header .translation {
 	font-size: small ;
 	display: block ;

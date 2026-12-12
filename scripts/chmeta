@@ -23,7 +23,7 @@ fi | while IFS=' ' read -r arg; do
 				tags="\"$(echo $value | sed "s|,|\",\"|g")\""
 				find "$arg" -type f -iname '*.md' -exec yq-go -i -f process ".$field += [$tags]" {} \;
 				;;
-			title|subtitle|worktitle|params.translator)
+			title|subtitle|worktitle|t.l|t.by)
 				find "$arg" -type f -iname '*.md' -exec yq-go -i -f process ".$field = \"$value\"" {} \;
 				;;
 			*)
@@ -38,7 +38,7 @@ fi | while IFS=' ' read -r arg; do
 				tags="\"$(echo $value | sed "s|,|\",\"|g")\""
 				yq-go -i -f process ".$field += [$tags]" "$arg"
 				;;
-			title|subtitle|worktitle|params.translator)
+			title|subtitle|worktitle|t.l|t.by)
 				yq-go -i -f process ".$field = \"$value\"" "$arg"
 				;;
 			*)

@@ -206,6 +206,7 @@
 
 
 "Horace":
+ fullname: "Quintus Horatius Flaccus"
  b: "-65"
  d: "-8"
 
@@ -509,7 +510,7 @@
   b: 1745
   d: 1829
 
-"Bartolomé de las Casas":
+"Bartolomé De Las Casas":
   b: 1484
   d: 1566
 
@@ -522,3 +523,31 @@
   fullname: "Gaius Suetonius Tranquillus"
   b: 69
   d: 122
+
+"A. H. Sayce":
+  b: 1845
+  d: 1933
+  fullname: "Archibald Henry Sayce"
+
+"Euclid":
+  d: 275
+  c: true
+
+"Henry David Thoreau":
+  b: 1817
+  d: 1862
+
+"John T. Naaké":
+  fullname: "John Theophilus Naaké"
+  b: 1837
+  d: 1906
+
+"Metropolitan Tryphon of Turkestan":
+  b: 1861
+  d: 1934
+
+"Lucian":
+  fullname: "Lucian of Samosata"
+  b: 125
+  d: 180
+  sc: true
