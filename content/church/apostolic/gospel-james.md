@@ -1,9 +1,8 @@
 ---
 title: "The Protoevangelium of James"
-authors:
-  - "Unknown"
 t:
   by: "Alexander Roberts and James Donaldson"
+  t.l: "Greek"
   d: 1903
 ---
 

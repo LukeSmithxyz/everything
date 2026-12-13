@@ -7,6 +7,9 @@ regions:
 e:
   b: 431
   d: 1201
+a:
+  range: yes
+  d: 1201
 ---
 
 

@@ -102,3 +102,11 @@ t:			# This is translation information and has the SAME date values `d`, optiona
 poem: true		# This is for versified poetry pages that would benefit from more narrow margins.
 
 ```
+
+# Good sites to pull content from
+
+- wikisource
+- https://attalus.org
+- https://www.attalus.org/armenian/
+- https://maryjones.us
+- https://celt.ucc.ie/

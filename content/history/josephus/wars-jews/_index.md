@@ -7,6 +7,9 @@ genres:
 regions:
   - rome
   - levant
+a:
+  d: 75
+  c: true
 t:
   by: "William Whiston"
   l: Greek

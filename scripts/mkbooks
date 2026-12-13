@@ -16,7 +16,8 @@ for x in $(seq 1 ${1:-?}) ; do
 	else
 		dest="$x/_index.md"
 	fi
-	sed "/^worktitle/d;/order:/d;s|^title:|worktitle:|
-	/params/a \  order: $x
+	sed "
+	/^title:/a order: $x
+	/^worktitle/d;/order:/d;s|^title:|worktitle:|
 	/worktitle/ a title: \"${2:-Book} $(romnum $x)\"" _index.md > "$dest"
 done

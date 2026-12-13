@@ -4,7 +4,7 @@ authors:
   - "Diodorus Siculus"
 a:
   b: -60
-  end: -30
+  d: -30
 t:
   d: 1933
   by: "Charles Henry Oldfather"

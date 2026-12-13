@@ -5,4 +5,8 @@ authors:
 t:
   by: "Robert Bedrosian"
   l: Armenian
+a:
+  range: true
+  d: 1320
+  c: true
 ---

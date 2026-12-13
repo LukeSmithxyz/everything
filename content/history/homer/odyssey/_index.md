@@ -13,4 +13,7 @@ t:
   by: "Alexander Pope"
   l: Greek
 shownums: 1
+a:
+  d: -650
+  c: true
 ---
