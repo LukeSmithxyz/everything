@@ -118,6 +118,7 @@
 	{{- with .by }} by {{ . }}{{ end -}}
 	{{- with .d }} in {{ . }}{{ end -}}
 	.</span>
+	{{- with .t }}<span class="translation">Originally entitled: <em>{{ . }}</em>.</span>{{ end }}
 	{{- end }}
 	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
 {{ with .Params.regions }}
