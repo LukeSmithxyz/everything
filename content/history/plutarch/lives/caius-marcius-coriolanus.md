@@ -1,13 +1,6 @@
 ---
 title: "Caius Marcius Coriolanus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 16
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

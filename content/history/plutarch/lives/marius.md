@@ -1,16 +1,9 @@
 ---
 title: "Caius Marius"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 31
 e:
   b: -155
   d: -86
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

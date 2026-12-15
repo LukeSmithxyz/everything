@@ -1,22 +1,9 @@
 ---
 title: "Saga of Olaf Kyrre"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 10
-a:
-  d: 1230
 e:
   b: 1069
   d: 1093
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 # Olaf's Personal Appearance.
 

@@ -1,16 +1,9 @@
 ---
 title: "Solon"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 7
 e:
   b: -638
   d: -539
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

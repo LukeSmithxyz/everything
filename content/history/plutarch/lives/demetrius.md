@@ -1,16 +1,9 @@
 ---
 title: "Demetrius"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 59
 e:
   b: -337
   d: -283
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

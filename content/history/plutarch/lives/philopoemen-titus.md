@@ -1,13 +1,6 @@
 ---
 title: "Philopœmen and Titus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 29
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

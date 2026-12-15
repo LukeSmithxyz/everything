@@ -1,12 +1,6 @@
 ---
-authors:
-  - "St. Cyprian of Carthage"
 title: "Preface"
-worktitle: "Exhortation to Martyrdom"
 order: 0
-t:
-  d: 1885
-  by: "Robert Ernest Wallis"
 ---
 
 Treatise XI.[^1]

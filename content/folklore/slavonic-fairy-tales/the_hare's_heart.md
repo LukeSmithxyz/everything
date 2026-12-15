@@ -1,10 +1,7 @@
 ---
 title: "The Hare's Heart"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -97,5 +94,3 @@ They wept bitter tears over his cruel fate, and, as a punishment, burnt the
 wicked witch over his grave.
 
  
-
-

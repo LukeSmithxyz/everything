@@ -1,18 +1,4 @@
 ---
-worktitle: "The Consolation of Philosophy"
 title: "Book II: The Vanity of Fortune's Gifts"
-authors:
-  - "St. Boethius"
-genres:
-  - philosophy
-  - poetry
-  - tales
 order: 2
-a:
-  b: 524
-  end: 525
-t:
-  d: 1897
-  by: "H. R. James"
-  l: Latin
 ---

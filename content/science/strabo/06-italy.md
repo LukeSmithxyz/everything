@@ -1,17 +1,9 @@
 ---
-worktitle: "Geography"
 title: "Italy (Continued)"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - rome
   - armenia
 order: 6
-t:
-  by: "H. C. Hamilton"
-  l: Greek
 ---
 
 # SUMMARY.

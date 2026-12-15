@@ -1,13 +1,6 @@
 ---
 title: "Lysander and Sulla"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 34
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

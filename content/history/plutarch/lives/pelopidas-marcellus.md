@@ -1,13 +1,6 @@
 ---
 title: "Pelopidas with Marcellus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 23
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

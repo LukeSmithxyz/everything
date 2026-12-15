@@ -1,14 +1,16 @@
 ---
 title: "Heimstringla (Nordic Kings' Sagas)"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-a:
-  d: 1230
 shownums: 1
-t:
-  l: Norse
+cascade:
+  worktitle: "Heimstringla (Nordic Kings' Sagas)"
+  genres:
+    - history
+  regions:
+    - scandinavia
+  authors:
+    - "Snorri Sturluson"
+  t:
+    l: Norse
+  a:
+    d: 1230
 ---

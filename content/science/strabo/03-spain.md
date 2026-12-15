@@ -1,16 +1,8 @@
 ---
-worktitle: "Geography"
 title: "Spain"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - iberia
 order: 3
-t:
-  by: "H. C. Hamilton"
-  l: Greek
 ---
 
 # CHAPTER I.

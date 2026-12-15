@@ -1,22 +1,9 @@
 ---
 title: "Magnus the Good's Saga"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 8
-a:
-  d: 1230
 e:
   b: 1035
   d: 1043
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 # Magnus Olafson's Journey from the West.
 

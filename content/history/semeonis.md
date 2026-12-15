@@ -8,6 +8,12 @@ t:
   by: "Mario Esposito"
   d: 1960
   l: Latin
+regions:
+  - rome
+  - levant
+  - egypt
+genres:
+  - history
 ---
 
 Having declined the highest honour, and having completely eliminated all the

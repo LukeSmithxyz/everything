@@ -1,17 +1,9 @@
 ---
 title: "India and Persia"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - armenia
   - india
 order: 15
-t:
-  by: "W. Fanconer"
-  l: Greek
 ---
 
 # SUMMARY.

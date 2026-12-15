@@ -1,12 +1,6 @@
 ---
-authors:
-  - "St. Cyprian of Carthage"
-worktitle: "Three Books of Testimonies Against the Jews"
 title: "Headers of Book III"
 order: 0
-t:
-  d: 1885
-  by: "Robert Ernest Wallis"
 ---
 
 Heads.[^1]

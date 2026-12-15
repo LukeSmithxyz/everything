@@ -1,16 +1,9 @@
 ---
 title: "Timoleon"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 18
 e:
   b: -411
   d: -337
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

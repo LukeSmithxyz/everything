@@ -1,10 +1,7 @@
 ---
 title: "Men-Wolves"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -149,5 +146,3 @@ was too late. Whilst they were lamenting his unhappy end, the faithless woman,
 his wife, died of the wounds she had received.
 
  
-
-

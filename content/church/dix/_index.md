@@ -1,11 +1,11 @@
 ---
 title: "The Shape of the Liturgy"
-authors:
-  - "Gregory Dix"
 shownums: 1
-genres:
-  - history
-  - poetry
-a:
-  d: 1946
+cascade:
+  worktitle: "The Shape of the Liturgy"
+  authors:
+    - "Gregory Dix"
+  t: null
+  a:
+    d: 1946
 ---

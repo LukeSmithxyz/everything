@@ -1,13 +1,6 @@
 ---
 title: "Romulus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 2
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

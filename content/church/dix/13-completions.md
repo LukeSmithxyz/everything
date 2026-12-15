@@ -1,16 +1,6 @@
 ---
 title: "The Completion of the Shape of the Liturgy"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
-regions:
-  - egypt
 order: 13
-a:
-  d: 1945
 ---
 
 

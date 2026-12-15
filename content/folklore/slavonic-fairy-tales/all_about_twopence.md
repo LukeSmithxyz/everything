@@ -1,10 +1,7 @@
 ---
 title: "All about Twopence"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -165,7 +162,7 @@ At last there was found one robber who said that he would go back. Having
 returned, he approached carefully to a window in the church in order to see
 what was taking place inside it. In the church, meantime, the confederates
 divided all the robbers' money, clothes, and arms among themselves, but, in the
-end, could not agree about the twopence, and almost came to blows. All that 
+end, could not agree about the twopence, and almost came to blows. All that
 the robber could hear behind the window was,—
 
 "Where is my twopence? Give me my twopence."
@@ -185,5 +182,3 @@ risen such an enormous number of dead people that, when they had divided the
 money among themselves, there was scarcely left twopence for each of them. In
 fact, that was even wanting for one of them, so they pulled off my cap and gave
 it to him instead of the twopence!"
-
-

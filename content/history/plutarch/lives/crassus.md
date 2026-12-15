@@ -1,18 +1,9 @@
 ---
 title: "Crassus"
-authors:
-  - "Plutarch"
-genres:
-  - history
-regions:
-  - armenia
 order: 39
 e:
   b: -115
   d: -53
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

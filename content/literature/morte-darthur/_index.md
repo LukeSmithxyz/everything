@@ -1,7 +1,11 @@
 ---
 title: "Le Morte d'Arthur"
-authors:
-  - "Thomas Malory"
-regions:
-  - britain
+cascade:
+  worktitle: "Le Morte d'Arthur"
+  genres:
+    - tales
+  regions:
+    - britain
+  authors:
+    - "Thomas Malory"
 ---

@@ -1,16 +1,6 @@
 ---
 title: "The Martyrs of Palestine"
-authors:
-  - "Eusebius of Caesarea"
-worktitle: Church History
-genres:
-  - history
-regions:
-  - rome
 order: 8.5
-t:
-  by: "Arthur Cushman McGiffert"
-  l: Greek
 ---
 
 The Following also we found in a Certain Copy in the Eighth Book.

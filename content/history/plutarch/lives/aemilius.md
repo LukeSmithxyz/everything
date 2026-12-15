@@ -1,16 +1,9 @@
 ---
 title: "Aemilius"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 19
 e:
   b: -229
   d: -160
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

@@ -1,10 +1,7 @@
 ---
 title: "Lidushka and the Water Demon's Wife"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 
@@ -92,7 +89,7 @@ rose up and disappeared. Lidushka lifted another jar, and, oh, wonderful! there
 flew from it another beautiful white dove, which joyfully fluttered its wings,
 and also disappeared. Then Lidushka lifted a third jar, and a third white dove
 flew out of it, fluttered its wings with joy, rose up in the air and vanished
-from her sight. She wondered greatly why these little doves were here 
+from her sight. She wondered greatly why these little doves were here
 confined: for Heaven has given an immortal soul to man, that he may live for
 ever; and wings to the birds, that they may fly freely over the earth.
 

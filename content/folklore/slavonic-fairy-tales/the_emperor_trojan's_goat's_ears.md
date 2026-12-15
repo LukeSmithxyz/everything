@@ -1,10 +1,7 @@
 ---
 title: "The Emperor Trojan's Goat's Ears"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -99,5 +96,3 @@ pipe was ready, and one of them blew into it, out poured the words:
 Then the emperor was convinced that nothing on this earth could be hidden,
 spared the barber apprentice's life, and henceforth allowed any barber, without
 exception, to come and shave him.
-
-

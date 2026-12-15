@@ -1,16 +1,9 @@
 ---
 title: "Galba"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 67
 e:
   b: -5
   d: 69
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

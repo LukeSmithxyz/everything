@@ -1,13 +1,6 @@
 ---
 title: "Paulus Aemilius and Timoleon"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 20
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

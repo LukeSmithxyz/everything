@@ -1,16 +1,9 @@
 ---
 title: "Agis"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 51
 e:
   b: -264
   d: -241
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

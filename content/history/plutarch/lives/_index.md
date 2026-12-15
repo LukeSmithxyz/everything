@@ -1,9 +1,13 @@
 ---
 title: "Parallel Lives"
-authors:
-  - "Plutarch"
-genres:
-  - history
-t:
-  l: Greek
+cascade:
+  worktitle: "Parallel Lives"
+  genres:
+    - history
+  regions: null
+  authors:
+    - "Plutarch"
+  t:
+    l: Greek
+  a: null
 ---

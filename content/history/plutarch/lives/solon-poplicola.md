@@ -1,13 +1,6 @@
 ---
 title: "Solon and Poplicola"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 9
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

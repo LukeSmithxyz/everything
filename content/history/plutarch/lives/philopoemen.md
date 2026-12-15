@@ -1,16 +1,9 @@
 ---
 title: "Philopœmen"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 27
 e:
   b: -253
   d: -183
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

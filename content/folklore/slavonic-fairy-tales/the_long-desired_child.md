@@ -1,10 +1,7 @@
 ---
 title: "The Long-desired Child"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 

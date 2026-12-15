@@ -1,12 +1,14 @@
 ---
 title: "Fables"
-authors:
-  - "Mkhitar Gosh"
-regions:
-  - armenia
-genres:
-  - tales
-t:
-  by: "Robert Bedrosian"
-  l: Armenian
+cascade:
+  worktitle: "Fables"
+  genres:
+    - tales
+  authors:
+    - "Mkhitar Gosh"
+  t:
+    by: "Robert Bedrosian"
+    l: Armenian
+  regions:
+    - armenia
 ---

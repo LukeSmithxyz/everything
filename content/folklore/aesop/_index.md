@@ -1,11 +1,13 @@
 ---
 title: "Aesop's Fables"
-authors:
-  - "Aesop"
 genres:
   - tales
-t:
-  l: Greek
-  by: George Fyler Townsend
-  d: 1867
+cascade:
+  worktitle: "Aesop's Fables"
+  authors:
+    - "Aesop"
+  t:
+    l: Greek
+    by: George Fyler Townsend
+    d: 1867
 ---

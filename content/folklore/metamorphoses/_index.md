@@ -1,13 +1,16 @@
 ---
 title: "Metamorphoses"
-authors:
-  - "Ovid"
-genres:
-  - poetry
-a:
-  d: 8
-t:
-  d: 1727
-  by: "Samuel Garth, John Dryden, Alexander Pope, Joseph Addison, William Congreve, etc."
-  l: Latin
+cascade:
+  worktitle: "Metamorphoses"
+  genres:
+    - poetry
+  regions: null
+  authors:
+    - "Ovid"
+  t:
+    d: 1727
+    by: "Samuel Garth, John Dryden, Alexander Pope, Joseph Addison, William Congreve, etc."
+    l: Latin
+  a:
+    d: 8
 ---

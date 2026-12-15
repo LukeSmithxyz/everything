@@ -1,18 +1,9 @@
 ---
 title: "Pompeius"
-authors:
-  - "Plutarch"
-genres:
-  - history
-regions:
-  - armenia
 order: 45
 e:
   b: -106
   d: -48
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

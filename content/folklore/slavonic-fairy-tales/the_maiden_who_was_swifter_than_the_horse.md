@@ -1,10 +1,7 @@
 ---
 title: "The Maiden who was Swifter than the Horse"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -64,5 +61,3 @@ he seized her, and drew her on to the saddle behind, and swimming back on dry
 land, turned his horse through the mountain-pass towards home. But when he
 reached the highest point, and turned round to look at her, lo! the maiden had
 vanished!
-
-

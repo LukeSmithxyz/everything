@@ -1,12 +1,16 @@
 ---
 title: "Ecclesiastical History"
-authors:
-  - "Sozomen"
-genres:
-  - history
 e:
   b: 312
   d: 425
-t:
-  l: Greek
+cascade:
+  worktitle: "Ecclesiastical History"
+  genres:
+    - history
+  regions: null
+  authors:
+    - "Sozomen"
+  t:
+    l: Greek
+  a: null
 ---

@@ -1,14 +1,6 @@
 ---
 title: "The Meaning of the Eucharist"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 9
-a:
-  d: 1945
 ---
 
 

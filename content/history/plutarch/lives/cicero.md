@@ -1,16 +1,9 @@
 ---
 title: "Cicero"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 57
 e:
   b: -106
   d: -43
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

@@ -1,12 +1,14 @@
 ---
 title: "The Story of the Irish"
-authors:
-  - "Seumas MacManus"
-genres:
-  - history
-regions:
-  - britain
-a:
-  d: 1921
-shownums: 1
+shownums: true
+cascade:
+  worktitle: "The Story of the Irish"
+  genres:
+    - history
+  regions:
+    - britain
+  authors:
+    - "Seumas MacManus"
+  a:
+    d: 1921
 ---

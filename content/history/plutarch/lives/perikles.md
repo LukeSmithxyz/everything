@@ -1,16 +1,9 @@
 ---
 title: "Perikles"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 12
 e:
   b: -490
   d: -429
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

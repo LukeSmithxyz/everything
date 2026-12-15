@@ -1,22 +1,9 @@
 ---
 title: "Saga of Sigurd, Inge, and Eystein, the Sons of Harald"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 14
-a:
-  d: 1230
 e:
   b: 1136
   d: 1161
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 # History of Kings Sigurd and Inge.
 

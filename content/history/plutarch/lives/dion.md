@@ -1,16 +1,9 @@
 ---
 title: "Dion"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 62
 e:
   b: -408
   d: -353
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

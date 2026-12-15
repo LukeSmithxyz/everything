@@ -1,13 +1,6 @@
 ---
 title: "Aristeides and Cato"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 26
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

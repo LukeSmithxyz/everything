@@ -1,16 +1,9 @@
 ---
 title: "Pyrrhus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 30
 e:
   b: -365
   d: -272
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

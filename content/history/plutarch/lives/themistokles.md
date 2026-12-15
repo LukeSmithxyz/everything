@@ -1,16 +1,9 @@
 ---
 title: "Themistokles"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 10
 e:
   b: -527
   d: -460
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

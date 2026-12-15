@@ -1,14 +1,6 @@
 ---
 title: "The Classical Shape of the Liturgy II: The Eucharist"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 5
-a:
-  d: 1945
 ---
 
 

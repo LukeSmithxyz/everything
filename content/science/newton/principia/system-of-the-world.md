@@ -1,17 +1,6 @@
 ---
-authors:
-  - "Isaac Newton"
-worktitle: "The Mathematical Principles of Natural Philosophy"
 title: "The System of the World"
-genres:
-  - science
 order: 4
-a:
-  d: 1687
-t:
-  d: 1729
-  by: "Andrew Motte"
-  l: Latin
 ---
 
 

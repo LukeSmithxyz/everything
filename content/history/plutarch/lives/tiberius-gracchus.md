@@ -1,16 +1,9 @@
 ---
 title: "Tiberius Gracchus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 53
 e:
   b: -163
   d: -133
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

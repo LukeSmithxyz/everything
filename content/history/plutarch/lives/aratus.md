@@ -1,16 +1,9 @@
 ---
 title: "Aratus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 66
 e:
   b: -271
   d: -213
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

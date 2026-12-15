@@ -1,16 +1,9 @@
 ---
 title: "Brutus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 63
 e:
   b: -85
   d: -42
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

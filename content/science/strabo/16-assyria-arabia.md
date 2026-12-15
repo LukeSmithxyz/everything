@@ -1,17 +1,10 @@
 ---
 title: "Assyria, Mesopotamia and Arabia"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
-  - armenia
+  - levant
+  - mesopotamia
   - egypt
 order: 16
-t:
-  by: "W. Fanconer"
-  l: Greek
 ---
 
 # SUMMARY

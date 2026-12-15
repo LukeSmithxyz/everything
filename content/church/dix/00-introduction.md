@@ -1,14 +1,6 @@
 ---
 title: "Introduction: The Purpose of This Essay"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 0
-a:
-  d: 1945
 ---
 
 The origin of this essay was a paper read at their request before the

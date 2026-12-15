@@ -1,13 +1,6 @@
 ---
 title: "Demetrius and antonius"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 61
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

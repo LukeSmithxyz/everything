@@ -1,17 +1,19 @@
 ---
 title: "The Aeneid"
-authors:
-  - "Virgil"
-genres:
-  - history
-  - poetry
-regions:
-  - rome
-a:
-  b: -29
-  end: -19
-t:
-  d: 1703
-  by: "John Dryden"
-  l: Latin
+cascade:
+  worktitle: "The Aeneid"
+  genres:
+    - history
+    - poetry
+  regions:
+    - rome
+  authors:
+    - "Virgil"
+  t:
+    d: 1703
+    by: "John Dryden"
+    l: Latin
+  a:
+    b: -29
+    d: -19
 ---

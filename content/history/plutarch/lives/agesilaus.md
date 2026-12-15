@@ -1,16 +1,9 @@
 ---
 title: "Agesilaus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 44
 e:
   b: -485
   d: -401
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

@@ -1,16 +1,9 @@
 ---
 title: "Eumenes"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 42
 e:
   b: -362
   d: -316
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

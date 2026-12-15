@@ -1,13 +1,15 @@
 ---
 title: "History of the Wars"
-authors:
-  - "Procopius"
-genres:
-  - history
-regions:
-  - rome
-a:
-  d: 545
-t:
-  l: Greek
+cascade:
+  worktitle: "History of the Wars"
+  genres:
+    - history
+  regions:
+    - rome
+  authors:
+    - "Procopius"
+  t:
+    l: Greek
+  a:
+    d: 545
 ---

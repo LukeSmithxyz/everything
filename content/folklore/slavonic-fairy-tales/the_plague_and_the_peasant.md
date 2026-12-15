@@ -1,10 +1,7 @@
 ---
 title: "The Plague and the Peasant"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -61,5 +58,3 @@ village and all those who were dear to him, but also that part of his native
 land into which the Plague had not been carried.
 
  
-
-

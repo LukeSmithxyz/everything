@@ -1,13 +1,6 @@
 ---
 title: "Agesilaus and Pompeius"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 46
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

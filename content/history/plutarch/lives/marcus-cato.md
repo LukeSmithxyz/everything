@@ -1,16 +1,9 @@
 ---
 title: "Marcus Cato"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 25
 e:
   b: -234
   d: -149
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

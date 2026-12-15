@@ -1,13 +1,6 @@
 ---
 title: "Tiberius and Caius Gracchus with Agis and Kleomenes"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 55
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

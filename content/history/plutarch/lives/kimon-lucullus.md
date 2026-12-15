@@ -1,13 +1,6 @@
 ---
 title: "Kimon and Lucullus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 37
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

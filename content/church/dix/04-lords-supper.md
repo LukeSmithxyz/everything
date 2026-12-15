@@ -1,14 +1,6 @@
 ---
 title: "Eucharist and Lord's Supper"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 4
-a:
-  d: 1945
 ---
 
 

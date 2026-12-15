@@ -1,14 +1,6 @@
 ---
 title: "Throughout All Ages, World Without End"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 17
-a:
-  d: 1945
 ---
 
 There are hopeful symptoms at the present time of a renewal of interest

@@ -1,10 +1,7 @@
 ---
 title: "The Demon's Dance"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -43,5 +40,3 @@ They all lamented his miserable fate, and his godfather said,—
 he would have lived to be an old man, and have saved his soul."
 
  
-
-

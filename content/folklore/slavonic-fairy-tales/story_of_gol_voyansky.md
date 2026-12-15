@@ -1,10 +1,7 @@
 ---
 title: "Story of Gol Voyansky"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Russian
 ---
  
 
@@ -24,7 +21,7 @@ end of common soldiers."
 The moujik was called Gol (the naked, or needy). Gol began to think himself a
 great man; he unharnessed his mare, scrambled on to her back, and rode on till
 he came to a high road. There he dismounted, cut down a tree, and set it up as
-a sign-post with the following inscription: "Here passed Gol Voyansky.[^2] He 
+a sign-post with the following inscription: "Here passed Gol Voyansky.[^2] He
 encountered the infidels, and at one blow killed thirty-three knights and a
 countless multitude of common soldiers. Should any knight pass this way, let
 him read this inscription, and follow Gol Voyansky." He then remounted his mare

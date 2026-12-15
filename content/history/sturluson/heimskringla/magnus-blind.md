@@ -1,22 +1,9 @@
 ---
 title: "Saga of Magnus the Blind and of Harald Gille"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 13
-a:
-  d: 1230
 e:
   b: 1130
   d: 1136
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 # Magnus and Harald Proclaimed Kings.
 

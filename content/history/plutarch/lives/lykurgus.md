@@ -1,13 +1,6 @@
 ---
 title: "Lykurgus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 4
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

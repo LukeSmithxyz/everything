@@ -1,13 +1,6 @@
 ---
 title: "Alkibiades and Coriolanus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 17
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

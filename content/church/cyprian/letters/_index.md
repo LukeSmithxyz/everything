@@ -1,8 +1,10 @@
 ---
-authors:
-  - "St. Cyprian of Carthage"
 title: "Epistles"
-t:
-  d: 1885
-  by: "Robert Ernest Wallis"
+cascade:
+  worktitle: "Epistles"
+  authors:
+    - "St. Cyprian of Carthage"
+  t:
+    d: 1885
+    by: "Robert Ernest Wallis"
 ---

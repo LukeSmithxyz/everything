@@ -1,12 +1,15 @@
 ---
 title: "Nicomachean Ethics"
-authors:
-  - "Aristotle"
-genres:
-  - philosophy
-regions:
-  - greece
-t:
-  by: "W. D. Ross"
-  l: Greek
+cascade:
+  worktitle: "Nicomachean Ethics"
+  genres:
+    - philosophy
+  regions:
+    - greece
+  authors:
+    - "Aristotle"
+  t:
+    by: "W. D. Ross"
+    l: Greek
+  a: null
 ---

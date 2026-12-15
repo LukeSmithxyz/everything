@@ -110,3 +110,5 @@ poem: true		# This is for versified poetry pages that would benefit from more na
 - https://www.attalus.org/armenian/
 - https://maryjones.us
 - https://celt.ucc.ie/
+- https://www.voskrese.info/spl/paleoindex.html
+- https://archive.sacred-texts.com/

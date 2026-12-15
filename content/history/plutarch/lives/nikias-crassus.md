@@ -1,13 +1,6 @@
 ---
 title: "Nikias and Crassus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 40
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

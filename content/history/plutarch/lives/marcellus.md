@@ -1,16 +1,9 @@
 ---
 title: "Marcellus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 22
 e:
   b: -268
   d: -208
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

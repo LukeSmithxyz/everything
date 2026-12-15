@@ -1,10 +1,7 @@
 ---
 title: "The Wonderful Bird"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -100,5 +97,3 @@ shadow.
 Soon afterwards the king recovered from the swoon. When he heard what had
 happened, he repented of his sins until his life's end, and gave alms to the
 poor.
-
-

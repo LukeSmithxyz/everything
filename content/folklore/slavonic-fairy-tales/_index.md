@@ -1,10 +1,14 @@
 ---
 title: "Slavonic Fairy Tales"
-authors:
-  - "John T. Naaké"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+cascade:
+  t:
+    by: "John T. Naaké"
+    d: 1874
+  worktitle: "Slavonic Fairy Tales"
+  genres:
+    - tales
+  regions:
+    - eastern-europe
+  authors:
+    - "John T. Naaké"
 ---

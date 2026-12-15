@@ -1,10 +1,7 @@
 ---
 title: "Right and Wrong"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -110,4 +107,3 @@ And when, as they looked about them, they came under the fir-tree, and
 discovered the man who had come there to seek his fortune, and who had always
 said that Wrong was better than Right, they seized him, and tore him into four
 pieces. And this is how Wrong came to the help of the unjust.
-

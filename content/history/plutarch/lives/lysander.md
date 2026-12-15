@@ -1,16 +1,9 @@
 ---
 title: "Lysander"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 32
 e:
   b: -445
   d: -395
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

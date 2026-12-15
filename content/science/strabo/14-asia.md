@@ -1,16 +1,9 @@
 ---
 title: "Asia (Further continued)"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
+  - asia-minor
   - armenia
 order: 14
-t:
-  by: "W. Fanconer"
-  l: Greek
 ---
 
 # SUMMARY.

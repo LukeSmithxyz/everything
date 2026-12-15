@@ -1,14 +1,8 @@
 ---
 title: "Greece (Continued)"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 order: 9
-t:
-  by: "W. Fanconer"
-  l: Greek
+regions:
+  - greece
 ---
 
 # BOOK IX.[^CAS. 390]

@@ -1,14 +1,6 @@
 ---
 title: "The Liturgy and Eucharistic Action"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 1
-a:
-  d: 1945
 ---
 
 ## The Liturgy and its Shape

@@ -1,16 +1,9 @@
 ---
 title: "Aristeides"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 24
 e:
   b: -530
   d: -468
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

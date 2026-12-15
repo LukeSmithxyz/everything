@@ -1,21 +1,9 @@
 ---
 title: "Saga of King Harald Grafeld and of Earl Hakon Son of Sigurd"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
 order: 5
-a:
-  d: 1230
 e:
   b: 961
   d: 970
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 
 

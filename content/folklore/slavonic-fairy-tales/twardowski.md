@@ -1,10 +1,7 @@
 ---
 title: "Twardowski"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -108,7 +105,7 @@ mountain side, just beneath him, heard the hymn, and looked up, wondering, into
 the sky to learn whence came those sacred words; for his voice, instead of
 ascending and being lost in the air, descended to the earth, that human souls
 might hear it. Twardowski sang the hymn to the end, and found to his
-astonishment that his upward flight was arrested, and that he remained 
+astonishment that his upward flight was arrested, and that he remained
 suspended in the air in the same spot. His companion had disappeared. Then he
 heard a voice from a dark cloud which said,—
 
@@ -120,5 +117,3 @@ point out on bright nights a dark spot in the sky as the body of Twardowski,
 awaiting the day of judgment.
 
  
-
-

@@ -1,20 +1,23 @@
 ---
 title: "Res Gestae"
-authors:
-  - "Ammianus Marcellinus"
-genres:
-  - history
-regions:
-  - rome
-  - persia
-  - armenia
 e:
   b: 353
   d: 378
-t:
-  d: 1911
-  by: "C. D. Yonge"
-  l: Latin
+cascade:
+  worktitle: "Res Gestae"
+  genres:
+    - history
+  regions:
+    - rome
+    - persia
+    - armenia
+  authors:
+    - "Ammianus Marcellinus"
+  t:
+    d: 1911
+    by: "C. D. Yonge"
+    l: Latin
+  a: null
 ---
 
 

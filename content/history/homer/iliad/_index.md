@@ -1,19 +1,21 @@
 ---
 title: "The Iliad"
-authors:
-  - "Homer"
-genres:
-  - history
-  - poetry
-regions:
-  - greece
-  - asia-minor
-t:
-  d: 1720
-  by: "Alexander Pope"
-  l: Greek
 shownums: 1
-a:
-  d: -650
-  c: true
+cascade:
+  worktitle: "The Iliad"
+  genres:
+    - history
+    - poetry
+  regions:
+    - greece
+    - asia-minor
+  authors:
+    - "Homer"
+  t:
+    d: 1720
+    by: "Alexander Pope"
+    l: Greek
+  a:
+    d: -650
+    c: true
 ---

@@ -1,9 +1,14 @@
 ---
 title: "Ancient Egypt"
-regions:
-  - egypt
-authors:
-  - "George Rawlinson"
-a:
-  d: 1886
+cascade:
+  worktitle: "Ancient Egypt"
+  genres:
+    - history
+  regions:
+    - egypt
+  authors:
+    - "George Rawlinson"
+  t: null
+  a:
+    d: 1886
 ---

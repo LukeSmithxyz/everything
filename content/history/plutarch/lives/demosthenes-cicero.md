@@ -1,13 +1,6 @@
 ---
 title: "Demosthenes and Cicero"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 58
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

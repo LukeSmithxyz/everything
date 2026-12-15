@@ -1,16 +1,9 @@
 ---
 title: "Kimon"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 35
 e:
   b: -507
   d: -449
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

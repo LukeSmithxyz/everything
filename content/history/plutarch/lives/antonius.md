@@ -1,19 +1,9 @@
 ---
 title: "Antonius"
-authors:
-  - "Plutarch"
-genres:
-  - history
-regions:
-  - armenia
-  - egypt
 order: 60
 e:
   b: -83
   d: -30
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

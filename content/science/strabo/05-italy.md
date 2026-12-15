@@ -1,16 +1,8 @@
 ---
-worktitle: "Geography"
 title: "Italy"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - rome
 order: 5
-t:
-  by: "H. C. Hamilton"
-  l: Greek
 ---
 
 # BOOK V. ITALY.

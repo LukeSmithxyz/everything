@@ -1,22 +1,9 @@
 ---
 title: "Harald Harfager's Saga"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 3
-a:
-  d: 1230
 e:
   b: 900
   d: 932
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 
 

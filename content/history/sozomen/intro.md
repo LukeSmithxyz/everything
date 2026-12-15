@@ -1,13 +1,6 @@
 ---
 title: "Address and Proposal"
-worktitle: "Ecclesiastical History"
-authors:
-  - "Sozomen"
-genres:
-  - history
 order: 0
-t:
-  l: Greek
 ---
 
 Address to the Emperor Theodosius by Salaminius Hermias Sozomen, and Proposal for an Ecclesiastical History

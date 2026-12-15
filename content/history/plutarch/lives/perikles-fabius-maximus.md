@@ -1,13 +1,6 @@
 ---
 title: "Perikles and Fabius Maximus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 14
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

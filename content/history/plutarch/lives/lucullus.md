@@ -1,18 +1,9 @@
 ---
 title: "Lucullus"
-authors:
-  - "Plutarch"
-genres:
-  - history
-regions:
-  - armenia
 order: 36
 e:
   b: -110
   d: -56
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

@@ -1,14 +1,6 @@
 ---
 title: "The Sanctification of Time"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 11
-a:
-  d: 1945
 ---
 
 

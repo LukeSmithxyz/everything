@@ -1,11 +1,13 @@
 ---
 title: "Concerning Virgins"
-authors:
-  - "St. Ambrose of Milan"
-a:
-  d: 377
-t:
-  d: 1885
-  by: "Alexander Roberts and James Donaldson"
-  l: Latin
+cascade:
+  worktitle: "Concerning Virgins"
+  authors:
+    - "St. Ambrose of Milan"
+  t:
+    d: 1885
+    by: "Alexander Roberts and James Donaldson"
+    l: Latin
+  a:
+    d: 377
 ---

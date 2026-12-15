@@ -1,10 +1,7 @@
 ---
 title: "The Wicked Wood-Fays"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 

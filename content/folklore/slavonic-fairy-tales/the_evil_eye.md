@@ -1,10 +1,7 @@
 ---
 title: "The Evil Eye"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 

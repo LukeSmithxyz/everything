@@ -1,22 +1,9 @@
 ---
 title: "Saga of Sigurd the Crusader and His Brothers Eystein and Olaf"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 12
-a:
-  d: 1230
 e:
   b: 1103
   d: 1130
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 # Beginning of the Reign of King Magnus's Sons.
 

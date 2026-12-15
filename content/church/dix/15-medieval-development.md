@@ -1,14 +1,6 @@
 ---
 title: "The Medieval Development"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 15
-a:
-  d: 1945
 ---
 
 

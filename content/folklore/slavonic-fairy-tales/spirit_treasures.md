@@ -1,10 +1,7 @@
 ---
 title: "Spirit Treasures"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Russian
 ---
  
 

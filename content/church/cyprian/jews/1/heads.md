@@ -1,12 +1,6 @@
 ---
-authors:
-  - "St. Cyprian of Carthage"
-worktitle: "Three Books of Testimonies Against the Jews"
 title: "Headers of Book I"
 order: 0
-t:
-  d: 1885
-  by: "Robert Ernest Wallis"
 ---
 
 ¶ 1. That the Jews have fallen under the heavy wrath of God, because they have

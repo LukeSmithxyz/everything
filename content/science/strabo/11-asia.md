@@ -1,17 +1,9 @@
 ---
 title: "Asia"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - armenia
   - india
 order: 11
-t:
-  by: "W. Fanconer"
-  l: Greek
 ---
 
 # SUMMARY.

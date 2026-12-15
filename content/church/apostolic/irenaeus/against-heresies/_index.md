@@ -1,9 +1,12 @@
 ---
 title: "Against Hersies"
-authors:
-  - "St. Irenaeus of Lyons"
-a:
-  d: 180
-t:
-  by: "Alexander Roberts and William Rambaut"
+cascade:
+  worktitle: "Against Hersies"
+  authors:
+    - "St. Irenaeus of Lyons"
+  t:
+    by: "Alexander Roberts and William Rambaut"
+  a:
+    d: 180
+    c: true
 ---

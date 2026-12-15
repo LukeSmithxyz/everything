@@ -1,10 +1,7 @@
 ---
 title: "The Wise Judgment"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 
@@ -212,7 +209,7 @@ looking-glass?"
 "But stay, sir; whoever looks into this glass will see whatever he desires."
 
 "Here are the two thousand gold pieces," cried the prince, and he handed his
-well-filled purse to the old man. The latter took the money and gave him the 
+well-filled purse to the old man. The latter took the money and gave him the
 looking-glass. The prince looked into the glass, and silently wished to see the
 inn where he was to meet his brothers. At once he saw his elder brother sitting
 in the inn, and, judging from his countenance, in a happy mood. The prince
@@ -357,5 +354,3 @@ The two elder princes were fain to be satisfied with the decision, and Libena
 was happy with the youngest prince for her husband.
 
  
-
-

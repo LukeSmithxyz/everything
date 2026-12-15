@@ -1,10 +1,12 @@
 ---
 title: "Summa Theologiae"
-authors:
-  - "Thomas Aquinas"
-a:
-  d: 1274
-t:
-  by: "Fathers of the English Dominican Province"
-  l: Latin
+cascade:
+  worktitle: "Summa Theologiae"
+  authors:
+    - "Thomas Aquinas"
+  t:
+    by: "Fathers of the English Dominican Province"
+    l: Latin
+  a:
+    d: 1274
 ---

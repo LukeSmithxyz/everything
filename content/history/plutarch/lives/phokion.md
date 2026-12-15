@@ -1,16 +1,9 @@
 ---
 title: "Phokion"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 49
 e:
   b: -402
   d: -317
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 I. The orator Demades, who became one of the chief men in Athens by

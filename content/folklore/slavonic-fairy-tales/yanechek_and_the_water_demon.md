@@ -1,10 +1,7 @@
 ---
 title: "Yanechek and the Water Demon"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 
@@ -209,7 +206,7 @@ the bushes on the bank of the pool—and she waited there more than three times
 seven days—the Water Demon came out of the water in a green dress-coat. The
 heart of the shepherdess began to beat more quickly and her hands to shake as
 the Water Demon made the first step on the dry land, where his power ceases.
-She came out softly from among the bushes, and like a mere shadow walked in 
+She came out softly from among the bushes, and like a mere shadow walked in
 the footsteps of the evil Water Demon. As she followed in his track she made a
 running knot in the rope of nine times plaited bast, and cast it round the leg
 of the Water Demon just as he was about to leap over a field ditch. Having

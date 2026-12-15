@@ -1,16 +1,9 @@
 ---
 title: "Asia (Continued)"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
+  - asia-minor
   - armenia
 order: 13
-t:
-  by: "W. Fanconer"
-  l: Greek
 ---
 
 # BOOK XIII. ASIA.

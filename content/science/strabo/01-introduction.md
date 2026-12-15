@@ -1,17 +1,9 @@
 ---
-worktitle: "Geography"
 title: "Introduction"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - armenia
   - egypt
 order: 1
-t:
-  by: "H. C. Hamilton"
-  l: Greek
 ---
 
 # SUMMARY.

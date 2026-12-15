@@ -1,0 +1,22 @@
+baseURL: https://books.lukesmith.xyz/
+locale: en-us
+title: Luke's Books
+pluralizelisttitles: "false"
+security:
+  allowContent:
+    - .*
+taxonomies:
+  author: authors
+  region: regions
+  genre: genres
+markup:
+  goldmark:
+    parser:
+      attribute:
+        block: true
+    renderer:
+      unsafe: true
+  tableOfContents:
+    endLevel: 2
+    ordered: false
+    startLevel: 1

@@ -1,16 +1,9 @@
 ---
 title: "Camillus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 11
 e:
   b: -445
   d: -365
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

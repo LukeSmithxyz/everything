@@ -1,14 +1,8 @@
 ---
 title: "Greece (Further continued)"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 order: 10
-t:
-  by: "W. Fanconer"
-  l: Greek
+regions:
+  - greece
 ---
 
 # SUMMARY.

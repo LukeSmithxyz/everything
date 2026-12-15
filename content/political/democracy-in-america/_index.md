@@ -1,13 +1,15 @@
 ---
 title: "Democracy in America"
-authors:
-  - "Alexis de Tocqueville"
-genres:
-  - history
-regions:
-  - america
-a:
-  d: 1840
-t:
-  by: "Henry Reeve"
+cascade:
+  worktitle: "Democracy in America"
+  genres:
+    - history
+  regions:
+    - america
+  authors:
+    - "Alexis de Tocqueville"
+  t:
+    by: "Henry Reeve"
+  a:
+    d: 1840
 ---

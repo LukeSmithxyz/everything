@@ -1,13 +1,6 @@
 ---
 title: "Numa with Lykurgus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 6
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

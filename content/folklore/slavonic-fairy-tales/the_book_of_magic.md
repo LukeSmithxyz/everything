@@ -1,10 +1,7 @@
 ---
 title: "The Book of Magic"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Russian
 ---
  
 

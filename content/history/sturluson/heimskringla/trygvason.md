@@ -1,22 +1,9 @@
 ---
 title: "King Olaf Trygvason's Saga"
-authors:
-  - "Snorri Sturluson"
-genres:
-  - history
-regions:
-  - scandinavia
-  - britain
 order: 6
-a:
-  d: 1230
 e:
   b: 928
   d: 963
-t:
-  d: 1844
-  by: "Samuel Laing"
-  l: Norse
 ---
 
 # Chapter I. Olaf Trygvesson's birth.

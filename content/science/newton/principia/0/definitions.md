@@ -1,17 +1,6 @@
 ---
-authors:
-  - "Isaac Newton"
-worktitle: "Opening"
 title: "Definitions"
-genres:
-  - science
 order: 2
-a:
-  d: 1687
-t:
-  d: 1729
-  by: "Andrew Motte"
-  l: Latin
 ---
 
 # Definition I.

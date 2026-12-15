@@ -1,16 +1,9 @@
 ---
 title: "Alexander"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 47
 e:
   b: -356
   d: -323
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

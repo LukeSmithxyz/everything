@@ -1,10 +1,7 @@
 ---
 title: "Just Earnings are Never Lost"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -162,5 +159,3 @@ help also. Come with me and take your own."
 
 And herewith he gave him all that he had brought home with him in his ship, and
 his own daughter for a wife as well.
-
-

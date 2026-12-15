@@ -1,10 +1,7 @@
 ---
 title: "Handicraft above Everything"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -52,7 +49,7 @@ But the cattle-herd simply replied,—
 daughter."
 
 Then went the councillor home again and told the king what the cattle-keeper
-had said; at which the whole court was perfectly astonished. People had 
+had said; at which the whole court was perfectly astonished. People had
 believed that it would have been the herd's greatest joy and pride that the
 king's son should take his daughter to wife,—and here he was asking what trade
 the prince understood! The king sent a second councillor; but the cattle-herd
@@ -92,4 +89,3 @@ delighted when they learnt that they had been wooing the daughter of a king and
 not of a cattle-herd; and the marriage of the youth and the maiden took place
 amid the greatest rejoicings. Then they gave to the father of the bride a ship
 and a guard of warriors, and he went over the sea and reached his own kingdom.
-

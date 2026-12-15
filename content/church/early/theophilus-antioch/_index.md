@@ -1,8 +1,10 @@
 ---
-authors:
-  - "St. Theophilus of Antioch"
 title: "Apology to Autolycus"
-t:
-  d: 1885
-  by: "Marcus Dods"
+cascade:
+  worktitle: "Apology to Autolycus"
+  authors:
+    - "St. Theophilus of Antioch"
+  t:
+    d: 1885
+    by: "Marcus Dods"
 ---

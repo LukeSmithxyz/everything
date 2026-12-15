@@ -1,11 +1,5 @@
 ---
 title: "To a Student of the Classics"
-authors:
-  - "St. Gregory of Nyssa"
-t:
-  d: 1885
-  by: "William Moore and Henry Austin Wilson"
-  l: Greek
 ---
 Letter VIII[^1].—To a Student of the Classics.
 

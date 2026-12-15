@@ -1,10 +1,7 @@
 ---
 title: "Carried Away by the Wind"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -122,5 +119,3 @@ On the following morning the magician had disappeared from before the hut. Some
 people said they saw him flying through the air over a large lake some miles
 off; before and behind him were large flocks of crows, which, by their
 croaking, told of his continued flight through space.
-
-

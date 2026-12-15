@@ -1,10 +1,7 @@
 ---
 title: "Golden Hair"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 
@@ -351,5 +348,3 @@ creatures, the people made him their king and the Princess Zlatovlaska their
 queen.
 
  
-
-

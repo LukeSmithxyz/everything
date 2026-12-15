@@ -1,10 +1,7 @@
 ---
 title: "Wisdom and Fortune"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Czech
 ---
  
 

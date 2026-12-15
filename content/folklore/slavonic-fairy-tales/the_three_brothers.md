@@ -1,10 +1,7 @@
 ---
 title: "The Three Brothers"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -170,9 +167,6 @@ soon as they began to drink out of it, the water was changed into wine.
 Hereupon the angel made the sign of the cross with his staff over the hut, and
 in its place there arose a princely palace with plenty of all good things in
 it. Then the angel blessed the man and his wife, and departed from them, and
-they lived happily until their lives' end. 
+they lived happily until their lives' end.
 
 {{< img src="/NicelyBakedBread.jpg" >}}
-
-
-

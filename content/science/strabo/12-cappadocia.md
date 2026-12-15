@@ -1,16 +1,8 @@
 ---
 title: "Cappadocia"
-worktitle: "Geography"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
   - armenia
 order: 12
-t:
-  by: "W. Fanconer"
-  l: Greek
 ---
 
 # SUMMARY.

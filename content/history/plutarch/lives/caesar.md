@@ -1,16 +1,9 @@
 ---
 title: "C. Caesar"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 48
 e:
   b: -100
   d: -44
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

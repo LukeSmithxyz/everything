@@ -1,16 +1,9 @@
 ---
 title: "Kleomenes"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 52
 e:
   b: -263
   d: -219
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

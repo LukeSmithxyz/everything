@@ -1,16 +1,9 @@
 ---
 title: "Pelopidas"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 21
 e:
   b: -410
   d: -364
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

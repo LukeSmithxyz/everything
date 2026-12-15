@@ -1,10 +1,7 @@
 ---
 title: "How to Choose a Wife"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -66,5 +63,3 @@ more experienced than you; and will not only not follow, but will try to
 command you. If you take a divorced woman—beware of my horse! And then he smote
 you across the feet with his stick. By that you will understand: take care that
 she does not scold you as she scolded her first husband.
-
-

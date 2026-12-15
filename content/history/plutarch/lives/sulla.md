@@ -1,16 +1,9 @@
 ---
 title: "Sulla"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 33
 e:
   b: -138
   d: -78
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

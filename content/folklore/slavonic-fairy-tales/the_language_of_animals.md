@@ -1,10 +1,7 @@
 ---
 title: "The Language of Animals"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -215,5 +212,3 @@ Then as he beat her with the stick he cried, "This is it, wife! This is it!"
 
 In this way he quieted his wife, and she never asked him again what he had been
 laughing at.
-
-

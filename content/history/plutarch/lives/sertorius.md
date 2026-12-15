@@ -1,16 +1,9 @@
 ---
 title: "Sertorius"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 41
 e:
   b: -130
   d: -72
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

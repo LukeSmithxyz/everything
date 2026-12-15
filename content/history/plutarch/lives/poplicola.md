@@ -1,15 +1,8 @@
 ---
 title: "Poplicola"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 8
 e:
   d: -500
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

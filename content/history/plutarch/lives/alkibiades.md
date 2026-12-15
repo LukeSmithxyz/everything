@@ -1,16 +1,9 @@
 ---
 title: "Alkibiades"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 15
 e:
   b: -450
   d: -404
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

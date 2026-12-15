@@ -1,16 +1,9 @@
 ---
 title: "Fabius Maximus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 13
 e:
   b: -270
   d: -203
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

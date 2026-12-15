@@ -1,11 +1,5 @@
 ---
 title: "To Adelphius the Lawyer"
-authors:
-  - "St. Gregory of Nyssa"
-t:
-  d: 1885
-  by: "William Moore and Henry Austin Wilson"
-  l: Greek
 ---
 Letter XV.—To Adelphius the Lawyer[^1].
 

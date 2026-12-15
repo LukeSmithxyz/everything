@@ -1,16 +1,9 @@
 ---
 title: "Artaxerxes"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 65
 e:
   b: -437
   d: -359
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

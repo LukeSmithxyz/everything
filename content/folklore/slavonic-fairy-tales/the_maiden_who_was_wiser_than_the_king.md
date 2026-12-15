@@ -1,10 +1,7 @@
 ---
 title: "The Maiden who was Wiser than the King"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -159,5 +156,3 @@ sheet: that when I should leave you, I might take with me, from your palace,
 that which I loved best."
 
 When the king heard this, he kissed her, and went back with her to the palace.
-
-

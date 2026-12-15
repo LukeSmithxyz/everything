@@ -1,13 +1,6 @@
 ---
 title: "Caius Gracchus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 54
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

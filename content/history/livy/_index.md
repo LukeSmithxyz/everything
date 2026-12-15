@@ -1,18 +1,20 @@
 ---
 title: "From the Founding of the City"
-authors:
-  - "Livy"
-regions:
-  - rome
-genres:
-  - history
-a:
-  d: -25
-t:
-  d: 1905
-  by: "Canon Roberts"
-  l: Latin
 shownums: true
+cascade:
+  worktitle: "From the Founding of the City"
+  genres:
+    - history
+  regions:
+    - rome
+  authors:
+    - "Livy"
+  t:
+    d: 1905
+    by: "Canon Roberts"
+    l: Latin
+  a:
+    d: -25
 ---
 
 <aside>

@@ -1,10 +1,7 @@
 ---
 title: "The Plague"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -45,5 +42,3 @@ would often involuntarily lift up his leg and repeat the cry,—
 These were the only words he could utter.
 
  
-
-

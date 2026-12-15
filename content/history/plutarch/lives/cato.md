@@ -1,16 +1,9 @@
 ---
 title: "Cato"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 50
 e:
   b: -95
   d: -46
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

@@ -1,16 +1,17 @@
 ---
 title: "Church History"
-authors:
-  - "Eusebius of Caesarea"
 shownums: true
-genres:
-  - history
-regions:
-  - rome
-t:
-  by: "Arthur Cushman McGiffert"
-  l: Greek
-a:
-  d: 325
-  c: true
+cascade:
+  worktitle: "Church History"
+  genres:
+    - history
+  authors:
+    - "Eusebius of Caesarea"
+  t:
+    by: "Arthur Cushman McGiffert"
+    l: Greek
+    d: 1890
+  a:
+    d: 325
+    c: true
 ---

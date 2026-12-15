@@ -1,16 +1,9 @@
 ---
 title: "Titus Flamininus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 28
 e:
   b: -230
   d: -174
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

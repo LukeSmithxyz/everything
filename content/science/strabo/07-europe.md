@@ -1,17 +1,10 @@
 ---
-worktitle: "Geography"
 title: "Europe"
-authors:
-  - "Strabo"
-genres:
-  - science
 regions:
+  - greece
   - germany
   - eastern-europe
 order: 7
-t:
-  by: "H. C. Hamilton"
-  l: Greek
 ---
 
 # BOOK VII. GERMANY.—THE CIMBRI, GETÆ, DACI.—MOUTHS OF THE DANUBE.—THE TAURICA CHERSONESUS, ILLYRICUM, HUNGARY, EPIRUS, DODONA, MACEDONIA, THRACE.—THE HELLESPONT.

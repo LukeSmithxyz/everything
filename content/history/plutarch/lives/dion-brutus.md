@@ -1,13 +1,6 @@
 ---
 title: "Dion and brutus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 64
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

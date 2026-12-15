@@ -1,14 +1,6 @@
 ---
 title: "The Classical Shape of the Liturgy: The Syntaxis"
-authors:
-  - "Gregory Dix"
-worktitle: The Shape of the Liturgy
-genres:
-  - history
-  - poetry
 order: 3
-a:
-  d: 1945
 ---
 
 

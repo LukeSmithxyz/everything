@@ -1,10 +1,7 @@
 ---
 title: "Huntsman the Unlucky"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Russian
 ---
  
 
@@ -195,5 +192,3 @@ smiled at this, and overcome with pleasure gave her hand to Huntsman the
 Unlucky—unlucky no longer. Then began the feast.—But here the story must end.
 
  
-
-

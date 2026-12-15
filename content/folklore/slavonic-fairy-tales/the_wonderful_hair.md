@@ -1,10 +1,7 @@
 ---
 title: "The Wonderful Hair"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Serbian
 ---
  
 
@@ -92,5 +89,3 @@ Thus the peasant became rich, and henceforth lived happily with his wife and
 children. The child he had seen in his dream was an angel sent down from heaven
 to succour him, and to reveal to mankind the knowledge of many wonderful things
 which had hitherto remained unexplained.
-
-

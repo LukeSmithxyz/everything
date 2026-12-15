@@ -1,10 +1,7 @@
 ---
 title: "Madey"
-genres:
-  - tales
-  - tales
-regions:
-  - eastern-europe
+t:
+  l: Polish
 ---
  
 
@@ -132,5 +129,3 @@ The bishop prayed long and earnestly over the repentant sinner. When he had
 pronounced his absolution the body of Madey crumbled into dust.
 
  
-
-

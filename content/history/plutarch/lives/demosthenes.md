@@ -1,16 +1,9 @@
 ---
 title: "Demosthenes"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 56
 e:
   b: -385
   d: -322
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

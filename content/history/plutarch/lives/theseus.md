@@ -1,13 +1,6 @@
 ---
 title: "Theseus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 1
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

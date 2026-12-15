@@ -1,13 +1,6 @@
 ---
 title: "Theseus and Romulus"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 3
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

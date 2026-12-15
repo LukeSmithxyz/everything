@@ -1,13 +1,6 @@
 ---
 title: "Numa"
-authors:
-  - "Plutarch"
-genres:
-  - history
 order: 5
-t:
-  by: "George Long and Aubrey Stewart"
-  l: Greek
 ---
 
 

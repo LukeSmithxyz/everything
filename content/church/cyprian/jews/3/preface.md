@@ -1,12 +1,6 @@
 ---
-authors:
-  - "St. Cyprian of Carthage"
-worktitle: "Three Books of Testimonies Against the Jews"
 title: "Preface"
 order: 0
-t:
-  d: 1885
-  by: "Robert Ernest Wallis"
 ---
 Books of Testimonies Against the Jews, Book III — PrefaceRobert Ernest Wallis
 Cyprian

@@ -1,10 +1,14 @@
 ---
 title: "Patriarcha"
 subtitle: "Or the Natural Power of Kings"
-authors:
-  - "Robert Filmer"
-genres:
-  - history
-a:
-  d: 1640
+cascade:
+  worktitle: "Patriarcha"
+  genres:
+    - history
+  regions: null
+  authors:
+    - "Robert Filmer"
+  t: null
+  a:
+    d: 1640
 ---

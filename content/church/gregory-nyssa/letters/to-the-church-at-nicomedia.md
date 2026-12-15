@@ -1,11 +1,5 @@
 ---
 title: "To the Church at Nicomedia"
-authors:
-  - "St. Gregory of Nyssa"
-t:
-  d: 1885
-  by: "William Moore and Henry Austin Wilson"
-  l: Greek
 ---
 Letter XIII.—To the Church at Nicomedia[^1].
 

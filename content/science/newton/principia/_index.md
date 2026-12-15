@@ -1,13 +1,16 @@
 ---
-authors:
-  - "Isaac Newton"
 title: "The Mathematical Principles of Natural Philosophy"
-genres:
-  - science
-a:
-  d: 1687
-t:
-  d: 1729
-  by: "Andrew Motte"
-  l: Latin
+cascade:
+  worktitle: "The Mathematical Principles of Natural Philosophy"
+  genres:
+    - science
+  regions: null
+  authors:
+    - "Isaac Newton"
+  t:
+    d: 1729
+    by: "Andrew Motte"
+    l: Latin
+  a:
+    d: 1687
 ---

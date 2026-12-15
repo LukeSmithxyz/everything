@@ -1,10 +1,15 @@
 ---
 title: "A Short Account of the Destruction of the Indies"
-authors:
-  - "Bartolomé de las Casas"
-a:
-  d: 1552
 shownums: true
-t:
-  l: Spanish
+cascade:
+  worktitle: "A Short Account of the Destruction of the Indies"
+  genres:
+    - history
+  regions: null
+  authors:
+    - "Bartolomé de las Casas"
+  t:
+    l: Spanish
+  a:
+    d: 1552
 ---
