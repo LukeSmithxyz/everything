@@ -5,12 +5,12 @@ regions:
   - greece
 ---
 
-# BOOK IX.[^CAS. 390]
+# BOOK IX.
 
 # SUMMARY.
 
 
-   Continuation of the geography of Greece. A panegyrical account
+   Continuation[^390] of the geography of Greece. A panegyrical account
    of Athens. A description of Bœotia and Thessaly, with the
    sea-coast.
 

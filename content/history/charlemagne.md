@@ -10,6 +10,10 @@ e:
 a:
   b: 817
   d: 833
+genres:
+  - history
+regions:
+  - France
 authors:
   - Einhard
 ---

@@ -5,7 +5,8 @@ cascade:
   worktitle: "History of the Franks"
   genres:
     - history
-  regions: null
+  regions:
+    - France
   authors:
     - "St. Gregory of Tours"
   t:
