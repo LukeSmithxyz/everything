@@ -1,7 +1,32 @@
+{{- $prev := false -}}
+{{ $next := false -}}
+{{- if and ( not .IsHome ) ( not ( eq ( .Param "worktitle" ) .Title ) ) -}}
+{{- $parpages := .Parent.Pages.ByParam "order" -}}
+{{- $.Scratch.Set "pos" 0 -}}
+{{- $.Scratch.Set "index" 0 -}}
+{{- range $parpages -}}
+	{{- if eq $ . -}}
+		{{- $.Scratch.Set "pos" ($.Scratch.Get "index") -}}
+	{{- end -}}
+	{{- $.Scratch.Add "index" 1 -}}
+{{- end -}}
+{{- $next = (index $parpages (add ( $.Scratch.Get "pos" ) 1 ) ) }}
+{{- $prev = (index $parpages (sub ( $.Scratch.Get "pos" ) 1 ) ) }}
+{{- end -}}
+{{ $title := "" }}
+{{ if .IsHome }}
+	{{ $title = .Site.Title }}
+{{ else if .Title }}
+	{{ $title = .Title }}
+{{ else if .Param "authors" }}
+	{{ $title = index ( .Param "authors" ) 0 }}
+{{ else }}
+	{{ $title = "asdf" }}
+{{ end }}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language }}">
 <head>
-	<title>{{ if not .IsHome }}{{ .Title }}{{- with .Param "worktitle" }} &ndash; {{ . }}{{- end }} | {{ end }}{{ .Site.Title }}</title>
+	<title>{{ if not .IsHome }}{{ $title }} | {{ end }}{{ .Site.Title }}</title>
 	<link rel="canonical" href="{{ .Site.BaseURL }}">
 	<link rel='alternate' type='application/rss+xml' title="{{ .Site.Title }} RSS" href='/index.xml'>
 	<link rel='stylesheet' type='text/css' href='/style.css'>
@@ -15,7 +40,6 @@
 	<meta charset="utf-8">
 </head>
 <body>
-{{ if .Site.Menus.main }}{{ partial "nav.html" . }}{{ end -}}
 <main>
 <header>
 	{{ if $.IsDescendant ( .Site.GetPage "/authors" ) }}
@@ -34,7 +58,7 @@
 	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "includedate" true "gen" true ) }}
 	{{- end }}
 	{{- if and ( .Param "worktitle" ) ( not ( eq ( .Param "worktitle" ) .Title ) ) }}<span id="worktitle"><a href="{{ .Page.Parent.RelPermalink }}">{{ .Param "worktitle" }}</a></span>{{- end }}
-	<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title }}">{{ block "title" . }}{{ end }}</h1>
+	<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title }}">{{ $title }}</h1>
 	{{ with .Param "subtitle" }}<h2 class="subtitle">{{ . }}</h2>{{- end }}
 	{{ with .Param "e" }}<span class="eventdate">Taking place {{ partial "date.html" . }}</span>{{ end }}
 	{{ with .Param "a" }}<span class="authordate">Written {{ partial "date.html" . }}</span>{{ end }}
@@ -42,22 +66,23 @@
 </header>
 {{- if not .IsHome -}}
 <nav>
-<ul>
-	{{- if .Param "worktitle" }}
-	{{- $plus :=  add ( int ( .Param "order" ) ) 1 }}
-	{{- $minus := sub ( int ( .Param "order" ) ) 1 }}
-	{{- range .Parent.RegularPages }}
-	{{- if eq ( .Param "order" ) $plus }}
-	<li id="next"><a href="{{ .RelPermalink }}">{{ .Title }}<br>→</a></li>
-	{{- else if eq ( .Param "order" ) $minus }}
-	<li id="prev"><a href="{{ .RelPermalink }}">{{ .Title }}<br>←</a></li>
+<table>
+	<tr>{{- with $prev }}
+	<td id="prev"><a href="{{ .RelPermalink }}">⬅️ {{ .Title | strings.Truncate 120 }}</a></td>
+	{{- else }}
+	<td id="empty"></td>
 	{{- end }}
+	{{- if not .IsHome }}
+	<td id="parentlink"><a href="{{ .Parent.RelPermalink }}">📂Up</a></td>
 	{{- end }}
-	{{- else if not .Parent.IsHome }}
-<li id="parentlink"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></li>
-	{{- end }}
-	<li id="homelink"><a href="{{ .Site.Home.RelPermalink }}">Home</a></li>
-</ul>
+	<td id="homelink"><a href="{{ .Site.Home.RelPermalink }}">🏡Home</a></td>
+{{- with $next }}
+	<td id="next"><a href="{{ .RelPermalink }}">{{ .Title | strings.Truncate 120 }} ➡️</a></td>
+	{{ else }}
+	<td id="empty"></td>
+	{{ end -}}
+	</tr>
+</table>
 </nav>
 {{- end }}
 <article{{- if not .IsPage }} class="article-on-a-list-page"{{ end -}}>
@@ -108,6 +133,25 @@
 {{ end }}
 </article>
 </main>
+<nav>
+<table>
+	<tr>{{- with $prev }}
+	<td id="prev"><a href="{{ .RelPermalink }}">⬅️ {{ .Title | strings.Truncate 120 }}</a></td>
+	{{- else }}
+	<td id="empty"></td>
+	{{- end }}
+	{{- if not .IsHome }}
+	<td id="parentlink"><a href="{{ .Parent.RelPermalink }}">📂Up</a></td>
+	{{- end }}
+	<td id="homelink"><a href="{{ .Site.Home.RelPermalink }}">🏡Home</a></td>
+{{- with $next }}
+	<td id="next"><a href="{{ .RelPermalink }}">{{ .Title | strings.Truncate 120 }} ➡️</a></td>
+	{{ else }}
+	<td id="empty"></td>
+	{{ end -}}
+	</tr>
+</table>
+</nav>
 {{ block "footer" . -}}
 <footer>
 	{{ with .Param "t" -}}
