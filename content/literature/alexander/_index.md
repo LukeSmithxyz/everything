@@ -6,9 +6,13 @@ e:
 shownums: true
 cascade:
   worktitle: "The Alexander Romance"
-  genres: null
-  regions: null
-  authors: null
+  genres:
+    - history
+    - tales
+  regions:
+    - Greece
+    - Persia
+    - India
   t:
     by: "E. H. Height & A. M. Wolohojian"
     l: "Greek & Armenian"

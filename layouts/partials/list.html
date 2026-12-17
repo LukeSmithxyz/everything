@@ -1,0 +1,20 @@
+
+<ul id=articlelist>
+{{- $pages := . -}}
+{{- range $pages.ByParam "e.d" -}}
+{{- if not ( in $pages .Parent ) -}}
+	<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{- with .Param "e" }}<span class="eventdate"> ({{ partial "date.html" . }})</span>{{ end -}}
+	{{ with .RegularPagesRecursive.Len }} <span class="docnum">({{ . }} 📁)</span>{{ end }}
+	{{- if and ( .Param "worktitle" ) ( not ( eq ( .Param "worktitle" ) .Title ) ) }} in <a href="{{ .Parent.RelPermalink }}"><em>{{ .Param "worktitle" }}</em></a>{{ end }}
+	{{- if and
+		( isset .Params "authors" )
+		( not ( compare.Eq ( .Param "authors" ) ( slice .Title ) ) )
+		-}}
+	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "parens" true "by" true) }}
+	{{- end -}}
+	{{- if and ( .IsPage ) ( in .Params.genres "tales" ) }}<span class="readtime">({{ .ReadingTime }} min. read)</span>{{ end -}}
+</li>
+{{- end }}
+{{ end }}
+</ul>

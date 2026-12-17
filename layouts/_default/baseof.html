@@ -54,7 +54,7 @@
 			{{- partial "date.html" ( collections.Merge $data (dict "range" true ) ) -}}
 		{{ end }}
 	{{ else }}
-	{{- if and ( isset .Params "authors" ) ( not ( compare.Eq ( .Param "authors" ) ( .Param "title" ) ) ) }}
+	{{- if and ( isset .Params "authors" ) ( not ( compare.Eq ( .Param "authors" ) .Title ) ) }}
 	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "includedate" true "gen" true ) }}
 	{{- end }}
 	{{- if and ( .Param "worktitle" ) ( not ( eq ( .Param "worktitle" ) .Title ) ) }}<span id="worktitle"><a href="{{ .Page.Parent.RelPermalink }}">{{ .Param "worktitle" }}</a></span>{{- end }}
@@ -87,8 +87,6 @@
 {{- end }}
 <article{{- if not .IsPage }} class="article-on-a-list-page"{{ end -}}>
 	{{ if .Param "img" }}
-
-
 	<figure class="mainimg">
 	<a href="
 	{{- if .Param "imglink" -}}
@@ -96,7 +94,6 @@
 	{{ else }}
 	{{ .Param "img" }}
 	{{- end -}}
-
 		">
 		<img src="{{ .Params.img }}"></a>
 	{{ with .Param "imgdesc" }}
@@ -166,14 +163,14 @@
 {{ with .Params.regions }}
 <ul class="regionlist">
 {{ range . }}
-<a href="/regions/{{ . }}/">🗺️ {{ strings.Title . }}</a>
+<a href="/regions/{{ . | urlize }}/">🗺️ {{ strings.Title . }}</a>
 {{ end }}
 </ul>
 {{ end }}
 {{ with .Params.genres }}
 <ul class="genrelist">
 {{ range . }}
-<a href="/genres/{{ . }}/">📜 {{ strings.Title . }}</a>
+<a href="/genres/{{ . | urlize }}/">📜 {{ strings.Title . }}</a>
 {{ end }}
 </ul>
 {{ end }}

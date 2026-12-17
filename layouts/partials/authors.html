@@ -2,14 +2,14 @@
 {{- $gen := index .gen -}}
 {{- $by := index .by -}}
 {{- with $by }} by {{ end -}}
-{{- range .data -}}
+<span class="author">
+{{- range $i, $e := .data -}}
+{{- if $i -}}, {{ end -}}
 {{- $authordata := index hugo.Data.authors . -}}
 {{- $url := strings.ToLower ( replace . " " "-" ) -}}
-<span class="author"><a href="/authors/{{ $url }}">{{ . }}</a>
+<a href="/authors/{{ $url }}">{{ . }}</a>
 	{{- if $includedate -}}
 	{{- if $authordata.d }} ({{- partial "date.html" ( collections.Merge $authordata (dict "range" true ) ) -}})
 	{{- end -}}
 	{{- end -}}
-
-	{{- with $gen -}}'s{{ end -}}
-</span>{{- end }}
+{{- end -}}{{- with $gen -}}'s{{ end -}}</span>

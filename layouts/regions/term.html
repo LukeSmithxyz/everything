@@ -3,25 +3,58 @@
 {{- end }}
 {{ define "main" -}}
 {{ .Content }}
-<ul id=articlelist>
-{{- $sort := .Params.sort -}}
-{{- if not .Params.sort }}{{ $sort = "order" }}{{ end -}}
-{{- $pages := .Pages -}}
-{{- range $pages.ByParam $sort -}}
-{{- if not ( in $pages .Parent ) -}}
-	<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>
-	{{- with .Param "e" }}<span class="eventdate"> ({{ partial "date.html" . }})</span>{{ end -}}
-	{{ with .RegularPagesRecursive.Len }} <span class="docnum">({{ . }} 📁)</span>{{ end }}
-	{{- if and ( .Param "worktitle" ) ( not ( eq ( .Param "worktitle" ) .Title ) ) }} in <a href="{{ .Parent.RelPermalink }}"><em>{{ .Param "worktitle" }}</em></a>{{ end }}
-	{{- if and
-		( isset .Params "authors" )
-		( not ( compare.Eq ( .Param "authors" ) ( slice ( .Param "title" ) ) ) )
-		-}}
-	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "parens" true "by" true) }}
-	{{- end -}}
-	{{- if and ( .IsPage ) ( in .Params.genres "tales" ) }}<span class="readtime">({{ .ReadingTime }} min. read)</span>{{ end -}}
-</li>
-{{- end }}
+
+{{ $hist := where .Pages ".Params.genres" "intersect" ( slice "history" )}}
+
+{{ if $hist }}
+
+<h2>The History of {{ .Title }}</h2>
+
+{{ partial "list.html" $hist }}
+
 {{ end }}
-</ul>
+
+
+{{ $tales := where .Pages ".Params.genres" "intersect" ( slice "tales" ) }}
+{{ $literature := where .Pages ".Params.genres" "intersect" ( slice "literature" ) }}
+{{ $folklore := where .Pages ".Params.genres" "intersect" ( slice "folklore" ) }}
+
+{{ $art := union $tales ( union $literature $folklore ) }}
+
+{{ if $art }}
+<h2>Works of Literature or Folklore</h2>
+{{ partial "list.html" $art }}
+{{ end }}
+
+
+
+{{ $phil := where .Pages ".Params.genres" "intersect" ( slice "philosophy") }}
+{{ $sci := where .Pages ".Params.genres" "intersect" ( slice "science") }}
+{{ $philsci := union $phil $sci }}
+{{ if $philsci }}
+<h2>Works of Science and Philosophy</h2>
+{{ partial "list.html" $philsci }}
+{{ end }}
+
+
+
+
+
+
+
+
+
+
+
+
+{{ $other := collections.Complement $hist $philsci $art .Pages }}
+
+{{ if $other }}
+
+<h2>Uncategorized works</h2>
+
+{{ partial "list.html" $other }}
+
+{{ end }}
+
 {{- end }}
