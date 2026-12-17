@@ -5,7 +5,9 @@ cascade:
   worktitle: "The Library of History"
   genres:
     - history
-  regions: null
+  regions:
+    - Greece
+    - Rome
   authors:
     - "Diodorus Siculus"
   t:

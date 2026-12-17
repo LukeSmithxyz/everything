@@ -4,7 +4,8 @@ subtitle: "A chronicle of the dark and bloody ground"
 shownums: true
 cascade:
   worktitle: "Pioneers of the Old Southwest: a chronicle of the dark and bloody ground"
-  genres: null
+  genres:
+    - history
   regions:
     - america
   authors:

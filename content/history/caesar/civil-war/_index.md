@@ -7,7 +7,8 @@ cascade:
   worktitle: "On the Civil War"
   genres:
     - history
-  regions: null
+  regions:
+    - rome
   authors:
     - "Julius Caesar"
   t:
