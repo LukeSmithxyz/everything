@@ -241,3 +241,7 @@ nav table tr td a:hover {
 #next, #prev, #empty {
 	width: 300px ;
 }
+
+.wipnote {
+	color: goldenrod;
+}

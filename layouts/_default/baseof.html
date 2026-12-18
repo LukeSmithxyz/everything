@@ -86,6 +86,11 @@
 </nav>
 {{- end }}
 <article{{- if not .IsPage }} class="article-on-a-list-page"{{ end -}}>
+	{{ with .Param "wip" }}
+	<aside class="wipnote">
+		This is a WORK IN PROGRESS. Either the digitizaiton or formatting of this document is incomplete, but it might be legible in part.
+	</aside>
+	{{ end }}
 	{{ if .Param "img" }}
 	<figure class="mainimg">
 	<a href="
@@ -159,6 +164,7 @@
 	.</span>
 	{{- with .t }}<span class="translation">Originally entitled: <em>{{ . }}</em>.</span>{{ end }}
 	{{- end }}
+	{{ with .Param "source" }}<span class="sourcelink">Sourced from <a href="{{ . }}">this site</a>.</span>{{ end }}
 	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
 {{ with .Params.regions }}
 <ul class="regionlist">

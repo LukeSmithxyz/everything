@@ -1,6 +1,8 @@
 ---
 title: "The Didache"
-da: "50-120"
+a:
+  b: 50
+  d: 120
 ---
 
 # Chapter
