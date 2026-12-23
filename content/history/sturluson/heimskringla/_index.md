@@ -1,8 +1,9 @@
 ---
-title: "Heimstringla (Nordic Kings' Sagas)"
+title: "Nordic Kings' Sagas"
+originaltitle: Heimskringla
 shownums: 1
 cascade:
-  worktitle: "Heimstringla (Nordic Kings' Sagas)"
+  worktitle: "Nordic Kings' Sagas"
   genres:
     - history
   regions:

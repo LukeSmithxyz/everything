@@ -1,5 +1,7 @@
 ---
-title: "Annales Cambriae (The Annals of Wales)"
+title: "The Annals of Wales"
+originaltitle: "Annales Cambriae"
+source: https://sourcebooks.fordham.edu/source/annalescambriae.asp
 genres:
   - history
 regions:

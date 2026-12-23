@@ -1,5 +1,5 @@
 {{- $prev := false -}}
-{{ $next := false -}}
+{{- $next := false -}}
 {{- if and ( not .IsHome ) ( not ( eq ( .Param "worktitle" ) .Title ) ) -}}
 {{- $parpages := .Parent.Pages.ByParam "order" -}}
 {{- $.Scratch.Set "pos" 0 -}}
@@ -10,19 +10,19 @@
 	{{- end -}}
 	{{- $.Scratch.Add "index" 1 -}}
 {{- end -}}
-{{- $next = (index $parpages (add ( $.Scratch.Get "pos" ) 1 ) ) }}
-{{- $prev = (index $parpages (sub ( $.Scratch.Get "pos" ) 1 ) ) }}
+{{- $next = (index $parpages (add ( $.Scratch.Get "pos" ) 1 ) ) -}}
+{{- $prev = (index $parpages (sub ( $.Scratch.Get "pos" ) 1 ) ) -}}
 {{- end -}}
-{{ $title := "" }}
-{{ if .IsHome }}
-	{{ $title = .Site.Title }}
-{{ else if .Title }}
-	{{ $title = .Title }}
-{{ else if .Param "authors" }}
-	{{ $title = index ( .Param "authors" ) 0 }}
-{{ else }}
-	{{ $title = "asdf" }}
-{{ end }}
+{{- $title := "" -}}
+{{- if .IsHome -}}
+	{{- $title = .Site.Title -}}
+{{- else if .Title -}}
+	{{- $title = .Title -}}
+{{- else if .Param "authors" -}}
+	{{- $title = index ( .Param "authors" ) 0 -}}
+{{- else -}}
+	{{- $title = "asdf" -}}
+{{- end -}}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language }}">
 <head>
@@ -42,56 +42,60 @@
 <body>
 <main>
 <header>
-	{{ if $.IsDescendant ( .Site.GetPage "/authors" ) }}
-		{{ $data := index hugo.Data.authors .Title }}
-		{{ $full := index $data "fullname"  }}
-		{{ if not $full }}
+	{{- if $.IsDescendant ( .Site.GetPage "/authors" ) -}}
+		{{- $data := index hugo.Data.authors .Title -}}
+		{{- $full := index $data "fullname"  -}}
+		{{- if not $full -}}
 		<h1>{{ .Title }}</h1>
-		{{ else }}
+		{{- else -}}
 		<h1>{{ $full }}</h1>
-		{{ end }}
+		{{- end -}}
 		{{ if $data.d }}
 			{{- partial "date.html" ( collections.Merge $data (dict "range" true ) ) -}}
-		{{ end }}
-	{{ else }}
-	{{- if and ( isset .Params "authors" ) ( not ( compare.Eq ( .Param "authors" ) .Title ) ) }}
-	{{ partial "authors.html" (dict "data" ( .Param "authors" ) "includedate" true "gen" true ) }}
-	{{- end }}
-	{{- if and ( .Param "worktitle" ) ( not ( eq ( .Param "worktitle" ) .Title ) ) }}<span id="worktitle"><a href="{{ .Page.Parent.RelPermalink }}">{{ .Param "worktitle" }}</a></span>{{- end }}
+		{{- end -}}
+	{{- else }}
+	{{- if and ( isset .Params "authors" ) ( not ( compare.Eq ( .Param "authors" ) .Title ) ) -}}
+	{{- partial "authors.html" (dict "data" ( .Param "authors" ) "includedate" true "gen" true ) -}}
+	{{- end -}}
+	{{- if and ( .Param "worktitle" ) ( not ( eq ( .Param "worktitle" ) .Title ) ) }}
+	<span id="worktitle"><a href="{{ .Page.Parent.RelPermalink }}">{{ .Param "worktitle" }}</a></span>{{- end }}
 	<h1 id="tag_{{ replaceRE "(\\s)" "-" .Title }}">{{ $title }}</h1>
-	{{ with .Param "subtitle" }}<h2 class="subtitle">{{ . }}</h2>{{- end }}
-	{{ with .Param "e" }}<span class="eventdate">Taking place {{ partial "date.html" . }}</span>{{ end }}
-	{{ with .Param "a" }}<span class="authordate">Written {{ partial "date.html" . }}</span>{{ end }}
+	{{- with .Param "originaltitle" }}
+	<span class="originaltitle">{{ . }}</span>{{- end }}
+	{{- with .Param "subtitle" }}
+	<h2 class="subtitle">{{ . }}</h2>{{- end }}
+	{{- with .Param "e" }}
+	<span class="eventdate">Taking place {{ partial "date.html" . }}</span>{{ end }}
+	{{- with .Param "a" }}
+	<span class="authordate">Written {{ partial "date.html" . }}</span>{{ end -}}
 	{{- end }}
 </header>
-{{- if not .IsHome -}}
+{{- if not .IsHome }}
 <nav>
 <table>
 	<tr>{{- with $prev }}
-	<td id="prev"><a href="{{ .RelPermalink }}">⬅️ {{ .Title | strings.Truncate 120 }}</a></td>
+	<td class="prev"><a href="{{ .RelPermalink }}">⬅️ {{ .Title | strings.Truncate 120 }}</a></td>
 	{{- else }}
-	<td id="empty"></td>
+	<td class="empty"></td>
 	{{- end }}
 	{{- if not .IsHome }}
-	<td id="parentlink"><a href="{{ .Parent.RelPermalink }}">📂Up</a></td>
+	<td class="parentlink"><a href="{{ .Parent.RelPermalink }}">📂Up</a></td>
 	{{- end }}
-	<td id="homelink"><a href="{{ .Site.Home.RelPermalink }}">🏡Home</a></td>
+	<td class="homelink"><a href="{{ .Site.Home.RelPermalink }}">🏡Home</a></td>
 {{- with $next }}
-	<td id="next"><a href="{{ .RelPermalink }}">{{ .Title | strings.Truncate 120 }} ➡️</a></td>
+	<td class="next"><a href="{{ .RelPermalink }}">{{ .Title | strings.Truncate 120 }} ➡️</a></td>
 	{{ else }}
-	<td id="empty"></td>
+	<td class="empty"></td>
 	{{ end -}}
 	</tr>
 </table>
 </nav>
 {{- end }}
 <article{{- if not .IsPage }} class="article-on-a-list-page"{{ end -}}>
-	{{ with .Param "wip" }}
-	<aside class="wipnote">
-		This is a WORK IN PROGRESS. Either the digitizaiton or formatting of this document is incomplete, but it might be legible in part.
-	</aside>
-	{{ end }}
-	{{ if .Param "img" }}
+	{{- with .Param "wip" }}
+	<aside class="wipnote">This is a WORK IN PROGRESS. Either the digitizaiton or formatting of this document is incomplete, but it might be legible in part.</aside>
+	{{- end -}}
+	{{- if .Param "img" }}
 	<figure class="mainimg">
 	<a href="
 	{{- if .Param "imglink" -}}
@@ -107,8 +111,7 @@
 	</figcaption>
 	{{ end }}
 	</figure>
-
-	{{ end }}
+	{{- end -}}
 {{ block "main" . -}}
 {{- .Content -}}
 {{ end -}}
@@ -138,18 +141,18 @@
 <nav>
 <table>
 	<tr>{{- with $prev }}
-	<td id="prev"><a href="{{ .RelPermalink }}">⬅️ {{ .Title | strings.Truncate 120 }}</a></td>
+	<td class="prev"><a href="{{ .RelPermalink }}">⬅️ {{ .Title | strings.Truncate 120 }}</a></td>
 	{{- else }}
-	<td id="empty"></td>
+	<td class="empty"></td>
 	{{- end }}
 	{{- if not .IsHome }}
-	<td id="parentlink"><a href="{{ .Parent.RelPermalink }}">📂Up</a></td>
+	<td class="parentlink"><a href="{{ .Parent.RelPermalink }}">📂Up</a></td>
 	{{- end }}
-	<td id="homelink"><a href="{{ .Site.Home.RelPermalink }}">🏡Home</a></td>
+	<td class="homelink"><a href="{{ .Site.Home.RelPermalink }}">🏡Home</a></td>
 {{- with $next }}
-	<td id="next"><a href="{{ .RelPermalink }}">{{ .Title | strings.Truncate 120 }} ➡️</a></td>
+	<td class="next"><a href="{{ .RelPermalink }}">{{ .Title | strings.Truncate 120 }} ➡️</a></td>
 	{{ else }}
-	<td id="empty"></td>
+	<td class="empty"></td>
 	{{ end -}}
 	</tr>
 </table>
@@ -162,24 +165,30 @@
 	{{- with .by }} by {{ . }}{{ end -}}
 	{{- with .d }} in {{ . }}{{ end -}}
 	.</span>
-	{{- with .t }}<span class="translation">Originally entitled: <em>{{ . }}</em>.</span>{{ end }}
 	{{- end }}
-	{{ with .Param "source" }}<span class="sourcelink">Sourced from <a href="{{ . }}">this site</a>.</span>{{ end }}
+	{{- with .Param "source" }}
+	{{ $sourcesite := "this site" }}
+	{{ if strings.Contains . "wikisource.org" }}
+	{{ $sourcesite = "Wikisource" }}
+	{{ else if strings.Contains . "gutenberg.org" }}
+	{{ $sourcesite = "Project Gutenberg" }}
+	{{ end }}
+	<span class="sourceinfo">Sourced from <a href="{{ . }}">{{ $sourcesite }}</a>.</span>{{ end }}
 	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
-{{ with .Params.regions }}
-<ul class="regionlist">
-{{ range . }}
-<a href="/regions/{{ . | urlize }}/">🗺️ {{ strings.Title . }}</a>
-{{ end }}
-</ul>
-{{ end }}
-{{ with .Params.genres }}
-<ul class="genrelist">
-{{ range . }}
-<a href="/genres/{{ . | urlize }}/">📜 {{ strings.Title . }}</a>
-{{ end }}
-</ul>
-{{ end }}
+	{{- with .Params.regions }}
+	<ul class="regionlist">
+	{{- range . }}
+		<a href="/regions/{{ . | urlize }}/">🗺️ {{ strings.Title . }}</a>
+	{{- end }}
+	</ul>
+{{- end -}}
+{{- with .Params.genres }}
+	<ul class="genrelist">
+{{- range . }}
+		<li><a href="/genres/{{ . | urlize }}/">📜 {{ strings.Title . }}</a></li>
+{{- end }}
+	</ul>
+{{- end }}
 </footer>
 {{ end -}}
 </body>

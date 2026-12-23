@@ -26,10 +26,12 @@ footer .translation {
 	color: gray ;
 }
 
-header .translation {
-	font-size: small ;
+footer .sourceinfo {
 	display: block ;
+	color: gray ;
+	font-style: italic ;
 }
+
 header h1 {
 	font-size: xx-large ;
 	font-variant: small-caps ;
@@ -227,21 +229,26 @@ nav table tr td a:hover {
 	background: #222 ;
 }
 
-#parentlink, #homelink {
+.parentlink, .homelink {
 	width: 50px ;
 }
 
-#parentlink, #homelink, #next, #prev {
+.parentlink, .homelink, .next, .prev {
 	border-style: inset;
 	border-width: 1px;
 	border-color: #333 ;
 	background: #1d1d1d
 }
 
-#next, #prev, #empty {
+.next, .prev, .empty {
 	width: 300px ;
 }
 
 .wipnote {
 	color: goldenrod;
+}
+
+.originaltitle {
+	display: block ;
+	color: coral ;
 }

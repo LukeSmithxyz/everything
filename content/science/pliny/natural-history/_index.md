@@ -1,5 +1,6 @@
 ---
 title: "Natural History"
+originaltitle: "Naturalis historia"
 shownums: 1
 cascade:
   worktitle: "Natural History"
@@ -13,5 +14,6 @@ cascade:
     by: "H. Rackham, W.H.S. Jones and D.E. Eichholz"
     l: Latin
   a:
-    d: 77
+    d: 50
+    c: true
 ---

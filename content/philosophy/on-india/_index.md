@@ -1,5 +1,6 @@
 ---
 title: A Critical Study of Indian Doctrines
+originaltitle: تحقيق ما للهند من مقولة معقولة في العقل أو مرذولة
 subtitle: Whether accepted by reason or refused
 frag: true
 shownums: true
@@ -18,8 +19,7 @@ cascade:
     - India
   genres:
     - philosophy
-  source:
-    - https://www.gutenberg.org/ebooks/79672
+  source: https://www.gutenberg.org/ebooks/79672
 ---
 
 <aside>

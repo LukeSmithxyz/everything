@@ -308,6 +308,7 @@
 "Ovid":
  b: "-43"
  d: "18"
+ fullname: "Publius Ovidius Naso"
 
 
 "Papias":
@@ -562,3 +563,30 @@
   b: 775
   d: 840
   sc: true
+
+"Duarte Barbosa":
+  b: 1480
+  d: 1521
+
+"Omar Khayyam":
+  b: 1048
+  d: 1131
+
+"George Rawlinson":
+  b: 1812
+  d: 1902
+
+"Max Müller":
+  b: 1823
+  d: 1900
+  fullname: "Friedrich Max Müller"
+
+"Alexander Wilder":
+  b: 1823
+  d: 1908
+
+"St. Fiacc":
+  b: 415
+  d: 520
+  sc: true
+  saint: true

@@ -1,10 +1,13 @@
 ---
 title: "On the Measure of the Earth"
+originaltitle: "De mensura Orbis terrae"
 shownums: true
 cascade:
   worktitle: "On the Measure of the Earth"
-  genres: null
-  regions: null
+  genres:
+    - science
+  regions:
+    - britain
   authors:
     - "Dícuil"
   t:

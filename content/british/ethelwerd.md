@@ -1,5 +1,6 @@
 ---
 title: "The Chronicle of Fabius Ethelwerd"
+source: "https://www.gutenberg.org/ebooks/37848"
 genres:
   - history
 regions:
@@ -8,6 +9,8 @@ e:
   b: 410
   d: 973
 t:
+  d: 1906
+  l: Latin
   by: "J. A. Giles"
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "The Mathematical Principles of Natural Philosophy"
+originaltitle: "Philosophiae Naturalis Principia Mathematica"
 cascade:
   worktitle: "The Mathematical Principles of Natural Philosophy"
   genres:
     - science
-  regions: null
   authors:
     - "Isaac Newton"
   t:

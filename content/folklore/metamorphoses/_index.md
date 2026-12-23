@@ -1,10 +1,12 @@
 ---
 title: "Metamorphoses"
 cascade:
+  source: "https://en.wikisource.org/wiki/Metamorphoses_(tr._Garth,_Dryden,_et_al.)"
   worktitle: "Metamorphoses"
   genres:
     - poetry
-  regions: null
+  regions:
+    - rome
   authors:
     - "Ovid"
   t:

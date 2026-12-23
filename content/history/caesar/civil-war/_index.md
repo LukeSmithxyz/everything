@@ -1,5 +1,6 @@
 ---
 title: "On the Civil War"
+originaltitle: De bello civili
 e:
   b: -49
   d: -48

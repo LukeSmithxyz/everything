@@ -1,5 +1,6 @@
 ---
 title: "The Anglo-Saxon Chronicle"
+source: "https://www.gutenberg.org/ebooks/657"
 genres:
   - history
 regions:
@@ -7,6 +8,9 @@ regions:
 e:
   b: -55
   d: 1154
+t:
+  by: James Ingram
+  d: 1823
 ---
 
 

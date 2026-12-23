@@ -1,6 +1,8 @@
 ---
 title: "Geography"
+originaltitle: "Γεωγραφικά"
 cascade:
+  source: "https://www.gutenberg.org/ebooks/author/42968"
   worktitle: "Geography"
   genres:
     - science
@@ -10,5 +12,8 @@ cascade:
   t:
     by: "H. C. Hamilton"
     l: Greek
-  a: null
+    d: 1854
+  a:
+    d: 0
+    c: true
 ---

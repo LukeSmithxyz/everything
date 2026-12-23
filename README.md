@@ -17,62 +17,8 @@ All of the works included in this project are in the Public Domain.
 ### Download Scripts
 
 - `mkbooks` create files based on `_index.md`
-- `wks` downloads a file from Wikisource, converting it to markdown.
-- `chmeta` changes metadata. See below.
-
-### Using these
-
-Suppose we are porting a book from Wikisource. We can use the `wks` and `mkbooks` scripts to do repetitive things.
-
-```
-mkdir newbook
-cd newbook
-# Edit the file.
-vim _index
-# Suppose we have 25 books
-mkbooks 25
-# The above creates the 25 md files
-# Now we can download the Wikisource content with `wks`
-for x in {1..25}
-wks "https://en.wikisource.org/wiki/SomeAuthor/Work/Book_$x" >> $x.md
-# Or if Wikisource uses Roman numerals in the URL:
-for x in {1..25}
-wks "https://en.wikisource.org/wiki/SomeAuthor/Work/Book_$(romnum x)" >> $x.md
-```
-
-### Notes on `wks`
-
-`wks` should do a lot of the convertion for you, including porting over footnotes to proper markdown.
-
-If there are images in the text, they are added to a download queue which is read by `slowdl`.
-`slowdl` will download images with a pause to prevent some rate limiting.
-
-### Editing Metadata
-
-Use `yq-go` for editing metadata. It uses the syntax of `jq`.
-`-i` edits a file in place, like `sed -i`.
-_Always_ run with `-f process` to process markdown files with yaml front matter (because we are not editting pure yaml files).
-
-
-```
-# This would add or change the author name.
-yq-go -i -f process '.author = "Author Name"' filename.md
-# Or change the authorship date to 300 B.C.
-yq-go -i -f process '.params.da = -300' filename.md
-# Here we add (potentially multiple) tags to the file. This does not overwrite previous tags.
-yq-go -i -f process '.tags += ["science","philosophy"]' filename.md
-```
-
-All of this is automated by the `chmeta` wrapper script:
-
-```
-chmeta author "Author Name" filename.md
-chmeta params.da -300 filename.md
-chmeta tags science,philosophy filename.md
-```
-
-Note that `tags` for `$1` is special and will only append tags, not delete them.
-
+- `dla` downloads a file from various sources, converting them to markdown as well as possible.
+- `chmeta` changes metadata. See below. Just a wrapper for `yq-go`.
 
 # Metadata
 
@@ -81,6 +27,7 @@ Here is what the somewhat obscure, but very important metadata tags do. The site
 ```
 title: "This a hypothetical work"
 subtitle: "Here is a subtitle"		# Optional
+originaltitle: "Zis is a heeposetical woghk"	# If the work has an original title, perhaps, but not necessarily in another language.
 authors:
   - "Author One"	# Note that even if there is only one author, you must use this format (with a list item).
   - "Another author"
@@ -101,6 +48,7 @@ t:			# This is translation information and has the SAME date values `d`, optiona
   by: "Billy Johnson"	# The translator name
 poem: true		# This is for versified poetry pages that would benefit from more narrow margins.
 
+
 ```
 
 # Good sites to pull content from
@@ -112,3 +60,5 @@ poem: true		# This is for versified poetry pages that would benefit from more na
 - https://celt.ucc.ie/
 - https://www.voskrese.info/spl/paleoindex.html
 - https://archive.sacred-texts.com/
+- Perseus:
+	- The Perseus project is open source and has mostly Greek/Latin classics in JSON, with translations, I want to eventually write a json parser that can mass import documents from this.
