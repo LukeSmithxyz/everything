@@ -166,14 +166,7 @@
 	{{- with .d }} in {{ . }}{{ end -}}
 	.</span>
 	{{- end }}
-	{{- with .Param "source" }}
-	{{ $sourcesite := "this site" }}
-	{{ if strings.Contains . "wikisource.org" }}
-	{{ $sourcesite = "Wikisource" }}
-	{{ else if strings.Contains . "gutenberg.org" }}
-	{{ $sourcesite = "Project Gutenberg" }}
-	{{ end }}
-	<span class="sourceinfo">Sourced from <a href="{{ . }}">{{ $sourcesite }}</a>.</span>{{ end }}
+	{{- with .Param "source" }}{{ partial "source.html" . }}{{ end }}
 	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
 	{{- with .Params.regions }}
 	<ul class="regionlist">

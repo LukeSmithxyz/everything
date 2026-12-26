@@ -1,0 +1,11 @@
+	{{ $sourcesite := "this site" }}
+	{{ $epub := "" }}
+	{{ if strings.Contains . "wikisource.org" }}
+	{{ $sourcesite = "Wikisource" }}
+	{{ else if strings.Contains . "gutenberg.org" }}
+	{{ $epub = printf "%s%s" ( strings.Trim . "/" ) ".epub3.images" }}
+	{{ $sourcesite = "Project Gutenberg" }}
+	{{ else if strings.Contains . "uchicago.edu/Thayer" }}
+	{{ $sourcesite = "the site of Bill Thayer" }}
+	{{ end }}
+	<span class="sourceinfo">Sourced from <a href="{{ . }}">{{ $sourcesite }}</a>{{ with $epub }} (<a href="{{ . }}">epub</a>){{ end }}.</span>
