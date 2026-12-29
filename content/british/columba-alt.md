@@ -4,6 +4,7 @@ authors:
   - "F. A. Forbes"
 genres:
   - history
+  - lives
 regions:
   - britain
 e:

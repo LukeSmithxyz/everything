@@ -12,6 +12,8 @@ t:
   d: 1964
   by: "Manouk Abeghian"
   l: Armenian
+genres:
+  - lives
 ---
 
 # I.

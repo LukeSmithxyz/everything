@@ -20,3 +20,23 @@ markup:
     endLevel: 2
     ordered: false
     startLevel: 1
+
+disableKinds:
+  - rss
+  - sitemap
+
+# mediaTypes:
+#   text/plain:
+#     suffixes:
+#       - 'txt'
+
+# outputs:
+#   page:
+#     - html
+#     - plaintext
+
+# outputFormats:
+#   plaintext:
+#     mediaType: 'text/plain'
+#     isPlainText: true
+#     baseName: index

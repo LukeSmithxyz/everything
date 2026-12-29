@@ -20,7 +20,7 @@ All of the works included in this project are in the Public Domain.
 - `dla` downloads a file from various sources, converting them to markdown as well as possible.
 - `chmeta` changes metadata. See below. Just a wrapper for `yq-go`.
 
-# Metadata
+# Metadata Specification
 
 Here is what the somewhat obscure, but very important metadata tags do. The site will generate information based on these tags:
 
@@ -47,7 +47,8 @@ t:			# This is translation information and has the SAME date values `d`, optiona
   l: "Greek"		# For the original language"
   by: "Billy Johnson"	# The translator name
 poem: true		# This is for versified poetry pages that would benefit from more narrow margins.
-
+wip: true		# If this document is not entirely finished. It will show with a warning.
+source: "https://example.org/document"	# Where the document is procured from.
 
 ```
 
@@ -62,3 +63,11 @@ poem: true		# This is for versified poetry pages that would benefit from more na
 - https://archive.sacred-texts.com/
 - Perseus:
 	- The Perseus project is open source and has mostly Greek/Latin classics in JSON, with translations, I want to eventually write a json parser that can mass import documents from this.
+
+# Roadmap/Todo for Project
+
+- Standardize markdown formatting for plays and poetry.
+- Output documents to downloadable plaintext.
+- Output documents to individually downloadable epub (but also entire site content in a epub zip).
+- Output documents to .tex (XeLaTeX).
+- More tagging.

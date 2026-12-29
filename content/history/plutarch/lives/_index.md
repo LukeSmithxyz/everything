@@ -4,10 +4,13 @@ cascade:
   worktitle: "Parallel Lives"
   genres:
     - history
-  regions: null
+    - lives
   authors:
     - "Plutarch"
   t:
     l: Greek
-  a: null
+    by: "George Long and Aubrey Stewart"
+    d: 1894
+  a:
+    d: 75
 ---

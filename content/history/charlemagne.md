@@ -12,6 +12,7 @@ a:
   d: 833
 genres:
   - history
+  - lives
 regions:
   - France
 authors:

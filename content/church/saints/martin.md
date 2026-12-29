@@ -11,6 +11,8 @@ e:
 t:
   d: 1885
   by: "Alexander Roberts"
+genres:
+  - lives
 ---
 # Preface to Desiderius.
 

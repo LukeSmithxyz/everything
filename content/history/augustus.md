@@ -4,6 +4,7 @@ authors:
   - "Augustus"
 genres:
   - history
+  - lives
 regions:
   - rome
 t:

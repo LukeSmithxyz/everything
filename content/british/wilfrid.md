@@ -4,6 +4,7 @@ authors:
   - "Eddius Stephanus"
 genres:
   - history
+  - lives
 regions:
   - britain
 a:

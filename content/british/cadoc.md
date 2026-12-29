@@ -2,6 +2,7 @@
 title: "The Life of Saint Cadoc"
 genres:
   - history
+  - lives
 regions:
   - britain
 a:

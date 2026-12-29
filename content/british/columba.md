@@ -2,6 +2,7 @@
 title: "The Life of Saint Columba, Abbot, and Apostle of the Northern Picts"
 genres:
   - history
+  - lives
 regions:
   - britain
 a:

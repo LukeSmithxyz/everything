@@ -2,6 +2,7 @@
 title: "The Life of St. Cuthbert, Bishop of Lindisfarne"
 genres:
   - history
+  - lives
 regions:
   - britain
 a:

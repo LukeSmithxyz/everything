@@ -2,6 +2,8 @@
 title: "The Life of the Holy Confessor Saint Felix"
 authors:
   - "St. Bede the Venerable"
+genres:
+  - lives
 a:
   b: 673
   end: 735

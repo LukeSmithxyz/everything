@@ -4,6 +4,7 @@ authors:
   - "Tacitus"
 genres:
   - history
+  - lives
 regions:
   - britain
   - rome

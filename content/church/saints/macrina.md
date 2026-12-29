@@ -5,6 +5,8 @@ authors:
 t:
   d: 1917
   by: "W. K. Lowther Clarke"
+genres:
+  - lives
 ---
 
 To the Monk Olympius

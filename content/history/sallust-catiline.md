@@ -1,7 +1,11 @@
 ---
 title: "The History of Catiline's Conspiracy"
+source: https://en.wikisource.org/wiki/History_of_Catiline's_Conspiracy
+originaltitle: Bellum Catilinae
 authors:
   - "Sallust"
+regions:
+  - rome
 genres:
   - history
 a:
@@ -10,6 +14,7 @@ e:
   d: -63
 t:
   d: 1831
+  l: Latin
   by: "William Rose"
 ---
 

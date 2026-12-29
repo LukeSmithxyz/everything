@@ -4,6 +4,7 @@ authors:
   - "St. Adamnán of Iona"
 genres:
   - history
+  - lives
 regions:
   - britain
 e:

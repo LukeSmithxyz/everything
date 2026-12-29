@@ -1,5 +1,7 @@
 ---
 title: "The Aeneid"
+originaltitle: "Æneis"
+source: https://en.wikisource.org/wiki/The_Works_of_Virgil_(Dryden)/Aeneis
 cascade:
   worktitle: "The Aeneid"
   genres:

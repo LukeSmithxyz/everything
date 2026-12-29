@@ -4,9 +4,7 @@ order: 1
 ---
 
 
-I. As in books on geography, Sossius Senecio, the writers crowd the
-countries of which they know nothing into the furthest margins of their
-maps, and write upon them legends such as, "In this direction lie
+I. As in books on geography, Sossius Senecio, the writers crowd the countries of which they know nothing into the furthest margins of their maps, and write upon them legends such as, "In this direction lie
 waterless deserts full of wild beasts;" or, "Unexplored morasses;" or,
 "Here it is as cold as Scythia;" or, "A frozen sea;" so I, in my
 writings on Parallel Lives, go through that period of time where history

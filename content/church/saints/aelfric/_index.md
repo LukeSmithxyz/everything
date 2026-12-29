@@ -2,6 +2,8 @@
 title: "Lives of the Saints"
 shownums: 1
 cascade:
+  genres:
+    - lives
   worktitle: "Lives of the Saints"
   authors:
     - "Aelfric"

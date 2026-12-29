@@ -6,6 +6,8 @@ e:
   d: 461
 cascade:
   worktitle: The Tripartite Life of St. Patrick
+  genres:
+    - lives
   authors:
     - "St. MacEvin"
   t:

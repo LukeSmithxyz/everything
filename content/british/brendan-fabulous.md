@@ -2,8 +2,14 @@
 title: "Brendan's Fabulous Voyage"
 authors:
   - "Marquess of John Patrick Crichton-Stuart Bute"
+e:
+  b: 481
+  d: 577
+a:
+  d: 1893
 genres:
   - history
+  - lives
 regions:
   - britain
 ---

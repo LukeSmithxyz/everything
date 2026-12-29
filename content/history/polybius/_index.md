@@ -1,6 +1,8 @@
 ---
 title: "The Histories"
+originaltitle: Ἱστορίαι
 cascade:
+  source: https://en.wikisource.org/wiki/The_Histories_(Paton_translation)
   worktitle: "The Histories"
   genres:
     - history

@@ -1,5 +1,7 @@
 ---
 title: "The Library of History"
+originaltitle: Βιβλιοθήκη Ἱστορική
+source: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html
 shownums: true
 cascade:
   worktitle: "The Library of History"

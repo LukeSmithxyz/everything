@@ -2,6 +2,7 @@
 title: "The Life of St. Dubricius"
 genres:
   - history
+  - lives
 regions:
   - britain
 e:

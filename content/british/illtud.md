@@ -2,6 +2,7 @@
 title: "The Life of Saint Illtud"
 genres:
   - history
+  - lives
 regions:
   - britain
 ---

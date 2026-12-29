@@ -4,6 +4,7 @@ authors:
   - "St. Bede the Venerable"
 genres:
   - history
+  - lives
 regions:
   - britain
 a:
