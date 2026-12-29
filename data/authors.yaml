@@ -599,3 +599,12 @@
   b: 86
   d: 160
   c: true
+
+"Ibn Tufail":
+  b: 1105
+  cs: true
+  d: 1185
+
+"Muhammad Iqbal":
+  b: 1877
+  d: 1938
