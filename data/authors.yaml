@@ -261,6 +261,11 @@
  saint: true
 
 
+"John Milton":
+ b: "1608"
+ d: "1674"
+
+
 "Julius Caesar":
  fullname: "Gaius Julius Caesar"
  b: "-100"
