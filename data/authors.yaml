@@ -294,6 +294,11 @@
  d: "1900"
 
 
+"Michel de Montaigne":
+ b: "1533"
+ d: "1592"
+
+
 "St. Nennius":
  d: "809"
  saint: true
